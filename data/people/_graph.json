@@ -3,10 +3,26 @@
     {
       "a": "randall-balestriero",
       "b": "yann-lecun",
-      "paperCount": 2,
+      "paperCount": 3,
       "papers": [
         "Counterfactual World Models: JEPAs That Reason About\"What If\"",
+        "LeHami: Symplectic Latent Dynamics Toward Long-Horizon Rollouts in World Models",
         "Gaussian Embeddings: How JEPAs Secretly Learn Your Data Density"
+      ]
+    },
+    {
+      "a": "min-lin",
+      "b": "xinyi-wan",
+      "paperCount": 8,
+      "papers": [
+        "Making Preemption Productive in Long-Output LLM Serving",
+        "Revisiting Parameter Server in LLM Post-Training",
+        "PipeOffload: Improving Scalability of Pipeline Parallelism with Memory Optimization",
+        "Sailor2: Sailing in South-East Asia with Inclusive Multilingual LLMs",
+        "Balancing Pipeline Parallelism with Vocabulary Parallelism",
+        "Zero Bubble (Almost) Pipeline Parallelism",
+        "Pipeline Parallelism with Controllable Memory",
+        "Zero Bubble Pipeline Parallelism"
       ]
     },
     {
@@ -728,20 +744,6 @@
       ]
     },
     {
-      "a": "min-lin",
-      "b": "xinyi-wan",
-      "paperCount": 7,
-      "papers": [
-        "Revisiting Parameter Server in LLM Post-Training",
-        "PipeOffload: Improving Scalability of Pipeline Parallelism with Memory Optimization",
-        "Sailor2: Sailing in South-East Asia with Inclusive Multilingual LLMs",
-        "Balancing Pipeline Parallelism with Vocabulary Parallelism",
-        "Zero Bubble (Almost) Pipeline Parallelism",
-        "Pipeline Parallelism with Controllable Memory",
-        "Zero Bubble Pipeline Parallelism"
-      ]
-    },
-    {
       "a": "andrew-brown",
       "b": "quentin-duval",
       "paperCount": 3,
@@ -909,24 +911,24 @@
       ]
     },
     {
+      "a": "mahmoud-assran",
+      "b": "quentin-garrido",
+      "paperCount": 5,
+      "papers": [
+        "A Shortcut-aware Video-QA Benchmark for Physical Understanding via Minimal Video Pairs",
+        "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
+        "Intuitive physics understanding emerges from self-supervised pretraining on natural videos",
+        "Learning and Leveraging World Models in Visual Representation Learning",
+        "Revisiting Feature Prediction for Learning Visual Representations from Video"
+      ]
+    },
+    {
       "a": "david-fan",
       "b": "mahmoud-assran",
       "paperCount": 2,
       "papers": [
         "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
         "The Diashow Paradox: Stronger 3D-Aware Representations Emerge from Image Sets, Not Videos Anonymous ICCV submission"
-      ]
-    },
-    {
-      "a": "mahmoud-assran",
-      "b": "quentin-garrido",
-      "paperCount": 5,
-      "papers": [
-        "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
-        "A Shortcut-aware Video-QA Benchmark for Physical Understanding via Minimal Video Pairs",
-        "Intuitive physics understanding emerges from self-supervised pretraining on natural videos",
-        "Learning and Leveraging World Models in Visual Representation Learning",
-        "Revisiting Feature Prediction for Learning Visual Representations from Video"
       ]
     },
     {

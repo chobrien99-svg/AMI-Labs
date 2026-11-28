@@ -155,6 +155,24 @@
       ]
     },
     {
+      "paperId": "537fc1713d2d1b38f9e7706a40503603c1bb8a8d",
+      "title": "LeHami: Symplectic Latent Dynamics Toward Long-Horizon Rollouts in World Models",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/537fc1713d2d1b38f9e7706a40503603c1bb8a8d",
+      "citationCount": 1,
+      "coAuthors": [
+        {
+          "slug": "randall-balestriero",
+          "name": "Randall Balestriero"
+        },
+        {
+          "slug": null,
+          "name": "Romina Yalovetzky"
+        }
+      ]
+    },
+    {
       "paperId": "afccda846d7dbe8f1ba666043ef30586ace10557",
       "title": "LeHami: Symplectic Latent Dynamics for World Models",
       "year": 2026,
@@ -1294,20 +1312,6 @@
       ]
     },
     {
-      "paperId": "1fd17e33165f4509a6e0b890ecb6483b9b7d844a",
-      "title": "Learning Abstractions: A Conversation with Yann LeCun",
-      "year": 2026,
-      "venue": "Daedalus",
-      "url": "https://doi.org/10.1162/daed.a.972",
-      "citationCount": 0,
-      "coAuthors": [
-        {
-          "slug": null,
-          "name": "J. Manyika"
-        }
-      ]
-    },
-    {
       "paperId": "7d909170d91e1b35b4b9a8ac01731d7aed2cd53e",
       "title": "Causal-JEPA: Learning World Models through Object-Level Latent Interventions",
       "year": 2026,
@@ -1330,6 +1334,20 @@
         {
           "slug": null,
           "name": "Randall Balestriero"
+        }
+      ]
+    },
+    {
+      "paperId": "1fd17e33165f4509a6e0b890ecb6483b9b7d844a",
+      "title": "Learning Abstractions: A Conversation with Yann LeCun",
+      "year": 2026,
+      "venue": "Daedalus",
+      "url": "https://doi.org/10.1162/daed.a.972",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "J. Manyika"
         }
       ]
     },
@@ -4536,9 +4554,16 @@
     {
       "title": "Scaling Text-to-Image Diffusion Transformers with Representation Autoencoders",
       "year": 2026,
-      "citationCount": 62,
+      "citationCount": 65,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2601.16208"
+    },
+    {
+      "title": "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning",
+      "year": 2026,
+      "citationCount": 21,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/1b793cc81165f84d9b3fdd10b43451761b12170f"
     },
     {
       "title": "Rectified LpJEPA: Joint-Embedding Predictive Architectures with Sparse and Maximum-Entropy Representations",
@@ -4548,13 +4573,6 @@
       "url": "https://doi.org/10.48550/arXiv.2602.01456"
     },
     {
-      "title": "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning",
-      "year": 2026,
-      "citationCount": 14,
-      "venue": null,
-      "url": "https://www.semanticscholar.org/paper/1b793cc81165f84d9b3fdd10b43451761b12170f"
-    },
-    {
       "title": "World Models Can Leverage Human Videos for Dexterous Manipulation",
       "year": 2025,
       "citationCount": 14,
@@ -4562,11 +4580,11 @@
       "url": "https://doi.org/10.48550/arXiv.2512.13644"
     },
     {
-      "title": "Representation Learning for Spatiotemporal Physical Systems",
+      "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
       "year": 2026,
-      "citationCount": 10,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2603.13227"
+      "citationCount": 11,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/99339e928ed39bc0f78b9b8ad943c66dcda78905"
     }
   ],
   "githubProjects": [],
@@ -5590,14 +5608,14 @@
         "sharedPapers": 4
       },
       {
-        "slug": "megi-dervishi",
-        "name": "Megi Dervishi",
+        "slug": "randall-balestriero",
+        "name": "Randall Balestriero",
         "sharedPapers": 3
       },
       {
-        "slug": "randall-balestriero",
-        "name": "Randall Balestriero",
-        "sharedPapers": 2
+        "slug": "megi-dervishi",
+        "name": "Megi Dervishi",
+        "sharedPapers": 3
       },
       {
         "slug": "pascale-fung",
@@ -5976,6 +5994,10 @@
         "papers": 2
       },
       {
+        "name": "Romina Yalovetzky",
+        "papers": 2
+      },
+      {
         "name": "Oumayma Bounou",
         "papers": 2
       },
@@ -6217,10 +6239,6 @@
       },
       {
         "name": "Yvonne Wu",
-        "papers": 1
-      },
-      {
-        "name": "Romina Yalovetzky",
         "papers": 1
       },
       {

@@ -37,6 +37,36 @@
   "reports": [],
   "papers": [
     {
+      "paperId": "121839d39c89cf6d864b9140b990f73c604d55ee",
+      "title": "Making Preemption Productive in Long-Output LLM Serving",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/121839d39c89cf6d864b9140b990f73c604d55ee",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": "min-lin",
+          "name": "Min Lin"
+        },
+        {
+          "slug": null,
+          "name": "Zi-Ji Shi"
+        },
+        {
+          "slug": null,
+          "name": "Chao-Yi Ruan"
+        },
+        {
+          "slug": null,
+          "name": "Guang-Xing Huang"
+        },
+        {
+          "slug": null,
+          "name": "Jia-Lin Li"
+        }
+      ]
+    },
+    {
       "paperId": "50e2faf1f8fcb438164baa7765f54e3a21a2649a",
       "title": "VeruSteer: Learning What to Repair Next in Verus",
       "year": 2026,
@@ -867,16 +897,23 @@
     {
       "title": "CortenMM: Efficient Memory Management with Strong Correctness Guarantees",
       "year": 2025,
-      "citationCount": 10,
+      "citationCount": 13,
       "venue": "Symposium on Operating Systems Principles",
       "url": "https://doi.org/10.1145/3731569.3764836"
     },
     {
       "title": "PipeOffload: Improving Scalability of Pipeline Parallelism with Memory Optimization",
       "year": 2025,
-      "citationCount": 10,
+      "citationCount": 13,
       "venue": "International Conference on Machine Learning",
       "url": "https://doi.org/10.48550/arXiv.2503.01328"
+    },
+    {
+      "title": "EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions",
+      "year": 2025,
+      "citationCount": 7,
+      "venue": "Proceedings of the Eighth Fact Extraction and VERification Workshop (FEVER)",
+      "url": "https://doi.org/10.48550/arXiv.2505.16576"
     },
     {
       "title": "KVerus: Scalable and Resilient Formal Verification Proof Generation for Rust Code",
@@ -886,18 +923,11 @@
       "url": "https://doi.org/10.1145/3832783.3834503"
     },
     {
-      "title": "EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions",
-      "year": 2025,
-      "citationCount": 4,
-      "venue": "Proceedings of the Eighth Fact Extraction and VERification Workshop (FEVER)",
-      "url": "https://doi.org/10.48550/arXiv.2505.16576"
-    },
-    {
-      "title": "StarVerus: LLM-Powered Multi-Agent Collaboration for Industrial Rust Code Verification Automation",
+      "title": "Revisiting Parameter Server in LLM Post-Training",
       "year": 2026,
-      "citationCount": 3,
-      "venue": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
-      "url": "https://doi.org/10.1145/3770855.3818485"
+      "citationCount": 5,
+      "venue": "International Conference on Learning Representations",
+      "url": "https://doi.org/10.48550/arXiv.2601.19362"
     }
   ],
   "githubProjects": [],
@@ -920,7 +950,7 @@
       {
         "slug": "min-lin",
         "name": "Min Lin",
-        "sharedPapers": 7
+        "sharedPapers": 8
       },
       {
         "slug": "chao-du",
@@ -996,6 +1026,22 @@
       {
         "name": "Qian Liu",
         "papers": 2
+      },
+      {
+        "name": "Zi-Ji Shi",
+        "papers": 1
+      },
+      {
+        "name": "Chao-Yi Ruan",
+        "papers": 1
+      },
+      {
+        "name": "Guang-Xing Huang",
+        "papers": 1
+      },
+      {
+        "name": "Jia-Lin Li",
+        "papers": 1
       },
       {
         "name": "Chao-Hua Yang",

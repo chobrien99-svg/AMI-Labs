@@ -38,6 +38,24 @@
   "reports": [],
   "papers": [
     {
+      "paperId": "e7646524df3e7e81af684c20035901daf1e99ecf",
+      "title": "Noise-Level Adjacency in Diffusion Training",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/e7646524df3e7e81af684c20035901daf1e99ecf",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "Tin-Yan Tsui"
+        },
+        {
+          "slug": null,
+          "name": "Ling-Jie Liu"
+        }
+      ]
+    },
+    {
       "paperId": "1adfc6502b2a97b6254108e44dfa9526d51d5ceb",
       "title": "CupOFMoCA: Coupled Objective-Guided Discrete Flows for Molecular Conjugate Assembly",
       "year": 2026,
@@ -1049,16 +1067,9 @@
       "url": "https://doi.org/10.48550/arXiv.2601.08808"
     },
     {
-      "title": "Flexible Language Modeling in Continuous Space with Transformer-based Autoregressive Flows",
-      "year": 2025,
-      "citationCount": 8,
-      "venue": "Neural Information Processing Systems",
-      "url": "https://doi.org/10.48550/arXiv.2507.00425"
-    },
-    {
       "title": "Latent Reasoning with Normalizing Flows",
       "year": 2026,
-      "citationCount": 5,
+      "citationCount": 6,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2606.06447"
     },
@@ -1068,6 +1079,13 @@
       "citationCount": 2,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2511.12452"
+    },
+    {
+      "title": "Purify Before You Align: Improving Representation Alignment for Diffusion Models",
+      "year": 2026,
+      "citationCount": 1,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/48cb3f3103251bf435a5664b848c182c4d1a980f"
     },
     {
       "title": "JUICE: Unified Multimodal Modeling in Pretrained Representation Spaces",
@@ -1182,12 +1200,12 @@
         "papers": 5
       },
       {
-        "name": "Tian-Rong Chen",
+        "name": "Ling-Jie Liu",
         "papers": 4
       },
       {
-        "name": "Ling-Jie Liu",
-        "papers": 3
+        "name": "Tian-Rong Chen",
+        "papers": 4
       },
       {
         "name": "Qihang Zhang",
@@ -1196,6 +1214,10 @@
       {
         "name": "Dinghuai Zhang",
         "papers": 3
+      },
+      {
+        "name": "Tin-Yan Tsui",
+        "papers": 2
       },
       {
         "name": "Yao Tang",
@@ -1343,10 +1365,6 @@
       },
       {
         "name": "V. Kuleshov",
-        "papers": 1
-      },
-      {
-        "name": "Tin-Yan Tsui",
         "papers": 1
       },
       {
