@@ -3,9 +3,16 @@
     {
       "title": "Scaling Text-to-Image Diffusion Transformers with Representation Autoencoders",
       "year": 2026,
-      "citationCount": 62,
+      "citationCount": 65,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2601.16208"
+    },
+    {
+      "title": "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning",
+      "year": 2026,
+      "citationCount": 21,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/1b793cc81165f84d9b3fdd10b43451761b12170f"
     },
     {
       "title": "Rectified LpJEPA: Joint-Embedding Predictive Architectures with Sparse and Maximum-Entropy Representations",
@@ -15,13 +22,6 @@
       "url": "https://doi.org/10.48550/arXiv.2602.01456"
     },
     {
-      "title": "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning",
-      "year": 2026,
-      "citationCount": 14,
-      "venue": null,
-      "url": "https://www.semanticscholar.org/paper/1b793cc81165f84d9b3fdd10b43451761b12170f"
-    },
-    {
       "title": "World Models Can Leverage Human Videos for Dexterous Manipulation",
       "year": 2025,
       "citationCount": 14,
@@ -29,46 +29,46 @@
       "url": "https://doi.org/10.48550/arXiv.2512.13644"
     },
     {
-      "title": "Representation Learning for Spatiotemporal Physical Systems",
+      "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
       "year": 2026,
-      "citationCount": 10,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2603.13227"
+      "citationCount": 11,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/99339e928ed39bc0f78b9b8ad943c66dcda78905"
     }
   ],
   "saining-xie": [
     {
       "title": "Masked Autoencoders Are Scalable Vision Learners",
       "year": 2021,
-      "citationCount": 13780,
+      "citationCount": 13910,
       "venue": "Computer Vision and Pattern Recognition",
       "url": "https://doi.org/10.1109/CVPR52688.2022.01553"
     },
     {
       "title": "A ConvNet for the 2020s",
       "year": 2022,
-      "citationCount": 10297,
+      "citationCount": 10443,
       "venue": "Computer Vision and Pattern Recognition",
       "url": "https://doi.org/10.1109/CVPR52688.2022.01167"
     },
     {
       "title": "Scalable Diffusion Models with Transformers",
       "year": 2022,
-      "citationCount": 8311,
+      "citationCount": 8442,
       "venue": "IEEE International Conference on Computer Vision",
       "url": "https://doi.org/10.1109/ICCV51070.2023.00387"
     },
     {
       "title": "ConvNeXt V2: Co-designing and Scaling ConvNets with Masked Autoencoders",
       "year": 2023,
-      "citationCount": 2292,
+      "citationCount": 2330,
       "venue": "Computer Vision and Pattern Recognition",
       "url": "https://doi.org/10.1109/CVPR52729.2023.01548"
     },
     {
       "title": "Masked Feature Prediction for Self-Supervised Visual Pre-Training",
       "year": 2021,
-      "citationCount": 922,
+      "citationCount": 925,
       "venue": "Computer Vision and Pattern Recognition",
       "url": "https://doi.org/10.1109/CVPR52688.2022.01426"
     }
@@ -753,21 +753,21 @@
     {
       "title": "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture",
       "year": 2023,
-      "citationCount": 1655,
+      "citationCount": 1721,
       "venue": "Computer Vision and Pattern Recognition",
       "url": "https://doi.org/10.1109/CVPR52729.2023.01499"
     },
     {
       "title": "Movie Gen: A Cast of Media Foundation Models",
       "year": 2024,
-      "citationCount": 746,
+      "citationCount": 760,
       "venue": null,
       "url": "https://www.semanticscholar.org/paper/ed92a7be6b2acc36baf0ed43454a97dbade0c893"
     },
     {
       "title": "Emu Video: Factorizing Text-to-Video Generation by Explicit Image Conditioning",
       "year": 2023,
-      "citationCount": 301,
+      "citationCount": 305,
       "venue": "European Conference on Computer Vision",
       "url": "https://doi.org/10.48550/arXiv.2311.10709"
     },
@@ -902,16 +902,23 @@
     {
       "title": "CortenMM: Efficient Memory Management with Strong Correctness Guarantees",
       "year": 2025,
-      "citationCount": 10,
+      "citationCount": 13,
       "venue": "Symposium on Operating Systems Principles",
       "url": "https://doi.org/10.1145/3731569.3764836"
     },
     {
       "title": "PipeOffload: Improving Scalability of Pipeline Parallelism with Memory Optimization",
       "year": 2025,
-      "citationCount": 10,
+      "citationCount": 13,
       "venue": "International Conference on Machine Learning",
       "url": "https://doi.org/10.48550/arXiv.2503.01328"
+    },
+    {
+      "title": "EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions",
+      "year": 2025,
+      "citationCount": 7,
+      "venue": "Proceedings of the Eighth Fact Extraction and VERification Workshop (FEVER)",
+      "url": "https://doi.org/10.48550/arXiv.2505.16576"
     },
     {
       "title": "KVerus: Scalable and Resilient Formal Verification Proof Generation for Rust Code",
@@ -921,18 +928,11 @@
       "url": "https://doi.org/10.1145/3832783.3834503"
     },
     {
-      "title": "EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions",
-      "year": 2025,
-      "citationCount": 4,
-      "venue": "Proceedings of the Eighth Fact Extraction and VERification Workshop (FEVER)",
-      "url": "https://doi.org/10.48550/arXiv.2505.16576"
-    },
-    {
-      "title": "StarVerus: LLM-Powered Multi-Agent Collaboration for Industrial Rust Code Verification Automation",
+      "title": "Revisiting Parameter Server in LLM Post-Training",
       "year": 2026,
-      "citationCount": 3,
-      "venue": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
-      "url": "https://doi.org/10.1145/3770855.3818485"
+      "citationCount": 5,
+      "venue": "International Conference on Learning Representations",
+      "url": "https://doi.org/10.48550/arXiv.2601.19362"
     }
   ],
   "ayaan-naveed-malik": [
@@ -1088,7 +1088,7 @@
     {
       "title": "Perception Encoder: The best visual embeddings are not at the output of the network",
       "year": 2025,
-      "citationCount": 432,
+      "citationCount": 449,
       "venue": "Neural Information Processing Systems",
       "url": "https://doi.org/10.48550/arXiv.2504.13181"
     },
@@ -1162,35 +1162,35 @@
     {
       "title": "Fast3R: Towards 3D Reconstruction of 1000+ Images in One Forward Pass",
       "year": 2025,
-      "citationCount": 487,
+      "citationCount": 502,
       "venue": "Computer Vision and Pattern Recognition",
       "url": "https://doi.org/10.1109/CVPR52734.2025.02042"
     },
     {
       "title": "OpenEQA: Embodied Question Answering in the Era of Foundation Models",
       "year": 2024,
-      "citationCount": 450,
+      "citationCount": 464,
       "venue": "Computer Vision and Pattern Recognition",
       "url": "https://doi.org/10.1109/CVPR52733.2024.01560"
     },
     {
       "title": "Motif: Intrinsic Motivation from Artificial Intelligence Feedback",
       "year": 2023,
-      "citationCount": 123,
+      "citationCount": 124,
       "venue": "International Conference on Learning Representations",
       "url": "https://doi.org/10.48550/arXiv.2310.00166"
     },
     {
       "title": "Locate 3D: Real-World Object Localization via Self-Supervised Learning in 3D",
       "year": 2025,
-      "citationCount": 33,
+      "citationCount": 34,
       "venue": "International Conference on Machine Learning",
       "url": "https://doi.org/10.48550/arXiv.2504.14151"
     },
     {
       "title": "MaestroMotif: Skill Design from Artificial Intelligence Feedback",
       "year": 2024,
-      "citationCount": 24,
+      "citationCount": 25,
       "venue": "International Conference on Learning Representations",
       "url": "https://doi.org/10.48550/arXiv.2412.08542"
     }
@@ -1273,37 +1273,37 @@
     {
       "title": "LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels",
       "year": 2026,
-      "citationCount": 362,
+      "citationCount": 439,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2603.19312"
     },
     {
       "title": "Causal-JEPA: Learning World Models through Object-Level Latent Interventions",
       "year": 2026,
-      "citationCount": 35,
+      "citationCount": 37,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2602.11389"
     },
     {
-      "title": "stable-worldmodel: A Platform for Reproducible World Modeling Research and Evaluation",
-      "year": 2026,
-      "citationCount": 27,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2605.21800"
-    },
-    {
       "title": "Causal-JEPA: Learning World Models through Object-Level Latent Masking",
       "year": 2026,
-      "citationCount": 27,
+      "citationCount": 35,
       "venue": null,
       "url": "https://www.semanticscholar.org/paper/bed6ecff103c1a6f3a516d9b9d4847be8aff5294"
     },
     {
-      "title": "stable-pretraining-v1: Foundation Model Research Made Simple",
-      "year": 2025,
-      "citationCount": 12,
+      "title": "stable-worldmodel: A Platform for Reproducible World Modeling Research and Evaluation",
+      "year": 2026,
+      "citationCount": 33,
       "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2511.19484"
+      "url": "https://doi.org/10.48550/arXiv.2605.21800"
+    },
+    {
+      "title": "LpWM: A Case for Sparse Representations in World Models",
+      "year": 2026,
+      "citationCount": 14,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2608.22764"
     }
   ],
   "pedro-o-pinheiro": [],
@@ -1390,16 +1390,9 @@
       "url": "https://doi.org/10.48550/arXiv.2601.08808"
     },
     {
-      "title": "Flexible Language Modeling in Continuous Space with Transformer-based Autoregressive Flows",
-      "year": 2025,
-      "citationCount": 8,
-      "venue": "Neural Information Processing Systems",
-      "url": "https://doi.org/10.48550/arXiv.2507.00425"
-    },
-    {
       "title": "Latent Reasoning with Normalizing Flows",
       "year": 2026,
-      "citationCount": 5,
+      "citationCount": 6,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2606.06447"
     },
@@ -1409,6 +1402,13 @@
       "citationCount": 2,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2511.12452"
+    },
+    {
+      "title": "Purify Before You Align: Improving Representation Alignment for Diffusion Models",
+      "year": 2026,
+      "citationCount": 1,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/48cb3f3103251bf435a5664b848c182c4d1a980f"
     },
     {
       "title": "JUICE: Unified Multimodal Modeling in Pretrained Representation Spaces",
@@ -1422,35 +1422,35 @@
     {
       "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
       "year": 2025,
-      "citationCount": 1095,
+      "citationCount": 1232,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2506.09985"
     },
     {
-      "title": "Revisiting Feature Prediction for Learning Visual Representations from Video",
-      "year": 2024,
-      "citationCount": 718,
-      "venue": "Trans. Mach. Learn. Res.",
-      "url": "https://doi.org/10.48550/arXiv.2404.08471"
-    },
-    {
       "title": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
       "year": 2026,
-      "citationCount": 175,
+      "citationCount": 213,
       "venue": "European Conference on Computer Vision",
       "url": "https://doi.org/10.48550/arXiv.2603.14482"
     },
     {
       "title": "Hierarchical Planning with Latent World Models",
       "year": 2026,
-      "citationCount": 57,
+      "citationCount": 66,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2604.03208"
     },
     {
+      "title": "Modeling Caption Diversity in Contrastive Vision-Language Pretraining",
+      "year": 2024,
+      "citationCount": 54,
+      "venue": "International Conference on Machine Learning",
+      "url": "https://doi.org/10.48550/arXiv.2405.00740"
+    },
+    {
       "title": "A Shortcut-aware Video-QA Benchmark for Physical Understanding via Minimal Video Pairs",
       "year": 2025,
-      "citationCount": 33,
+      "citationCount": 39,
       "venue": "Trans. Mach. Learn. Res.",
       "url": "https://doi.org/10.48550/arXiv.2506.09987"
     }

@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-11-21T14:39:44.585Z",
+  "generatedAt": "2026-11-28T15:35:25.521Z",
   "papers": [
+    {
+      "paperId": "e7646524df3e7e81af684c20035901daf1e99ecf",
+      "title": "Noise-Level Adjacency in Diffusion Training",
+      "teamAuthors": [
+        {
+          "slug": "jiatao-gu",
+          "name": "Jiatao Gu"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Tin-Yan Tsui",
+          "authorId": "2472423180",
+          "slug": null
+        },
+        {
+          "name": "Jia-Tao Gu",
+          "authorId": "2287733778",
+          "slug": "jiatao-gu"
+        },
+        {
+          "name": "Ling-Jie Liu",
+          "authorId": "2319133028",
+          "slug": null
+        }
+      ],
+      "memberSlug": "jiatao-gu",
+      "memberName": "Jiatao Gu",
+      "publicationDate": "2026-11-23",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/e7646524df3e7e81af684c20035901daf1e99ecf",
+      "citationCount": 0,
+      "tldr": "It is shown that the order of the noise levels enters a diffusion model through adjacency, with its direction being a design choice, with its direction being a design choice.",
+      "abstract": "Diffusion models train one network across all noise levels, although their training objective is pointwise in the noise level. If training on each pair of adjacent levels were an independent problem, separate networks with the same total parameter count would be expected to match one shared network. But in practice, on images, sharing weights across levels gives better results, which hints at an implicit dependence on their order. An order fixes both which levels are adjacent and the direction in which they run. In this paper, we show that, of the two, the benefit of sharing rests on adjacency in the noise-level embedding. The fitting error of a shared network is bounded below by the distances between neighbouring posterior means, minus the change the network can make between neighbouring embeddings. We first distinguish adjacency from direction: on a Gaussian mixture and CIFAR-10, reversing the embeddings keeps every neighbour and leaves the fitting error unchanged, whereas shuffling them raises it. Second, we rule out sharing between distant levels as the source of the benefit: separate networks on contiguous ranges match the shared network at its width, and with the parameters f"
+    },
     {
       "paperId": "5d61c45c14456aeb9689ec80aeae5152931387b1",
       "title": "Counterfactual World Models: JEPAs That Reason About\"What If\"",
@@ -96,6 +132,61 @@
       "citationCount": 0,
       "tldr": "Hierarchical Diffusion Transformers (HiT) is introduced, which progressively group related tokens and represent each group with a single token, suggesting that learning a visual hierarchy within the generator breaks down the barrier to stronger image generation without external visual pretraining.",
       "abstract": "Pixel-space diffusion learns visual representations and image generation jointly in a single end-to-end training stage, without a separately pretrained visual encoder. However, plain pixel-space Transformers still trail leading two-stage latent diffusion models in generation quality and training efficiency. We hypothesize that part of this gap arises from retaining one token per patch throughout the backbone, which does not explicitly encourage a visual hierarchy that summarizes related content at progressively coarser levels. To address this, we introduce Hierarchical Diffusion Transformers (HiT), which progressively group related tokens and represent each group with a single token. The main Transformer bottleneck processes these compact group tokens, and ungrouping restores features to their original image positions. A compression budget regulates the average compression ratio across the batch, allowing group memberships and counts to vary across images and diffusion timesteps during both training and generation. The model exhibits emergent semantic structure, learning to group coherent objects and object parts without segmentation labels. In text-to-image generation, HiT further"
+    },
+    {
+      "paperId": "121839d39c89cf6d864b9140b990f73c604d55ee",
+      "title": "Making Preemption Productive in Long-Output LLM Serving",
+      "teamAuthors": [
+        {
+          "slug": "xinyi-wan",
+          "name": "Xinyi Wan"
+        },
+        {
+          "slug": "min-lin",
+          "name": "Min Lin"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Zi-Ji Shi",
+          "authorId": "2328255888",
+          "slug": null
+        },
+        {
+          "name": "Xin-Yi Wan",
+          "authorId": "2280067114",
+          "slug": "xinyi-wan"
+        },
+        {
+          "name": "Chao-Yi Ruan",
+          "authorId": "51510890",
+          "slug": null
+        },
+        {
+          "name": "Guang-Xing Huang",
+          "authorId": "2280095195",
+          "slug": null
+        },
+        {
+          "name": "Min Lin",
+          "authorId": "2280098037",
+          "slug": "min-lin"
+        },
+        {
+          "name": "Jia-Lin Li",
+          "authorId": "2381557755",
+          "slug": null
+        }
+      ],
+      "memberSlug": "xinyi-wan",
+      "memberName": "Xinyi Wan",
+      "publicationDate": "2026-11-15",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/121839d39c89cf6d864b9140b990f73c604d55ee",
+      "citationCount": 0,
+      "tldr": "Stint is presented, a serving system that preserves a preempted request's work, bounds how long it waits, and gives it fresh output after it returns, and on olympiad-math replays with Qwen3-32B on H200 GPUs, no request pauses for more than 50 seconds under Stint and p99 time per output token falls.",
+      "abstract": "Reasoning LLMs generate long outputs whose key--value (KV) caches occupy GPU memory for minutes. When memory fills, the server preempts requests, and a preempted request can repeatedly lose and recover its state while producing little new output. We call this behavior KV thrashing. In certain cases, existing systems leave more than a fifth of requests stalled for over a minute. Because preemption cannot be avoided without delaying admission, we ask how to make it productive. We present Stint, a serving system that preserves a preempted request's work, bounds how long it waits, and gives it fresh output after it returns. Stint stores fixed-length KV snapshots in a contiguity-first CPU pool with an exact-extent allocator, and moves them with fused K/V gather/scatter kernels and double buffering. Age-based readmission brings stalled requests back, and protection gives them a turn of fresh decoding before another preemption. Remaining-length estimates from decoding hidden states guide victim selection. On olympiad-math replays with Qwen3-32B on H200 GPUs, no request pauses for more than 50 seconds under Stint and p99 time per output token falls by 50.7\\% relative to recomputation in th"
     },
     {
       "paperId": "f8f6811acc4b66b06348910f8a1d54e68e312d7c",
@@ -759,52 +850,6 @@
       "abstract": "Most unified multimodal models treat images and text asymmetrically: a pretrained language model generates text, an attached diffusion head generates images, and outputs that contain both are produced in a fixed order, so the first output cannot adapt to the second. We ask whether both modalities can instead be generated by one process that is trained on them jointly from scratch. Pretrained encoder spaces hold both modalities in one continuous form and carry knowledge learned at scale, and recent work finds them effective as generative targets for vision and language. We therefore model the joint distribution directly in these spaces. We introduce JUICE (Joint Unified multimodal modeling In Continuous Encoder spaces), a single flow matching Transformer over frozen image and text representations, in which each modality has its own noise level. Which modalities are clean and which are generated then decides the task: image generation, captioning, visual question answering, or joint generation. Controlled pretraining runs test each design choice. At equal guidance, generating text as continuous states leaves image generation intact (48.41 GenEval, against 47.86 for a model trained on"
     },
     {
-      "paperId": "a133f958e29b04eeb8d61f814cf1c60f3f254c6b",
-      "title": "World Models with Configurable Perception",
-      "teamAuthors": [
-        {
-          "slug": "pascale-fung",
-          "name": "Pascale Fung"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Yi-Jun Shen",
-          "authorId": "2314339524",
-          "slug": null
-        },
-        {
-          "name": "De-Long Chen",
-          "authorId": "2243101953",
-          "slug": null
-        },
-        {
-          "name": "Xian-Ming Hu",
-          "authorId": "2276742198",
-          "slug": null
-        },
-        {
-          "name": "Kai Zhang",
-          "authorId": "2322484386",
-          "slug": null
-        },
-        {
-          "name": "Pascale Fung",
-          "authorId": "2308480659",
-          "slug": "pascale-fung"
-        }
-      ],
-      "memberSlug": "pascale-fung",
-      "memberName": "Pascale Fung",
-      "publicationDate": "2026-10-20",
-      "year": 2026,
-      "venue": null,
-      "url": "https://www.semanticscholar.org/paper/a133f958e29b04eeb8d61f814cf1c60f3f254c6b",
-      "citationCount": 0,
-      "tldr": "Consistent gains in physical-quantity probing and distracted-to-clean retrieval indicate that ConfigWM learns states that preserve task-relevant information while remaining robust to distractors, supporting reliable world modeling and planning in noisy worlds.",
-      "abstract": "Real-world observations are noisy and often contain excessive task-irrelevant information. Effective world modeling and planning need to abstract observations into world state representations while filtering out irrelevant information. However, encoders in existing world models are typically non-adaptive, leading to state representations that are easily distracted by task-irrelevant information. As a result, the model may not selectively filter observations to cater to different task demands. To address this problem, we introduce ConfigWM, which realizes configurable perception through task-conditioned state extraction. Given a language description of the task at hand, ConfigWM uses it as a configuration signal to steer how visual embeddings are mapped into a task-specific state space, selectively preserving information relevant to the current task while suppressing task-irrelevant variations. Action-conditioned dynamics are then learned in this task-specific state space for planning. We evaluate ConfigWM in environments with increasing levels of distraction. While existing methods exhibit substantial declines in planning success rate as the environments become increasingly noisy, "
-    },
-    {
       "paperId": "19591bb8117dc4ad3c98bb21dde7b09111163eda",
       "title": "LaLa-World: Scaling Latent World Models with Natural Language Actions",
       "teamAuthors": [
@@ -864,6 +909,52 @@
       "citationCount": 0,
       "tldr": "This paper shows that JEPA-style latent world models (LWMs) can learn across diverse domains and data sources by adopting the language-conditioned interface of video generation models by introducing LaLa-World, a Language-conditioned Latent World model that learns from simulation and robot trajectories together with broader image and video data.",
       "abstract": "This paper shows that JEPA-style latent world models (LWMs) can learn across diverse domains and data sources by adopting the language-conditioned interface of video generation models. We establish this approach as an effective and efficient basis for planning with imagination and downstream policy fine-tuning. To this end, we introduce LaLa-World, a Language-conditioned Latent World model that learns from simulation and robot trajectories together with broader image and video data. Two designs make this work. First, we describe both numerical actions and visual changes in language, enabling joint training of a single future predictor across heterogeneous datasets. Second, we build the predictor on a language model, allowing it to interpret language conditions while predicting future latent states. The resulting predictor achieves higher average MPC planning performance than existing LWMs trained separately for each domain or task. Adding image and video data further improves average planning performance and robustness to action phrasing. In a matched comparison with an RAEv2-based video generation model baseline, LaLa-World reaches comparable planning performance with $6\\times$ le"
+    },
+    {
+      "paperId": "a133f958e29b04eeb8d61f814cf1c60f3f254c6b",
+      "title": "World Models with Configurable Perception",
+      "teamAuthors": [
+        {
+          "slug": "pascale-fung",
+          "name": "Pascale Fung"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Yi-Jun Shen",
+          "authorId": "2314339524",
+          "slug": null
+        },
+        {
+          "name": "De-Long Chen",
+          "authorId": "2243101953",
+          "slug": null
+        },
+        {
+          "name": "Xian-Ming Hu",
+          "authorId": "2276742198",
+          "slug": null
+        },
+        {
+          "name": "Kai Zhang",
+          "authorId": "2322484386",
+          "slug": null
+        },
+        {
+          "name": "Pascale Fung",
+          "authorId": "2308480659",
+          "slug": "pascale-fung"
+        }
+      ],
+      "memberSlug": "pascale-fung",
+      "memberName": "Pascale Fung",
+      "publicationDate": "2026-10-20",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/a133f958e29b04eeb8d61f814cf1c60f3f254c6b",
+      "citationCount": 0,
+      "tldr": "Consistent gains in physical-quantity probing and distracted-to-clean retrieval indicate that ConfigWM learns states that preserve task-relevant information while remaining robust to distractors, supporting reliable world modeling and planning in noisy worlds.",
+      "abstract": "Real-world observations are noisy and often contain excessive task-irrelevant information. Effective world modeling and planning need to abstract observations into world state representations while filtering out irrelevant information. However, encoders in existing world models are typically non-adaptive, leading to state representations that are easily distracted by task-irrelevant information. As a result, the model may not selectively filter observations to cater to different task demands. To address this problem, we introduce ConfigWM, which realizes configurable perception through task-conditioned state extraction. Given a language description of the task at hand, ConfigWM uses it as a configuration signal to steer how visual embeddings are mapped into a task-specific state space, selectively preserving information relevant to the current task while suppressing task-irrelevant variations. Action-conditioned dynamics are then learned in this task-specific state space for planning. We evaluate ConfigWM in environments with increasing levels of distraction. While existing methods exhibit substantial declines in planning success rate as the environments become increasingly noisy, "
     },
     {
       "paperId": "5640528f5d1029420c0bd8bd7dbe4a779ca58d71",
@@ -2588,6 +2679,46 @@
       "abstract": "Representation alignment improves and accelerates diffusion training by encouraging intermediate features to match a pretrained visual encoder. However, standard alignment matches pretrained representations without distinguishing what information may be more useful for generation. We introduce local appearance purification (LAP), which improves generation quality and makes encoders such as MAE more effective alignment targets by removing locally predictable content and aligning to the residual. LAP modifies only the alignment target, and requires no changes to diffusion training or inference. Through controlled interventions within a fixed encoder, we show that effective alignment depends on what information the target emphasizes, not simply how much image information it contains. Our theory gives a variational interpretation of standard alignment and, for fixed local predictors, a sum of token-wise information bounds conditioned on local appearance. To understand why purification benefits some encoders more than others, we derive an exact constant-readout test that measures how well the target can be matched without using the diffusion model's hidden state. LAP improves generation"
     },
     {
+      "paperId": "537fc1713d2d1b38f9e7706a40503603c1bb8a8d",
+      "title": "LeHami: Symplectic Latent Dynamics Toward Long-Horizon Rollouts in World Models",
+      "teamAuthors": [
+        {
+          "slug": "randall-balestriero",
+          "name": "Randall Balestriero"
+        },
+        {
+          "slug": "yann-lecun",
+          "name": "Yann LeCun"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Romina Yalovetzky",
+          "authorId": "2126058928",
+          "slug": null
+        },
+        {
+          "name": "Randall Balestriero",
+          "authorId": "3201463",
+          "slug": "randall-balestriero"
+        },
+        {
+          "name": "Yann LeCun",
+          "authorId": "1688882",
+          "slug": "yann-lecun"
+        }
+      ],
+      "memberSlug": "yann-lecun",
+      "memberName": "Yann LeCun",
+      "publicationDate": "2026-10-11",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/537fc1713d2d1b38f9e7706a40503603c1bb8a8d",
+      "citationCount": 1,
+      "tldr": "It is shown how geometric structure can provide inference-time guarantees that are complementary to representation regularization in latent world models and how geometric structure can provide inference-time guarantees that are complementary to representation regularization in latent world models.",
+      "abstract": "Joint-embedding predictive architectures (JEPAs) learn world models in latent space, but unconstrained autoregressive predictors may contract the latent distribution over long rollouts. We introduce Symplectic Hamiltonian JEPA (LeHami), which replaces the standard predictor with an action-conditioned Hamiltonian flow over a structured latent state (q, p) integrated using an exactly symplectic leapfrog step. This construction preserves phase-space volume at every rollout step and rules out uniform contraction, asymptotically stable fixed points, and merging of distinct latent states, independently of the learned parameters or action sequence. We obtain the momentum-like component from temporal derivatives of the learned position-like representation, providing an explicit second-order state for prediction and control. We measure rollout collapse on the data, with four ratios of the rollout to the truth, on five environments learned from pixels: conservative and actuated pendulums, a mass-spring, a two-body system and a cart pole. With the encoder and latent state held fixed, an MLP and a transformer predictor contract the rollout on every environment, while LeHami's rollouts do not m"
+    },
+    {
       "paperId": "afccda846d7dbe8f1ba666043ef30586ace10557",
       "title": "LeHami: Symplectic Latent Dynamics for World Models",
       "teamAuthors": [
@@ -2704,6 +2835,72 @@
       "citationCount": 1,
       "tldr": "Through stage-by-stage analysis of agent trajectories, it is shown that the biggest bottleneck is identifying the buggy behavior: agents often reach the relevant feature but never trigger the failure or fail to recognize it.",
       "abstract": "Coding agents increasingly interact with users by generating interactive software on the fly rather than replying in text, yet many bugs in such software reveal themselves only after multi-step interactions. Today, users must discover these bugs and wait for fixes, making the development loop slow and expensive. Existing benchmarks typically assume the bugs have already been identified, leaving agents'ability to find interaction-dependent failures largely unevaluated. We introduce SWEeper-Bench, 200 tasks built from real bug fixes in 200 widely used open-source web applications. Each task gives the agent only the codebase and an open-ended request such as\"Find and fix issues in Focalboard's board sharing and membership.\"Because these bugs are hard to detect from code alone, agents must design interactive tests to uncover them. An agentic verifier then judges each repair by what a user would observe in the browser. The best of 15 frontier agents passes only 59.0% of tasks. Through stage-by-stage analysis of agent trajectories, we show that the biggest bottleneck is identifying the buggy behavior: agents often reach the relevant feature but never trigger the failure or fail to recogn"
+    },
+    {
+      "paperId": "31418efab6a8d389afed475d40b5618945c2853b",
+      "title": "Beyond Benchmarks: A Case Study of LLM-Generated Verus Specification Failures on Asterinas Vostd",
+      "teamAuthors": [
+        {
+          "slug": "xinyi-wan",
+          "name": "Xinyi Wan"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Du-Gang Liu",
+          "authorId": "66953961",
+          "slug": null
+        },
+        {
+          "name": "Ding Wang",
+          "authorId": "2455799620",
+          "slug": null
+        },
+        {
+          "name": "Chao Jiang",
+          "authorId": "145755239",
+          "slug": null
+        },
+        {
+          "name": "Cheng Wen",
+          "authorId": "2068033261",
+          "slug": null
+        },
+        {
+          "name": "Zhi-Wu Xu",
+          "authorId": "2290622075",
+          "slug": null
+        },
+        {
+          "name": "Ming Zhong",
+          "authorId": "2106680008",
+          "slug": null
+        },
+        {
+          "name": "Yu-Wei Liu",
+          "authorId": "2108398591",
+          "slug": null
+        },
+        {
+          "name": "Xin-Yi Wan",
+          "authorId": "2280067114",
+          "slug": "xinyi-wan"
+        },
+        {
+          "name": "Lin Huang",
+          "authorId": "2220807030",
+          "slug": null
+        }
+      ],
+      "memberSlug": "xinyi-wan",
+      "memberName": "Xinyi Wan",
+      "publicationDate": "2026-10-07",
+      "year": 2026,
+      "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
+      "url": "https://doi.org/10.1145/3832783.3834504",
+      "citationCount": 0,
+      "tldr": "It is shown that LLM-generated specifications fail not merely because industrial code is harder, but because failures are structured, stage-dependent, and often repaired in the wrong direction, and future evaluation and tooling should move beyond final pass/fail outcomes and account for where specifications break.",
+      "abstract": "Large language models (LLMs) have recently shown promise in automating formal specification generation, but their effectiveness has mainly been demonstrated on self-contained benchmark tasks. This paper examines the changes that occur when LLM-generated specifications are applied to an industrial verification project. To answer this question, we conducted experiments on Asterinas OSTD's Vostd repository, a Rust-based OS-kernel verification codebase built around cross-file dependencies and Entity--Model proof abstractions. We analyze six formal verification targets spanning 156 function-level tasks, 50 Rust source files, and 7,149 lines of code; the failure corpus contains 1,587 reviewed failure episodes nested within 270 model-specific repair traces produced by DeepSeek-V4-Flash, GPT-4o, and Qwen-Coder. Our results show that existing methods effective on benchmarks face significant challenges on Vostd, and that framework customization for industrial validation is necessary and has considerable potential. LLM-generated specifications break in systematic rather than random ways: they cluster across four verification stages (i.e., repository integration, Verus legality, semantic model"
     },
     {
       "paperId": "58f8d85aa1d5eb1272c795523a70273c0f8f6dad",
@@ -2870,72 +3067,6 @@
       "citationCount": 1,
       "tldr": "This work presents RoboJEPA, a world model based on the Joint Embedding Predictive Architecture and trained on a large-scale dataset spanning 12 robotic embodiments and shows that RoboJEPA's imagination error, the error of its latent rollouts, follows a second-order power law in compute, allowing it to predict model quality well beyond the scale at which the law is fit.",
       "abstract": "Latent world models have shown a remarkable ability to predict future states and to plan in the real world. In practice, however, we lack a principled way to estimate how their capabilities scale with model size, data, and compute, an open problem that slows progress in the field. In this work we present RoboJEPA, a world model based on the Joint Embedding Predictive Architecture (JEPA) and trained on a large-scale dataset spanning 12 robotic embodiments. We show that RoboJEPA's imagination error, the error of its latent rollouts, follows a second-order power law in compute, allowing us to predict model quality well beyond the scale at which the law is fit. We further show that downstream robotic planning performance improves predictably with compute, and that imagination error is strongly correlated with it, making it a reliable proxy for real-robot evaluation. Finally, we demonstrate that latent world models can be deployed zero-shot as robotic agents, planning toward a single goal image to solve tasks requiring long-horizon planning on real hardware. We release all model checkpoints together with our training and robot deployment code. To our knowledge, this is the first work to"
-    },
-    {
-      "paperId": "31418efab6a8d389afed475d40b5618945c2853b",
-      "title": "Beyond Benchmarks: A Case Study of LLM-Generated Verus Specification Failures on Asterinas Vostd",
-      "teamAuthors": [
-        {
-          "slug": "xinyi-wan",
-          "name": "Xinyi Wan"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Du-Gang Liu",
-          "authorId": "66953961",
-          "slug": null
-        },
-        {
-          "name": "Ding Wang",
-          "authorId": "2455799620",
-          "slug": null
-        },
-        {
-          "name": "Chao Jiang",
-          "authorId": "145755239",
-          "slug": null
-        },
-        {
-          "name": "Cheng Wen",
-          "authorId": "2068033261",
-          "slug": null
-        },
-        {
-          "name": "Zhi-Wu Xu",
-          "authorId": "2290622075",
-          "slug": null
-        },
-        {
-          "name": "Ming Zhong",
-          "authorId": "2106680008",
-          "slug": null
-        },
-        {
-          "name": "Yu-Wei Liu",
-          "authorId": "2108398591",
-          "slug": null
-        },
-        {
-          "name": "Xin-Yi Wan",
-          "authorId": "2280067114",
-          "slug": "xinyi-wan"
-        },
-        {
-          "name": "Lin Huang",
-          "authorId": "2220807030",
-          "slug": null
-        }
-      ],
-      "memberSlug": "xinyi-wan",
-      "memberName": "Xinyi Wan",
-      "publicationDate": "2026-10-07",
-      "year": 2026,
-      "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
-      "url": "https://doi.org/10.1145/3832783.3834504",
-      "citationCount": 0,
-      "tldr": "It is shown that LLM-generated specifications fail not merely because industrial code is harder, but because failures are structured, stage-dependent, and often repaired in the wrong direction, and future evaluation and tooling should move beyond final pass/fail outcomes and account for where specifications break.",
-      "abstract": "Large language models (LLMs) have recently shown promise in automating formal specification generation, but their effectiveness has mainly been demonstrated on self-contained benchmark tasks. This paper examines the changes that occur when LLM-generated specifications are applied to an industrial verification project. To answer this question, we conducted experiments on Asterinas OSTD's Vostd repository, a Rust-based OS-kernel verification codebase built around cross-file dependencies and Entity--Model proof abstractions. We analyze six formal verification targets spanning 156 function-level tasks, 50 Rust source files, and 7,149 lines of code; the failure corpus contains 1,587 reviewed failure episodes nested within 270 model-specific repair traces produced by DeepSeek-V4-Flash, GPT-4o, and Qwen-Coder. Our results show that existing methods effective on benchmarks face significant challenges on Vostd, and that framework customization for industrial validation is necessary and has considerable potential. LLM-generated specifications break in systematic rather than random ways: they cluster across four verification stages (i.e., repository integration, Verus legality, semantic model"
     },
     {
       "paperId": "8b39cf2adfbecf073108ad70a67b45c0fd6bef67",
@@ -5681,98 +5812,6 @@
       "abstract": "Code repair is an important capability for language models (LMs): given a buggy program and unit tests, an LM must produce a fixed program that passes the tests. Because code repair data is limited, we aim to scale supervision by using an LM to generate bug--fix tasks. We propose __generator--fixer self-play__, in which a single model is trained with reinforcement learning to generate bugs and fix them. As the fixer improves, the generator adapts to produce more difficult bugs, yielding an automatic curriculum. To test whether this curriculum generalizes, we introduce BugSourceBench, a repair benchmark spanning realistic bug sources: bugs in human-written code, LM-generated code, and human-edited LM-generated code. On BugSourceBench, we find that self-play drifts toward difficult but unrealistic bugs, improving on synthetic bugs but degrading on human-authored ones. We propose Anchored Self-Play (ASP), which anchors self-play with a small reference set by adding a code-embedding similarity reward for generation and mixing reference bugs into fixer training. Across bug sources, ASP achieves the best fix rates, improving average fix rate over standard self-play by $+24\\%$ relative / "
     },
     {
-      "paperId": "a2a082e5e54309fa08f368e0b7a7661b3eabfa00",
-      "title": "J-ToRL: Tool-Integrated LLM-as-a-Judge via Reinforcement Learning",
-      "teamAuthors": [
-        {
-          "slug": "pascale-fung",
-          "name": "Pascale Fung"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Bryan Wilie",
-          "authorId": "150048491",
-          "slug": null
-        },
-        {
-          "name": "Tiezheng Yu",
-          "authorId": "1660855299",
-          "slug": null
-        },
-        {
-          "name": "Gerry Windiarto Mohamad Dunda",
-          "authorId": "2337975703",
-          "slug": null
-        },
-        {
-          "name": "Jie-Run Chen",
-          "authorId": "2373969710",
-          "slug": null
-        },
-        {
-          "name": "Chao-Fan Tao",
-          "authorId": "2372822152",
-          "slug": null
-        },
-        {
-          "name": "Yan Xu",
-          "authorId": "98271906",
-          "slug": null
-        },
-        {
-          "name": "Jun-Xian He",
-          "authorId": "2309114644",
-          "slug": null
-        },
-        {
-          "name": "Pascale Fung",
-          "authorId": "2057151752",
-          "slug": "pascale-fung"
-        }
-      ],
-      "memberSlug": "pascale-fung",
-      "memberName": "Pascale Fung",
-      "publicationDate": null,
-      "year": 2026,
-      "venue": "Volume 1",
-      "url": "https://doi.org/10.18653/2026.aacl-long.46",
-      "citationCount": 0,
-      "tldr": null,
-      "abstract": null
-    },
-    {
-      "paperId": "1fd17e33165f4509a6e0b890ecb6483b9b7d844a",
-      "title": "Learning Abstractions: A Conversation with Yann LeCun",
-      "teamAuthors": [
-        {
-          "slug": "yann-lecun",
-          "name": "Yann LeCun"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Yann LeCun",
-          "authorId": "2252537770",
-          "slug": "yann-lecun"
-        },
-        {
-          "name": "J. Manyika",
-          "authorId": "144605904",
-          "slug": null
-        }
-      ],
-      "memberSlug": "yann-lecun",
-      "memberName": "Yann LeCun",
-      "publicationDate": null,
-      "year": 2026,
-      "venue": "Daedalus",
-      "url": "https://doi.org/10.1162/daed.a.972",
-      "citationCount": 0,
-      "tldr": null,
-      "abstract": null
-    },
-    {
       "paperId": "7d909170d91e1b35b4b9a8ac01731d7aed2cd53e",
       "title": "Causal-JEPA: Learning World Models through Object-Level Latent Interventions",
       "teamAuthors": [
@@ -5824,6 +5863,37 @@
       "url": "https://doi.org/10.48550/arXiv.2602.11389",
       "citationCount": 35,
       "tldr": "C-JEPA is a simple and flexible object-centric world model that extends masked joint embedding prediction from image patches to object-centric representations and induces latent interventions with counterfactual-like effects and prevents shortcut solutions, making interaction reasoning essential.",
+      "abstract": null
+    },
+    {
+      "paperId": "1fd17e33165f4509a6e0b890ecb6483b9b7d844a",
+      "title": "Learning Abstractions: A Conversation with Yann LeCun",
+      "teamAuthors": [
+        {
+          "slug": "yann-lecun",
+          "name": "Yann LeCun"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Yann LeCun",
+          "authorId": "2252537770",
+          "slug": "yann-lecun"
+        },
+        {
+          "name": "J. Manyika",
+          "authorId": "144605904",
+          "slug": null
+        }
+      ],
+      "memberSlug": "yann-lecun",
+      "memberName": "Yann LeCun",
+      "publicationDate": null,
+      "year": 2026,
+      "venue": "Daedalus",
+      "url": "https://doi.org/10.1162/daed.a.972",
+      "citationCount": 0,
+      "tldr": null,
       "abstract": null
     },
     {
@@ -6400,6 +6470,67 @@
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2605.13986",
       "citationCount": 57,
+      "tldr": null,
+      "abstract": null
+    },
+    {
+      "paperId": "a2a082e5e54309fa08f368e0b7a7661b3eabfa00",
+      "title": "J-ToRL: Tool-Integrated LLM-as-a-Judge via Reinforcement Learning",
+      "teamAuthors": [
+        {
+          "slug": "pascale-fung",
+          "name": "Pascale Fung"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Bryan Wilie",
+          "authorId": "150048491",
+          "slug": null
+        },
+        {
+          "name": "Tiezheng Yu",
+          "authorId": "1660855299",
+          "slug": null
+        },
+        {
+          "name": "Gerry Windiarto Mohamad Dunda",
+          "authorId": "2337975703",
+          "slug": null
+        },
+        {
+          "name": "Jie-Run Chen",
+          "authorId": "2373969710",
+          "slug": null
+        },
+        {
+          "name": "Chao-Fan Tao",
+          "authorId": "2372822152",
+          "slug": null
+        },
+        {
+          "name": "Yan Xu",
+          "authorId": "98271906",
+          "slug": null
+        },
+        {
+          "name": "Jun-Xian He",
+          "authorId": "2309114644",
+          "slug": null
+        },
+        {
+          "name": "Pascale Fung",
+          "authorId": "2057151752",
+          "slug": "pascale-fung"
+        }
+      ],
+      "memberSlug": "pascale-fung",
+      "memberName": "Pascale Fung",
+      "publicationDate": null,
+      "year": 2026,
+      "venue": "Volume 1",
+      "url": "https://doi.org/10.18653/2026.aacl-long.46",
+      "citationCount": 0,
       "tldr": null,
       "abstract": null
     },
@@ -10582,6 +10713,61 @@
       "abstract": "This paper investigates search in model-based reinforcement learning (RL). Conventional wisdom holds that long-term predictions and compounding errors are the primary obstacles for model-based RL. We challenge this view, showing that search is not a drop-in replacement for a learned policy. Surprisingly, we find that search can harm performance even when the model is highly accurate. Instead, we show that mitigating overestimation bias matters more than improving model or value function accuracy. Building on this insight, we identify that taking the minimum over an ensemble of value functions effectively addresses this bias and enables effective search, achieving state-of-the-art performance across multiple popular benchmark domains."
     },
     {
+      "paperId": "9ddc2b3cc7e2a165ada3ea880da3b7936c498122",
+      "title": "Revisiting Parameter Server in LLM Post-Training",
+      "teamAuthors": [
+        {
+          "slug": "xinyi-wan",
+          "name": "Xinyi Wan"
+        },
+        {
+          "slug": "min-lin",
+          "name": "Min Lin"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Xinyi Wan",
+          "authorId": "2280067114",
+          "slug": "xinyi-wan"
+        },
+        {
+          "name": "Penghui Qi",
+          "authorId": "2280066330",
+          "slug": null
+        },
+        {
+          "name": "Guangxing Huang",
+          "authorId": "2280095195",
+          "slug": null
+        },
+        {
+          "name": "Chaoyi Ruan",
+          "authorId": "51510890",
+          "slug": null
+        },
+        {
+          "name": "Min Lin",
+          "authorId": "2280098037",
+          "slug": "min-lin"
+        },
+        {
+          "name": "Jialin Li",
+          "authorId": "2381557755",
+          "slug": null
+        }
+      ],
+      "memberSlug": "xinyi-wan",
+      "memberName": "Xinyi Wan",
+      "publicationDate": "2026-01-27",
+      "year": 2026,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2601.19362",
+      "citationCount": 2,
+      "tldr": "On-Demand Communication (ODC) is proposed, which adapts PS into Fully Sharded Data Parallel (FSDP) by replacing collective all-gather and reduce-scatter with direct point-to-point communication and is a superior fit for the prevalent imbalanced workloads in LLM post-training.",
+      "abstract": "Modern data parallel (DP) training favors collective communication over parameter servers (PS) for its simplicity and efficiency under balanced workloads. However, the balanced workload assumption no longer holds in large language model (LLM) post-training due to the high variance in sequence lengths. Under imbalanced workloads, collective communication creates synchronization barriers, leading to under-utilization of devices with smaller workloads. This change in training dynamics calls for a revisit of the PS paradigm for its robustness to such imbalance. We propose \\textbf{On-Demand Communication (ODC)}, which adapts PS into Fully Sharded Data Parallel (FSDP) by replacing collective all-gather and reduce-scatter with direct point-to-point communication. Compared to FSDP, ODC reduces the synchronization barrier from once per layer to once per minibatch and decouples the workload on each device so that faster workers are not stalled. It also enables simpler and more effective load balancing at the minibatch level. Across diverse LLM post-training tasks, ODC consistently improves device utilization and training throughput, achieving up to a 36\\% speedup over standard FSDP. These re"
+    },
+    {
       "paperId": "307fd51e30ef676c96a065122e2a4fb8696cc3f8",
       "title": "SAM Audio Judge: A Unified Multimodal Framework for Perceptual Evaluation of Audio Separation",
       "teamAuthors": [
@@ -10646,61 +10832,6 @@
       "citationCount": 5,
       "tldr": "The proposed evaluation metric, SAM Audio Judge (SAJ), is a multimodal fine-grained reference-free objective metric, which shows highly alignment with human perceptions.",
       "abstract": "The performance evaluation remains a complex challenge in audio separation, and existing evaluation metrics are often misaligned with human perception, course-grained, relying on ground truth signals. On the other hand, subjective listening tests remain the gold standard for real-world evaluation, but they are expensive, time-consuming, and difficult to scale. This paper addresses the growing need for automated systems capable of evaluating audio separation without human intervention. The proposed evaluation metric, SAM Audio Judge (SAJ), is a multimodal fine-grained reference-free objective metric, which shows highly alignment with human perceptions. SAJ supports three audio domains (speech, music and general sound events) and three prompt inputs (text, visual and span), covering four different dimensions of evaluation (recall, percision, faithfulness, and overall). SAM Audio Judge also shows potential applications in data filtering, pseudo-labeling large datasets and reranking in audio separation models. We release our code and pre-trained models at: https://github.com/facebookresearch/sam-audio."
-    },
-    {
-      "paperId": "9ddc2b3cc7e2a165ada3ea880da3b7936c498122",
-      "title": "Revisiting Parameter Server in LLM Post-Training",
-      "teamAuthors": [
-        {
-          "slug": "xinyi-wan",
-          "name": "Xinyi Wan"
-        },
-        {
-          "slug": "min-lin",
-          "name": "Min Lin"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Xinyi Wan",
-          "authorId": "2280067114",
-          "slug": "xinyi-wan"
-        },
-        {
-          "name": "Penghui Qi",
-          "authorId": "2280066330",
-          "slug": null
-        },
-        {
-          "name": "Guangxing Huang",
-          "authorId": "2280095195",
-          "slug": null
-        },
-        {
-          "name": "Chaoyi Ruan",
-          "authorId": "51510890",
-          "slug": null
-        },
-        {
-          "name": "Min Lin",
-          "authorId": "2280098037",
-          "slug": "min-lin"
-        },
-        {
-          "name": "Jialin Li",
-          "authorId": "2381557755",
-          "slug": null
-        }
-      ],
-      "memberSlug": "xinyi-wan",
-      "memberName": "Xinyi Wan",
-      "publicationDate": "2026-01-27",
-      "year": 2026,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2601.19362",
-      "citationCount": 2,
-      "tldr": "On-Demand Communication (ODC) is proposed, which adapts PS into Fully Sharded Data Parallel (FSDP) by replacing collective all-gather and reduce-scatter with direct point-to-point communication and is a superior fit for the prevalent imbalanced workloads in LLM post-training.",
-      "abstract": "Modern data parallel (DP) training favors collective communication over parameter servers (PS) for its simplicity and efficiency under balanced workloads. However, the balanced workload assumption no longer holds in large language model (LLM) post-training due to the high variance in sequence lengths. Under imbalanced workloads, collective communication creates synchronization barriers, leading to under-utilization of devices with smaller workloads. This change in training dynamics calls for a revisit of the PS paradigm for its robustness to such imbalance. We propose \\textbf{On-Demand Communication (ODC)}, which adapts PS into Fully Sharded Data Parallel (FSDP) by replacing collective all-gather and reduce-scatter with direct point-to-point communication. Compared to FSDP, ODC reduces the synchronization barrier from once per layer to once per minibatch and decouples the workload on each device so that faster workers are not stalled. It also enables simpler and more effective load balancing at the minibatch level. Across diverse LLM post-training tasks, ODC consistently improves device utilization and training throughput, achieving up to a 36\\% speedup over standard FSDP. These re"
     },
     {
       "paperId": "9d317102e82a43db4c461976c4ec914a1e423e90",
@@ -21501,52 +21632,6 @@
       "abstract": "Gradient-based optimization is the workhorse of deep learning, offering efficient and scalable training via backpropagation. However, exposing gradients during training can leak sensitive information about the underlying data, raising privacy and security concerns such as susceptibility to data poisoning attacks. In contrast, black-box optimization methods, which treat the model as an opaque function, relying solely on function evaluations to guide optimization, offer a promising alternative in scenarios where data access is restricted, adversarial risks are high, or overfitting is a concern. This paper introduces BBoxER, an evolutionary black-box method for LLM post-training that induces an information bottleneck via implicit compression of the training data. Leveraging the tractability of information flow, we provide non-vacuous generalization bounds and strong theoretical guarantees for robustness to data poisoning attacks and extraction attacks, while ensuring privacy by design. In experiments with LLMs, we demonstrate empirically that black-box optimization methods-despite the scalability and computational challenges inherent to black-box approaches-are able to learn, showing "
     },
     {
-      "paperId": "42793a3ad8f3d0ec9ad613417c1e7a2ed2999ece",
-      "title": "Types of stressors, stress-coping strategies, and personality traits as predictors of depression and anxiety among teachers in a suddenly stressful situation",
-      "teamAuthors": [
-        {
-          "slug": "ayaan-naveed-malik",
-          "name": "Ayaan Naveed Malik"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Beata Hintze",
-          "authorId": "34955172",
-          "slug": null
-        },
-        {
-          "name": "E. Cichoń",
-          "authorId": "48253985",
-          "slug": null
-        },
-        {
-          "name": "Anna Barczak",
-          "authorId": "2266918784",
-          "slug": null
-        },
-        {
-          "name": "A. Malik",
-          "authorId": "2276271702",
-          "slug": "ayaan-naveed-malik"
-        },
-        {
-          "name": "M. Gawrych",
-          "authorId": "2034245199",
-          "slug": null
-        }
-      ],
-      "memberSlug": "ayaan-naveed-malik",
-      "memberName": "Ayaan Naveed Malik",
-      "publicationDate": null,
-      "year": 2025,
-      "venue": "Journal of Health Inequalities",
-      "url": "https://doi.org/10.5114/jhi.2025.155418",
-      "citationCount": 0,
-      "tldr": null,
-      "abstract": null
-    },
-    {
       "paperId": "235d09c83de3b9e36a5aba57e99e604e4336770a",
       "title": "Top-n𝜎: Eliminating Noise in Logit Space for Robust Token Sampling of LLM",
       "teamAuthors": [
@@ -21686,6 +21771,169 @@
       "venue": "International Conference on Learning Representations",
       "url": "https://www.semanticscholar.org/paper/d1a47b22d36c1747ec88686a0301626119ec83a4",
       "citationCount": 5,
+      "tldr": null,
+      "abstract": null
+    },
+    {
+      "paperId": "751ef04264d661f6a59e49f3fbd181ac46ef5eed",
+      "title": "Asteria: Semantic-Aware Cross-Region Caching for Agentic LLM Tool Access",
+      "teamAuthors": [
+        {
+          "slug": "xinyi-wan",
+          "name": "Xinyi Wan"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Chaoyi Ruan",
+          "authorId": "51510890",
+          "slug": null
+        },
+        {
+          "name": "Chao Bi",
+          "authorId": "2187312290",
+          "slug": null
+        },
+        {
+          "name": "Kaiwen Zheng",
+          "authorId": "2329191804",
+          "slug": null
+        },
+        {
+          "name": "Ziji Shi",
+          "authorId": "2110010038",
+          "slug": null
+        },
+        {
+          "name": "Xinyi Wan",
+          "authorId": "2280067114",
+          "slug": "xinyi-wan"
+        },
+        {
+          "name": "Jialin Li",
+          "authorId": "2381557755",
+          "slug": null
+        }
+      ],
+      "memberSlug": "xinyi-wan",
+      "memberName": "Xinyi Wan",
+      "publicationDate": null,
+      "year": 2025,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2509.17360",
+      "citationCount": 2,
+      "tldr": "Asteria is introduced, a novel cross-region knowledge caching architecture for LLM agents that achieves up to a 3.6 × increase in throughput by maintaining cache hit rates of over 85%, while preserving accuracy virtually identical to non-cached baselines.",
+      "abstract": null
+    },
+    {
+      "paperId": "a990b37c970a48b71533db1f49f51310a07755cb",
+      "title": "ZeCO: Zero Communication Overhead Sequence Parallelism for Linear Attention",
+      "teamAuthors": [
+        {
+          "slug": "xinyi-wan",
+          "name": "Xinyi Wan"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Yuhong Chou",
+          "authorId": "2372426938",
+          "slug": null
+        },
+        {
+          "name": "Zehao Liu",
+          "authorId": "2373703992",
+          "slug": null
+        },
+        {
+          "name": "Ruijie Zhu",
+          "authorId": "2331769907",
+          "slug": null
+        },
+        {
+          "name": "Xinyi Wan",
+          "authorId": "2280067114",
+          "slug": "xinyi-wan"
+        },
+        {
+          "name": "Tianjian Li",
+          "authorId": "2372466776",
+          "slug": null
+        },
+        {
+          "name": "Congying Chu",
+          "authorId": "2374409019",
+          "slug": null
+        },
+        {
+          "name": "Qian Liu",
+          "authorId": "2378199472",
+          "slug": null
+        },
+        {
+          "name": "Jibin Wu",
+          "authorId": "47876444",
+          "slug": null
+        },
+        {
+          "name": "Zejun Ma",
+          "authorId": "2356479376",
+          "slug": null
+        }
+      ],
+      "memberSlug": "xinyi-wan",
+      "memberName": "Xinyi Wan",
+      "publicationDate": "2025-07-01",
+      "year": 2025,
+      "venue": "Neural Information Processing Systems",
+      "url": "https://doi.org/10.48550/arXiv.2507.01004",
+      "citationCount": 2,
+      "tldr": "ZeCO (Zero Communication Overhead) sequence parallelism for linear attention models, a new SP method designed to overcome limitations and achieve end-to-end near-linear scalability for long sequence training, is introduced.",
+      "abstract": "Linear attention mechanisms deliver significant advantages for Large Language Models (LLMs) by providing linear computational complexity, enabling efficient processing of ultra-long sequences (e.g., 1M context). However, existing Sequence Parallelism (SP) methods, essential for distributing these workloads across devices, become the primary bottleneck due to substantial communication overhead. In this paper, we introduce ZeCO (Zero Communication Overhead) sequence parallelism for linear attention models, a new SP method designed to overcome these limitations and achieve end-to-end near-linear scalability for long sequence training. For example, training a model with a 1M sequence length across 64 devices using ZeCO takes roughly the same time as training with an 16k sequence on a single device. At the heart of ZeCO lies All-Scan, a new collective communication primitive. All-Scan provides each SP rank with precisely the initial operator state it requires while maintaining a minimal communication footprint, effectively eliminating communication overhead. Theoretically, we prove the optimaity of ZeCO, showing that it introduces only negligible time and space overhead. Empirically, we"
+    },
+    {
+      "paperId": "42793a3ad8f3d0ec9ad613417c1e7a2ed2999ece",
+      "title": "Types of stressors, stress-coping strategies, and personality traits as predictors of depression and anxiety among teachers in a suddenly stressful situation",
+      "teamAuthors": [
+        {
+          "slug": "ayaan-naveed-malik",
+          "name": "Ayaan Naveed Malik"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Beata Hintze",
+          "authorId": "34955172",
+          "slug": null
+        },
+        {
+          "name": "E. Cichoń",
+          "authorId": "48253985",
+          "slug": null
+        },
+        {
+          "name": "Anna Barczak",
+          "authorId": "2266918784",
+          "slug": null
+        },
+        {
+          "name": "A. Malik",
+          "authorId": "2276271702",
+          "slug": "ayaan-naveed-malik"
+        },
+        {
+          "name": "M. Gawrych",
+          "authorId": "2034245199",
+          "slug": null
+        }
+      ],
+      "memberSlug": "ayaan-naveed-malik",
+      "memberName": "Ayaan Naveed Malik",
+      "publicationDate": null,
+      "year": 2025,
+      "venue": "Journal of Health Inequalities",
+      "url": "https://doi.org/10.5114/jhi.2025.155418",
+      "citationCount": 0,
       "tldr": null,
       "abstract": null
     },
@@ -21979,123 +22227,6 @@
       "citationCount": 0,
       "tldr": "This work introduces generative property enhancer (GPE), an approach that implicitly guides generation by matching samples with lower property values to higher-value ones, compelling the generative model to produce enhanced, diverse designs without auxiliary predictors.",
       "abstract": "Generative modeling is increasingly important for data-driven computational design. Conventional approaches pair a generative model with a discriminative model to select or guide samples toward optimized designs. Yet discriminative models often struggle in data-scarce settings, common in scientific applications, and are unreliable in the tails of the distribution where optimal designs typically lie. We introduce generative property enhancer (GPE), an approach that implicitly guides generation by matching samples with lower property values to higher-value ones. Formulated as conditional density estimation, our framework defines a target distribution with improved properties, compelling the generative model to produce enhanced, diverse designs without auxiliary predictors. GPE is simple, scalable, end-to-end, modality-agnostic, and integrates seamlessly with diverse generative model architectures and losses. We demonstrate competitive empirical results on standard in silico offline (non-sequential) protein fitness optimization benchmarks. Finally, we propose iterative training on a combination of limited real data and self-generated synthetic data, enabling extrapolation beyond the o"
-    },
-    {
-      "paperId": "751ef04264d661f6a59e49f3fbd181ac46ef5eed",
-      "title": "Asteria: Semantic-Aware Cross-Region Caching for Agentic LLM Tool Access",
-      "teamAuthors": [
-        {
-          "slug": "xinyi-wan",
-          "name": "Xinyi Wan"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Chaoyi Ruan",
-          "authorId": "51510890",
-          "slug": null
-        },
-        {
-          "name": "Chao Bi",
-          "authorId": "2187312290",
-          "slug": null
-        },
-        {
-          "name": "Kaiwen Zheng",
-          "authorId": "2329191804",
-          "slug": null
-        },
-        {
-          "name": "Ziji Shi",
-          "authorId": "2110010038",
-          "slug": null
-        },
-        {
-          "name": "Xinyi Wan",
-          "authorId": "2280067114",
-          "slug": "xinyi-wan"
-        },
-        {
-          "name": "Jialin Li",
-          "authorId": "2381557755",
-          "slug": null
-        }
-      ],
-      "memberSlug": "xinyi-wan",
-      "memberName": "Xinyi Wan",
-      "publicationDate": null,
-      "year": 2025,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2509.17360",
-      "citationCount": 2,
-      "tldr": "Asteria is introduced, a novel cross-region knowledge caching architecture for LLM agents that achieves up to a 3.6 × increase in throughput by maintaining cache hit rates of over 85%, while preserving accuracy virtually identical to non-cached baselines.",
-      "abstract": null
-    },
-    {
-      "paperId": "a990b37c970a48b71533db1f49f51310a07755cb",
-      "title": "ZeCO: Zero Communication Overhead Sequence Parallelism for Linear Attention",
-      "teamAuthors": [
-        {
-          "slug": "xinyi-wan",
-          "name": "Xinyi Wan"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Yuhong Chou",
-          "authorId": "2372426938",
-          "slug": null
-        },
-        {
-          "name": "Zehao Liu",
-          "authorId": "2373703992",
-          "slug": null
-        },
-        {
-          "name": "Ruijie Zhu",
-          "authorId": "2331769907",
-          "slug": null
-        },
-        {
-          "name": "Xinyi Wan",
-          "authorId": "2280067114",
-          "slug": "xinyi-wan"
-        },
-        {
-          "name": "Tianjian Li",
-          "authorId": "2372466776",
-          "slug": null
-        },
-        {
-          "name": "Congying Chu",
-          "authorId": "2374409019",
-          "slug": null
-        },
-        {
-          "name": "Qian Liu",
-          "authorId": "2378199472",
-          "slug": null
-        },
-        {
-          "name": "Jibin Wu",
-          "authorId": "47876444",
-          "slug": null
-        },
-        {
-          "name": "Zejun Ma",
-          "authorId": "2356479376",
-          "slug": null
-        }
-      ],
-      "memberSlug": "xinyi-wan",
-      "memberName": "Xinyi Wan",
-      "publicationDate": "2025-07-01",
-      "year": 2025,
-      "venue": "Neural Information Processing Systems",
-      "url": "https://doi.org/10.48550/arXiv.2507.01004",
-      "citationCount": 2,
-      "tldr": "ZeCO (Zero Communication Overhead) sequence parallelism for linear attention models, a new SP method designed to overcome limitations and achieve end-to-end near-linear scalability for long sequence training, is introduced.",
-      "abstract": "Linear attention mechanisms deliver significant advantages for Large Language Models (LLMs) by providing linear computational complexity, enabling efficient processing of ultra-long sequences (e.g., 1M context). However, existing Sequence Parallelism (SP) methods, essential for distributing these workloads across devices, become the primary bottleneck due to substantial communication overhead. In this paper, we introduce ZeCO (Zero Communication Overhead) sequence parallelism for linear attention models, a new SP method designed to overcome these limitations and achieve end-to-end near-linear scalability for long sequence training. For example, training a model with a 1M sequence length across 64 devices using ZeCO takes roughly the same time as training with an 16k sequence on a single device. At the heart of ZeCO lies All-Scan, a new collective communication primitive. All-Scan provides each SP rank with precisely the initial operator state it requires while maintaining a minimal communication footprint, effectively eliminating communication overhead. Theoretically, we prove the optimaity of ZeCO, showing that it introduces only negligible time and space overhead. Empirically, we"
     },
     {
       "paperId": "927498a8ccc57dc94e9654099c64d060aba5f4f8",
@@ -22584,6 +22715,66 @@
       "abstract": "The {\\em stop gradient} and {\\em exponential moving average} iterative procedures are commonly used in non-contrastive approaches to self-supervised learning to avoid representation collapse, with excellent performance in downstream applications in practice. This presentation investigates these procedures from the dual viewpoints of optimization and dynamical systems. We show that, in general, although they {\\em do not} optimize the original objective, or {\\em any} other smooth function, they {\\em do} avoid collapse Following~\\citet{Tian21}, but without any of the extra assumptions used in their proofs, we then show using a dynamical system perspective that, in the linear case, minimizing the original objective function without the use of a stop gradient or exponential moving average {\\em always} leads to collapse. Conversely, we characterize explicitly the equilibria of the dynamical systems associated with these two procedures in this linear setting as algebraic varieties in their parameter space, and show that they are, in general, {\\em asymptotically stable}. Our theoretical findings are illustrated by empirical experiments with real and synthetic data."
     },
     {
+      "paperId": "632a3faba12ebdb39e344dc57f193627752a56ea",
+      "title": "A Shortcut-aware Video-QA Benchmark for Physical Understanding via Minimal Video Pairs",
+      "teamAuthors": [
+        {
+          "slug": "quentin-garrido",
+          "name": "Quentin Garrido"
+        },
+        {
+          "slug": "mahmoud-assran",
+          "name": "Mahmoud Assran"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Benno Krojer",
+          "authorId": "1994697809",
+          "slug": null
+        },
+        {
+          "name": "Mojtaba Komeili",
+          "authorId": "2324568313",
+          "slug": null
+        },
+        {
+          "name": "Candace Ross",
+          "authorId": "2256372432",
+          "slug": null
+        },
+        {
+          "name": "Quentin Garrido",
+          "authorId": "2048163343",
+          "slug": "quentin-garrido"
+        },
+        {
+          "name": "Koustuv Sinha",
+          "authorId": "2266467601",
+          "slug": null
+        },
+        {
+          "name": "Nicolas Ballas",
+          "authorId": "2289844757",
+          "slug": null
+        },
+        {
+          "name": "Mido Assran",
+          "authorId": "2065681534",
+          "slug": "mahmoud-assran"
+        }
+      ],
+      "memberSlug": "mahmoud-assran",
+      "memberName": "Mahmoud Assran",
+      "publicationDate": "2025-06-11",
+      "year": 2025,
+      "venue": "Trans. Mach. Learn. Res.",
+      "url": "https://doi.org/10.48550/arXiv.2506.09987",
+      "citationCount": 33,
+      "tldr": "The Minimal Video Pairs benchmark is introduced, a simple shortcut-aware video QA benchmark for assessing the physical understanding of video language models and helps mitigate shortcut solutions that rely on superficial visual or textual cues and biases.",
+      "abstract": "Existing benchmarks for assessing the spatio-temporal understanding and reasoning abilities of video language models are susceptible to score inflation due to the presence of shortcut solutions based on superficial visual or textual cues. This paper mitigates the challenges in accurately assessing model performance by introducing the Minimal Video Pairs (MVP) benchmark, a simple shortcut-aware video QA benchmark for assessing the physical understanding of video language models. The benchmark is comprised of 55K high-quality multiple-choice video QA examples focusing on physical world understanding. Examples are curated from nine video data sources, spanning first-person egocentric and exocentric videos, robotic interaction data, and cognitive science intuitive physics benchmarks. To mitigate shortcut solutions that rely on superficial visual or textual cues and biases, each sample in MVP has a minimal-change pair -- a visually similar video accompanied by an identical question but an opposing answer. To answer a question correctly, a model must provide correct answers for both examples in the minimal-change pair; as such, models that solely rely on visual or textual biases would ac"
+    },
+    {
       "paperId": "b202faf38efbffcb26470c702e1140b047d6f6e7",
       "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
       "teamAuthors": [
@@ -22831,66 +23022,6 @@
       "citationCount": 40,
       "tldr": "The findings indicate that while these models demonstrate basic visual understanding, they face significant challenges in grasping intuitive physics across the four principles in complex scenes, with most models performing at chance levels, in stark contrast to human performance, which achieves near-perfect accuracy.",
       "abstract": "We present IntPhys 2, a video benchmark designed to evaluate the intuitive physics understanding of deep learning models. Building on the original IntPhys benchmark, IntPhys 2 focuses on four core principles related to macroscopic objects: Permanence, Immutability, Spatio-Temporal Continuity, and Solidity. These conditions are inspired by research into intuitive physical understanding emerging during early childhood. IntPhys 2 offers a comprehensive suite of tests, based on the violation of expectation framework, that challenge models to differentiate between possible and impossible events within controlled and diverse virtual environments. Alongside the benchmark, we provide performance evaluations of several state-of-the-art models. Our findings indicate that while these models demonstrate basic visual understanding, they face significant challenges in grasping intuitive physics across the four principles in complex scenes, with most models performing at chance levels (50%), in stark contrast to human performance, which achieves near-perfect accuracy. This underscores the gap between current models and human-like intuitive physics understanding, highlighting the need for advancem"
-    },
-    {
-      "paperId": "632a3faba12ebdb39e344dc57f193627752a56ea",
-      "title": "A Shortcut-aware Video-QA Benchmark for Physical Understanding via Minimal Video Pairs",
-      "teamAuthors": [
-        {
-          "slug": "quentin-garrido",
-          "name": "Quentin Garrido"
-        },
-        {
-          "slug": "mahmoud-assran",
-          "name": "Mahmoud Assran"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Benno Krojer",
-          "authorId": "1994697809",
-          "slug": null
-        },
-        {
-          "name": "Mojtaba Komeili",
-          "authorId": "2324568313",
-          "slug": null
-        },
-        {
-          "name": "Candace Ross",
-          "authorId": "2256372432",
-          "slug": null
-        },
-        {
-          "name": "Quentin Garrido",
-          "authorId": "2048163343",
-          "slug": "quentin-garrido"
-        },
-        {
-          "name": "Koustuv Sinha",
-          "authorId": "2266467601",
-          "slug": null
-        },
-        {
-          "name": "Nicolas Ballas",
-          "authorId": "2289844757",
-          "slug": null
-        },
-        {
-          "name": "Mido Assran",
-          "authorId": "2065681534",
-          "slug": "mahmoud-assran"
-        }
-      ],
-      "memberSlug": "mahmoud-assran",
-      "memberName": "Mahmoud Assran",
-      "publicationDate": "2025-06-11",
-      "year": 2025,
-      "venue": "Trans. Mach. Learn. Res.",
-      "url": "https://doi.org/10.48550/arXiv.2506.09987",
-      "citationCount": 33,
-      "tldr": "The Minimal Video Pairs benchmark is introduced, a simple shortcut-aware video QA benchmark for assessing the physical understanding of video language models and helps mitigate shortcut solutions that rely on superficial visual or textual cues and biases.",
-      "abstract": "Existing benchmarks for assessing the spatio-temporal understanding and reasoning abilities of video language models are susceptible to score inflation due to the presence of shortcut solutions based on superficial visual or textual cues. This paper mitigates the challenges in accurately assessing model performance by introducing the Minimal Video Pairs (MVP) benchmark, a simple shortcut-aware video QA benchmark for assessing the physical understanding of video language models. The benchmark is comprised of 55K high-quality multiple-choice video QA examples focusing on physical world understanding. Examples are curated from nine video data sources, spanning first-person egocentric and exocentric videos, robotic interaction data, and cognitive science intuitive physics benchmarks. To mitigate shortcut solutions that rely on superficial visual or textual cues and biases, each sample in MVP has a minimal-change pair -- a visually similar video accompanied by an identical question but an opposing answer. To answer a question correctly, a model must provide correct answers for both examples in the minimal-change pair; as such, models that solely rely on visual or textual biases would ac"
     },
     {
       "paperId": "7cb7ba6e0cacb40fa4cdf2d8e51504bffac7b32d",
@@ -23407,6 +23538,42 @@
       "abstract": "We aim to develop a robust yet flexible visual foundation model for Earth observation. It should possess strong capabilities in recognizing and localizing diverse visual targets while providing compatibility with various input-output interfaces required across different task scenarios. Current systems cannot meet these requirements, as they typically utilize task-specific architecture trained on narrow data domains with limited semantic coverage. Our study addresses these limitations from two aspects: data and modeling. We first introduce an automatic data engine that enjoys significantly better scalability compared to previous human annotation or rule-based approaches. It has enabled us to create the largest dataset of its kind to date, comprising 270K image-text-mask triplets covering an unprecedented range of diverse semantic categories and attribute specifications. Based on this data foundation, we further propose a task unification paradigm that centers around referring expression segmentation. It effectively handles a wide range of vision-centric perception tasks, including classification, detection, segmentation, grounding, etc, using a single model without any task-specific"
     },
     {
+      "paperId": "3f3ae1e2a30297c0fcbc14b48aa0229ecf444341",
+      "title": "EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions",
+      "teamAuthors": [
+        {
+          "slug": "xinyi-wan",
+          "name": "Xinyi Wan"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Spencer Hong",
+          "authorId": "2379723461",
+          "slug": null
+        },
+        {
+          "name": "Meng Luo",
+          "authorId": "2326030798",
+          "slug": null
+        },
+        {
+          "name": "Xinyi Wan",
+          "authorId": "2280067114",
+          "slug": "xinyi-wan"
+        }
+      ],
+      "memberSlug": "xinyi-wan",
+      "memberName": "Xinyi Wan",
+      "publicationDate": "2025-05-22",
+      "year": 2025,
+      "venue": "Proceedings of the Eighth Fact Extraction and VERification Workshop (FEVER)",
+      "url": "https://doi.org/10.48550/arXiv.2505.16576",
+      "citationCount": 4,
+      "tldr": "This work proposes a novel claim verification system, called EMULATE, which is designed to better emulate human actions through the use of a multi-agent framework where each agent performs a small part of the larger task, such as ranking search results according to predefined criteria or evaluating webpage content.",
+      "abstract": "Determining the veracity of atomic claims is an imperative component of many recently proposed fact-checking systems. Many approaches tackle this problem by first retrieving evidence by querying a search engine and then performing classification by providing the evidence set and atomic claim to a large language model, but this process deviates from what a human would do in order to perform the task. Recent work attempted to address this issue by proposing iterative evidence retrieval, allowing for evidence to be collected several times and only when necessary. Continuing along this line of research, we propose a novel claim verification system, called EMULATE, which is designed to better emulate human actions through the use of a multi-agent framework where each agent performs a small part of the larger task, such as ranking search results according to predefined criteria or evaluating webpage content. Extensive experiments on several benchmarks show clear improvements over prior work, demonstrating the efficacy of our new multi-agent framework."
+    },
+    {
       "paperId": "cce911c13b5f83db5a73252f78a4f82883e1ff5a",
       "title": "QuickVideo: Real-Time Long Video Understanding with System Algorithm Co-Design",
       "teamAuthors": [
@@ -23451,42 +23618,6 @@
       "citationCount": 10,
       "tldr": "QuickVideo is proposed, a system-algorithm co-design that substantially accelerates long-video understanding to support real-time downstream applications, enabling scalable, high-quality video understanding even on limited hardware.",
       "abstract": "Long-video understanding has emerged as a crucial capability in real-world applications such as video surveillance, meeting summarization, educational lecture analysis, and sports broadcasting. However, it remains computationally prohibitive for VideoLLMs, primarily due to two bottlenecks: 1) sequential video decoding, the process of converting the raw bit stream to RGB frames can take up to a minute for hour-long video inputs, and 2) costly prefilling of up to several million tokens for LLM inference, resulting in high latency and memory use. To address these challenges, we propose QuickVideo, a system-algorithm co-design that substantially accelerates long-video understanding to support real-time downstream applications. It comprises three key innovations: QuickDecoder, a parallelized CPU-based video decoder that achieves 2-3 times speedup by splitting videos into keyframe-aligned intervals processed concurrently; QuickPrefill, a memory-efficient prefilling method using KV-cache pruning to support more frames with less GPU memory; and an overlapping scheme that overlaps CPU video decoding with GPU inference. Together, these components infernece time reduce by a minute on long vid"
-    },
-    {
-      "paperId": "3f3ae1e2a30297c0fcbc14b48aa0229ecf444341",
-      "title": "EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions",
-      "teamAuthors": [
-        {
-          "slug": "xinyi-wan",
-          "name": "Xinyi Wan"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Spencer Hong",
-          "authorId": "2379723461",
-          "slug": null
-        },
-        {
-          "name": "Meng Luo",
-          "authorId": "2326030798",
-          "slug": null
-        },
-        {
-          "name": "Xinyi Wan",
-          "authorId": "2280067114",
-          "slug": "xinyi-wan"
-        }
-      ],
-      "memberSlug": "xinyi-wan",
-      "memberName": "Xinyi Wan",
-      "publicationDate": "2025-05-22",
-      "year": 2025,
-      "venue": "Proceedings of the Eighth Fact Extraction and VERification Workshop (FEVER)",
-      "url": "https://doi.org/10.48550/arXiv.2505.16576",
-      "citationCount": 4,
-      "tldr": "This work proposes a novel claim verification system, called EMULATE, which is designed to better emulate human actions through the use of a multi-agent framework where each agent performs a small part of the larger task, such as ranking search results according to predefined criteria or evaluating webpage content.",
-      "abstract": "Determining the veracity of atomic claims is an imperative component of many recently proposed fact-checking systems. Many approaches tackle this problem by first retrieving evidence by querying a search engine and then performing classification by providing the evidence set and atomic claim to a large language model, but this process deviates from what a human would do in order to perform the task. Recent work attempted to address this issue by proposing iterative evidence retrieval, allowing for evidence to be collected several times and only when necessary. Continuing along this line of research, we propose a novel claim verification system, called EMULATE, which is designed to better emulate human actions through the use of a multi-agent framework where each agent performs a small part of the larger task, such as ranking search results according to predefined criteria or evaluating webpage content. Extensive experiments on several benchmarks show clear improvements over prior work, demonstrating the efficacy of our new multi-agent framework."
     },
     {
       "paperId": "44c733e11c1de985f9cc31102a7e3d1a284421a2",
@@ -28202,6 +28333,67 @@
       "abstract": null
     },
     {
+      "paperId": "35fdb14f2b9ef61cc6876d33ec0f4ce6c20b0dc9",
+      "title": "Understanding Adam Requires Better Rotation Dependent Assumptions",
+      "teamAuthors": [
+        {
+          "slug": "lucas-maes",
+          "name": "Lucas Maes"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Tianyue H. Zhang",
+          "authorId": "47593151",
+          "slug": null
+        },
+        {
+          "name": "Lucas Maes",
+          "authorId": "2394164966",
+          "slug": "lucas-maes"
+        },
+        {
+          "name": "Alan Milligan",
+          "authorId": "2089548413",
+          "slug": null
+        },
+        {
+          "name": "Alexia Jolicoeur-Martineau",
+          "authorId": "1401723615",
+          "slug": null
+        },
+        {
+          "name": "Ioannis Mitliagkas",
+          "authorId": "2065139188",
+          "slug": null
+        },
+        {
+          "name": "Damien Scieur",
+          "authorId": "2328012605",
+          "slug": null
+        },
+        {
+          "name": "Simon Lacoste-Julien",
+          "authorId": "2289357465",
+          "slug": null
+        },
+        {
+          "name": "Charles Guille-Escuret",
+          "authorId": "1417260182",
+          "slug": null
+        }
+      ],
+      "memberSlug": "lucas-maes",
+      "memberName": "Lucas Maes",
+      "publicationDate": "2024-10-25",
+      "year": 2024,
+      "venue": "Neural Information Processing Systems",
+      "url": "https://doi.org/10.48550/arXiv.2410.19964",
+      "citationCount": 13,
+      "tldr": "It is observed that Adam's performance in training transformers degrades under random rotations of the parameter space, indicating a crucial sensitivity to the choice of basis in practice, and conventional rotation-invariant assumptions are revealed to be insufficient to capture Adam's advantages theoretically.",
+      "abstract": "Despite its widespread adoption, Adam's advantage over Stochastic Gradient Descent (SGD) lacks a comprehensive theoretical explanation. This paper investigates Adam's sensitivity to rotations of the parameter space. We observe that Adam's performance in training transformers degrades under random rotations of the parameter space, indicating a crucial sensitivity to the choice of basis in practice. This reveals that conventional rotation-invariant assumptions are insufficient to capture Adam's advantages theoretically. To better understand the rotation-dependent properties that benefit Adam, we also identify structured rotations that preserve or even enhance its empirical performance. We then examine the rotation-dependent assumptions in the literature and find that they fall short in explaining Adam's behaviour across various rotation types. In contrast, we verify the orthogonality of the update as a promising indicator of Adam's basis sensitivity, suggesting it may be the key quantity for developing rotation-dependent theoretical frameworks that better explain its empirical success."
+    },
+    {
       "paperId": "7943ec4a67151a559b25cd34369e661c9a7924c8",
       "title": "GPT-4o System Card",
       "teamAuthors": [
@@ -30301,67 +30493,6 @@
       "citationCount": 5388,
       "tldr": "This System Card provides a detailed look at GPT-4o's capabilities, limitations, and safety evaluations across multiple categories, focusing on speech-to-speech while also evaluating text and image capabilities, and measures the authors've implemented to ensure the model is safe and aligned.",
       "abstract": "GPT-4o is an autoregressive omni model that accepts as input any combination of text, audio, image, and video, and generates any combination of text, audio, and image outputs. It's trained end-to-end across text, vision, and audio, meaning all inputs and outputs are processed by the same neural network. GPT-4o can respond to audio inputs in as little as 232 milliseconds, with an average of 320 milliseconds, which is similar to human response time in conversation. It matches GPT-4 Turbo performance on text in English and code, with significant improvement on text in non-English languages, while also being much faster and 50\\% cheaper in the API. GPT-4o is especially better at vision and audio understanding compared to existing models. In line with our commitment to building AI safely and consistent with our voluntary commitments to the White House, we are sharing the GPT-4o System Card, which includes our Preparedness Framework evaluations. In this System Card, we provide a detailed look at GPT-4o's capabilities, limitations, and safety evaluations across multiple categories, focusing on speech-to-speech while also evaluating text and image capabilities, and measures we've implement"
-    },
-    {
-      "paperId": "35fdb14f2b9ef61cc6876d33ec0f4ce6c20b0dc9",
-      "title": "Understanding Adam Requires Better Rotation Dependent Assumptions",
-      "teamAuthors": [
-        {
-          "slug": "lucas-maes",
-          "name": "Lucas Maes"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Tianyue H. Zhang",
-          "authorId": "47593151",
-          "slug": null
-        },
-        {
-          "name": "Lucas Maes",
-          "authorId": "2394164966",
-          "slug": "lucas-maes"
-        },
-        {
-          "name": "Alan Milligan",
-          "authorId": "2089548413",
-          "slug": null
-        },
-        {
-          "name": "Alexia Jolicoeur-Martineau",
-          "authorId": "1401723615",
-          "slug": null
-        },
-        {
-          "name": "Ioannis Mitliagkas",
-          "authorId": "2065139188",
-          "slug": null
-        },
-        {
-          "name": "Damien Scieur",
-          "authorId": "2328012605",
-          "slug": null
-        },
-        {
-          "name": "Simon Lacoste-Julien",
-          "authorId": "2289357465",
-          "slug": null
-        },
-        {
-          "name": "Charles Guille-Escuret",
-          "authorId": "1417260182",
-          "slug": null
-        }
-      ],
-      "memberSlug": "lucas-maes",
-      "memberName": "Lucas Maes",
-      "publicationDate": "2024-10-25",
-      "year": 2024,
-      "venue": "Neural Information Processing Systems",
-      "url": "https://doi.org/10.48550/arXiv.2410.19964",
-      "citationCount": 13,
-      "tldr": "It is observed that Adam's performance in training transformers degrades under random rotations of the parameter space, indicating a crucial sensitivity to the choice of basis in practice, and conventional rotation-invariant assumptions are revealed to be insufficient to capture Adam's advantages theoretically.",
-      "abstract": "Despite its widespread adoption, Adam's advantage over Stochastic Gradient Descent (SGD) lacks a comprehensive theoretical explanation. This paper investigates Adam's sensitivity to rotations of the parameter space. We observe that Adam's performance in training transformers degrades under random rotations of the parameter space, indicating a crucial sensitivity to the choice of basis in practice. This reveals that conventional rotation-invariant assumptions are insufficient to capture Adam's advantages theoretically. To better understand the rotation-dependent properties that benefit Adam, we also identify structured rotations that preserve or even enhance its empirical performance. We then examine the rotation-dependent assumptions in the literature and find that they fall short in explaining Adam's behaviour across various rotation types. In contrast, we verify the orthogonality of the update as a promising indicator of Adam's basis sensitivity, suggesting it may be the key quantity for developing rotation-dependent theoretical frameworks that better explain its empirical success."
     },
     {
       "paperId": "b5c4c2f88fac2ca41854bbe8ae9740b9b03a0d3a",
@@ -32721,32 +32852,6 @@
       "abstract": "We present NEBULA, the first latent 3D generative model for scalable generation of large molecular libraries around a seed compound of interest. Such libraries are crucial for scientific discovery, but it remains challenging to generate large numbers of high quality samples efficiently. 3D-voxel-based methods have recently shown great promise for generating high quality samples de novo from random noise (Pinheiro et al., 2023). However, sampling in 3D-voxel space is computationally expensive and use in library generation is prohibitively slow. Here, we instead perform neural empirical Bayes sampling (Saremi&Hyvarinen, 2019) in the learned latent space of a vector-quantized variational autoencoder. NEBULA generates large molecular libraries nearly an order of magnitude faster than existing methods without sacrificing sample quality. Moreover, NEBULA generalizes better to unseen drug-like molecules, as demonstrated on two public datasets and multiple recently released drugs. We expect the approach herein to be highly enabling for machine learning-based drug discovery. The code is available at https://github.com/prescient-design/nebula"
     },
     {
-      "paperId": "8400b197d2647e79b4bf8cb8d020b90f6ddf7ca1",
-      "title": "Self-Supervised Learning with Joint-Embedding Predictive Architectures. (Apprentissage auto-supervisé utilisant des architectures à représentations jointes)",
-      "teamAuthors": [
-        {
-          "slug": "adrien-bardes",
-          "name": "Adrien Bardes"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Adrien Bardes",
-          "authorId": "1453740540",
-          "slug": "adrien-bardes"
-        }
-      ],
-      "memberSlug": "adrien-bardes",
-      "memberName": "Adrien Bardes",
-      "publicationDate": null,
-      "year": 2024,
-      "venue": null,
-      "url": "https://doi.org/10.70675/43cd66b6z6cf0z410cza1cez2336c84ab02d",
-      "citationCount": 0,
-      "tldr": null,
-      "abstract": "\n Nous explorons dans cette thèse des instanciations pratiques de l’architecture prédictive à embedding conjoint (JEPA) récemment proposée pour l’apprentissage visuel auto-supervisé. À travers quatre chapitres détaillant de nouvelles contributions techniques, nous introduisons de nouveaux algorithmes ciblant l’apprentissage non supervisé à la fois sur des images et des vidéos par prédiction de contexte dans un espace d’embedding partagé. Le chapitre 3 présente VICReg, une JEPA non contrastive qui empêche explicitement l’effondrement des représentations, démontrant des performances supérieures aux méthodes auto-supervisées concurrentes avec moins de complexités architecturales. Le chapitre 4 étend cette approche pour également incorporer l’apprentissage de caractéristiques locales, améliorant les capacités de segmentation tout en maintenant une forte précision de classification. Le chapitre 5 explore l’apprentissage conjoint du mouvement et du contenu via un cadre multi-tâches combinant l’estimation de flot optique et la prédiction de contexte d’image, profitant à la segmentation d’images et de vidéos. Enfin, le chapitre 6 apprend des représentations spatiotemporelles en entraînant "
-    },
-    {
       "paperId": "1b6143c334860fe08d21d70f82c8a11a6cb7951b",
       "title": "Top-nσ: Not All Logits Are You Need",
       "teamAuthors": [
@@ -32837,6 +32942,113 @@
       "citationCount": 8,
       "tldr": null,
       "abstract": null
+    },
+    {
+      "paperId": "168eb6d00131b2b2718bbc6c227c7d40ffdfa929",
+      "title": "Randomly COMMITting: Iterative Convex Optimization for Microstructure-Informed Tractography",
+      "teamAuthors": [
+        {
+          "slug": "xinyi-wan",
+          "name": "Xinyi Wan"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Sanna Persson",
+          "authorId": "2312854170",
+          "slug": null
+        },
+        {
+          "name": "Xinyi Wan",
+          "authorId": "2280067114",
+          "slug": "xinyi-wan"
+        },
+        {
+          "name": "Rodrigo Moreno",
+          "authorId": "2359443112",
+          "slug": null
+        }
+      ],
+      "memberSlug": "xinyi-wan",
+      "memberName": "Xinyi Wan",
+      "publicationDate": null,
+      "year": 2024,
+      "venue": "CDMRI@MICCAI",
+      "url": "https://doi.org/10.1007/978-3-031-86920-4_5",
+      "citationCount": 1,
+      "tldr": null,
+      "abstract": null
+    },
+    {
+      "paperId": "fb48bffe6610ad544cb713af85b1579694dc4478",
+      "title": "Zero Bubble (Almost) Pipeline Parallelism",
+      "teamAuthors": [
+        {
+          "slug": "xinyi-wan",
+          "name": "Xinyi Wan"
+        },
+        {
+          "slug": "min-lin",
+          "name": "Min Lin"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Penghui Qi",
+          "authorId": "2280066330",
+          "slug": null
+        },
+        {
+          "name": "Xinyi Wan",
+          "authorId": "2280067114",
+          "slug": "xinyi-wan"
+        },
+        {
+          "name": "Guangxing Huang",
+          "authorId": "2280095195",
+          "slug": null
+        },
+        {
+          "name": "Min Lin",
+          "authorId": "2280098037",
+          "slug": "min-lin"
+        }
+      ],
+      "memberSlug": "xinyi-wan",
+      "memberName": "Xinyi Wan",
+      "publicationDate": null,
+      "year": 2024,
+      "venue": "International Conference on Learning Representations",
+      "url": "https://www.semanticscholar.org/paper/fb48bffe6610ad544cb713af85b1579694dc4478",
+      "citationCount": 49,
+      "tldr": null,
+      "abstract": null
+    },
+    {
+      "paperId": "8400b197d2647e79b4bf8cb8d020b90f6ddf7ca1",
+      "title": "Self-Supervised Learning with Joint-Embedding Predictive Architectures. (Apprentissage auto-supervisé utilisant des architectures à représentations jointes)",
+      "teamAuthors": [
+        {
+          "slug": "adrien-bardes",
+          "name": "Adrien Bardes"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Adrien Bardes",
+          "authorId": "1453740540",
+          "slug": "adrien-bardes"
+        }
+      ],
+      "memberSlug": "adrien-bardes",
+      "memberName": "Adrien Bardes",
+      "publicationDate": null,
+      "year": 2024,
+      "venue": null,
+      "url": "https://doi.org/10.70675/43cd66b6z6cf0z410cza1cez2336c84ab02d",
+      "citationCount": 0,
+      "tldr": null,
+      "abstract": "\n Nous explorons dans cette thèse des instanciations pratiques de l’architecture prédictive à embedding conjoint (JEPA) récemment proposée pour l’apprentissage visuel auto-supervisé. À travers quatre chapitres détaillant de nouvelles contributions techniques, nous introduisons de nouveaux algorithmes ciblant l’apprentissage non supervisé à la fois sur des images et des vidéos par prédiction de contexte dans un espace d’embedding partagé. Le chapitre 3 présente VICReg, une JEPA non contrastive qui empêche explicitement l’effondrement des représentations, démontrant des performances supérieures aux méthodes auto-supervisées concurrentes avec moins de complexités architecturales. Le chapitre 4 étend cette approche pour également incorporer l’apprentissage de caractéristiques locales, améliorant les capacités de segmentation tout en maintenant une forte précision de classification. Le chapitre 5 explore l’apprentissage conjoint du mouvement et du contenu via un cadre multi-tâches combinant l’estimation de flot optique et la prédiction de contexte d’image, profitant à la segmentation d’images et de vidéos. Enfin, le chapitre 6 apprend des représentations spatiotemporelles en entraînant "
     },
     {
       "paperId": "d75e16896cc50b720cea864d50b3173a2d053524",
@@ -33271,87 +33483,6 @@
       "citationCount": 9,
       "tldr": "The model, FuncMol, encodes molecular fields into latent codes using a conditional neural field, samples noisy codes from a Gaussian-smoothed distribution with Langevin MCMC, denoises these samples in a single step, and finally decodes them into molecular fields.",
       "abstract": "We introduce a new representation for 3D molecules based on their continuous atomic density fields. Using this representation, we propose a new model based on walk-jump sampling [1] for unconditional 3D molecule generation in the continuous space using neural fields. Our model, FuncMol, encodes molecular fields into latent codes using a conditional neural field, samples noisy codes from a Gaussian-smoothed distribution with Langevin MCMC (walk), denoises these samples in a single step (jump), and finally decodes them into molecular fields. FuncMol performs all-atom generation of 3D molecules without assumptions on the molecular structure and scales well with the size of molecules, unlike most approaches. Our method achieves competitive results on drug-like molecules and easily scales to macro-cyclic peptides, with at least one order of magnitude faster sampling. 1"
-    },
-    {
-      "paperId": "168eb6d00131b2b2718bbc6c227c7d40ffdfa929",
-      "title": "Randomly COMMITting: Iterative Convex Optimization for Microstructure-Informed Tractography",
-      "teamAuthors": [
-        {
-          "slug": "xinyi-wan",
-          "name": "Xinyi Wan"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Sanna Persson",
-          "authorId": "2312854170",
-          "slug": null
-        },
-        {
-          "name": "Xinyi Wan",
-          "authorId": "2280067114",
-          "slug": "xinyi-wan"
-        },
-        {
-          "name": "Rodrigo Moreno",
-          "authorId": "2359443112",
-          "slug": null
-        }
-      ],
-      "memberSlug": "xinyi-wan",
-      "memberName": "Xinyi Wan",
-      "publicationDate": null,
-      "year": 2024,
-      "venue": "CDMRI@MICCAI",
-      "url": "https://doi.org/10.1007/978-3-031-86920-4_5",
-      "citationCount": 1,
-      "tldr": null,
-      "abstract": null
-    },
-    {
-      "paperId": "fb48bffe6610ad544cb713af85b1579694dc4478",
-      "title": "Zero Bubble (Almost) Pipeline Parallelism",
-      "teamAuthors": [
-        {
-          "slug": "xinyi-wan",
-          "name": "Xinyi Wan"
-        },
-        {
-          "slug": "min-lin",
-          "name": "Min Lin"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Penghui Qi",
-          "authorId": "2280066330",
-          "slug": null
-        },
-        {
-          "name": "Xinyi Wan",
-          "authorId": "2280067114",
-          "slug": "xinyi-wan"
-        },
-        {
-          "name": "Guangxing Huang",
-          "authorId": "2280095195",
-          "slug": null
-        },
-        {
-          "name": "Min Lin",
-          "authorId": "2280098037",
-          "slug": "min-lin"
-        }
-      ],
-      "memberSlug": "xinyi-wan",
-      "memberName": "Xinyi Wan",
-      "publicationDate": null,
-      "year": 2024,
-      "venue": "International Conference on Learning Representations",
-      "url": "https://www.semanticscholar.org/paper/fb48bffe6610ad544cb713af85b1579694dc4478",
-      "citationCount": 49,
-      "tldr": null,
-      "abstract": null
     },
     {
       "paperId": "1c2afb17680f5c23359845a405300231121c1bc1",
@@ -34870,6 +35001,62 @@
       "citationCount": 14,
       "tldr": "This paper introduces the Pyramid of Captions method, which generates enriched captions by integrating local and global visual information and presents both theoretical proof that PoCa improves caption quality under certain assumptions, and empirical validation of its effectiveness across various image captioning models and datasets.",
       "abstract": "This paper establishes a formal information-theoretic framework for image captioning, conceptualizing captions as compressed linguistic representations that selectively encode semantic units in images. Our framework posits that good image captions should balance three key aspects: informationally sufficient, minimally redundant, and readily comprehensible by humans. By formulating these aspects as quantitative measures with adjustable weights, our framework provides a flexible foundation for analyzing and optimizing image captioning systems across diverse task requirements. To demonstrate its applicability, we introduce the Pyramid of Captions (PoCa) method, which generates enriched captions by integrating local and global visual information. We present both theoretical proof that PoCa improves caption quality under certain assumptions, and empirical validation of its effectiveness across various image captioning models and datasets."
+    },
+    {
+      "paperId": "133db3355993becef2bd51c5bfc8dafc1f40e4d7",
+      "title": "Modeling Caption Diversity in Contrastive Vision-Language Pretraining",
+      "teamAuthors": [
+        {
+          "slug": "mahmoud-assran",
+          "name": "Mahmoud Assran"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Samuel Lavoie",
+          "authorId": "2122697679",
+          "slug": null
+        },
+        {
+          "name": "P. Kirichenko",
+          "authorId": "67146006",
+          "slug": null
+        },
+        {
+          "name": "Mark Ibrahim",
+          "authorId": "2264885034",
+          "slug": null
+        },
+        {
+          "name": "Mido Assran",
+          "authorId": "2065681534",
+          "slug": "mahmoud-assran"
+        },
+        {
+          "name": "Andrew Gordon Wilson",
+          "authorId": "2277690243",
+          "slug": null
+        },
+        {
+          "name": "A. Courville",
+          "authorId": "2262443562",
+          "slug": null
+        },
+        {
+          "name": "Nicolas Ballas",
+          "authorId": "2482072",
+          "slug": null
+        }
+      ],
+      "memberSlug": "mahmoud-assran",
+      "memberName": "Mahmoud Assran",
+      "publicationDate": "2024-04-30",
+      "year": 2024,
+      "venue": "International Conference on Machine Learning",
+      "url": "https://doi.org/10.48550/arXiv.2405.00740",
+      "citationCount": 54,
+      "tldr": "Llip is introduced, Latent Language Image Pretraining, which models the diversity of captions that could match an image and leads to richer visual representations and a comprehensive analysis of the components introduced by the method is provided.",
+      "abstract": "There are a thousand ways to caption an image. Contrastive Language Pretraining (CLIP) on the other hand, works by mapping an image and its caption to a single vector -- limiting how well CLIP-like models can represent the diverse ways to describe an image. In this work, we introduce Llip, Latent Language Image Pretraining, which models the diversity of captions that could match an image. Llip's vision encoder outputs a set of visual features that are mixed into a final representation by conditioning on information derived from the text. We show that Llip outperforms non-contextualized baselines like CLIP and SigLIP on a variety of tasks even with large-scale encoders. Llip improves zero-shot classification by an average of 2.9% zero-shot classification benchmarks with a ViT-G/14 encoder. Specifically, Llip attains a zero-shot top-1 accuracy of 83.5% on ImageNet outperforming a similarly sized CLIP by 1.4%. We also demonstrate improvement on zero-shot retrieval on MS-COCO by 6.0%. We provide a comprehensive analysis of the components introduced by the method and demonstrate that Llip leads to richer visual representations."
     },
     {
       "paperId": "a734b8f99ea174823b3b088cea27c9c22c997032",
@@ -37118,6 +37305,51 @@
       "abstract": null
     },
     {
+      "paperId": "7e88160ab2b3c9224ce0b9a66bec1740728984bf",
+      "title": "Zero Bubble Pipeline Parallelism",
+      "teamAuthors": [
+        {
+          "slug": "xinyi-wan",
+          "name": "Xinyi Wan"
+        },
+        {
+          "slug": "min-lin",
+          "name": "Min Lin"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Penghui Qi",
+          "authorId": "2280066330",
+          "slug": null
+        },
+        {
+          "name": "Xinyi Wan",
+          "authorId": "2280067114",
+          "slug": "xinyi-wan"
+        },
+        {
+          "name": "Guangxing Huang",
+          "authorId": "2280095195",
+          "slug": null
+        },
+        {
+          "name": "Min Lin",
+          "authorId": "2280098037",
+          "slug": "min-lin"
+        }
+      ],
+      "memberSlug": "xinyi-wan",
+      "memberName": "Xinyi Wan",
+      "publicationDate": "2023-11-30",
+      "year": 2023,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2401.10241",
+      "citationCount": 61,
+      "tldr": "This work introduces a scheduling strategy that, to the knowledge, is the first to successfully achieve zero pipeline bubbles under synchronous training semantics and develops an algorithm that automatically finds an optimal schedule based on specific model configuration and memory limit.",
+      "abstract": "Pipeline parallelism is one of the key components for large-scale distributed training, yet its efficiency suffers from pipeline bubbles which were deemed inevitable. In this work, we introduce a scheduling strategy that, to our knowledge, is the first to successfully achieve zero pipeline bubbles under synchronous training semantics. The key idea behind this improvement is to split the backward computation into two parts, one that computes gradient for the input and another that computes for the parameters. Based on this idea, we handcraft novel pipeline schedules that significantly outperform the baseline methods. We further develop an algorithm that automatically finds an optimal schedule based on specific model configuration and memory limit. Additionally, to truly achieve zero bubble, we introduce a novel technique to bypass synchronizations during the optimizer step. Experimental evaluations show that our method outperforms the 1F1B schedule up to 23% in throughput under a similar memory limit. This number can be further pushed to 31% when the memory constraint is relaxed. We believe our results mark a major step forward in harnessing the true potential of pipeline parallelis"
+    },
+    {
       "paperId": "1e672bf4d38a93c4c140ee208216425444368fa6",
       "title": "LMRL Gym: Benchmarks for Multi-Turn Reinforcement Learning with Language Models",
       "teamAuthors": [
@@ -37227,51 +37459,6 @@
       "citationCount": 25,
       "tldr": "MoCA establishes a new state-of-the-art approach for video editing, demonstrating greater human preference win-rate, and outperforming notable recent approaches including Dreamix, MasaCtrl, and Tune-A-Video, with especially significant improvements for motion edits.",
       "abstract": "We introduce MoCA, a Motion-Conditioned Image Animation approach for video editing. It leverages a simple decomposition of the video editing problem into image editing followed by motion-conditioned image animation. Furthermore, given the lack of robust evaluation datasets for video editing, we introduce a new benchmark that measures edit capability across a wide variety of tasks, such as object replacement, background changes, style changes, and motion edits. We present a comprehensive human evaluation of the latest video editing methods along with MoCA, on our proposed benchmark. MoCA establishes a new state-of-the-art, demonstrating greater human preference win-rate, and outperforming notable recent approaches including Dreamix (63%), MasaCtrl (75%), and Tune-A-Video (72%), with especially significant improvements for motion edits."
-    },
-    {
-      "paperId": "7e88160ab2b3c9224ce0b9a66bec1740728984bf",
-      "title": "Zero Bubble Pipeline Parallelism",
-      "teamAuthors": [
-        {
-          "slug": "xinyi-wan",
-          "name": "Xinyi Wan"
-        },
-        {
-          "slug": "min-lin",
-          "name": "Min Lin"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Penghui Qi",
-          "authorId": "2280066330",
-          "slug": null
-        },
-        {
-          "name": "Xinyi Wan",
-          "authorId": "2280067114",
-          "slug": "xinyi-wan"
-        },
-        {
-          "name": "Guangxing Huang",
-          "authorId": "2280095195",
-          "slug": null
-        },
-        {
-          "name": "Min Lin",
-          "authorId": "2280098037",
-          "slug": "min-lin"
-        }
-      ],
-      "memberSlug": "xinyi-wan",
-      "memberName": "Xinyi Wan",
-      "publicationDate": "2023-11-30",
-      "year": 2023,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2401.10241",
-      "citationCount": 61,
-      "tldr": "This work introduces a scheduling strategy that, to the knowledge, is the first to successfully achieve zero pipeline bubbles under synchronous training semantics and develops an algorithm that automatically finds an optimal schedule based on specific model configuration and memory limit.",
-      "abstract": "Pipeline parallelism is one of the key components for large-scale distributed training, yet its efficiency suffers from pipeline bubbles which were deemed inevitable. In this work, we introduce a scheduling strategy that, to our knowledge, is the first to successfully achieve zero pipeline bubbles under synchronous training semantics. The key idea behind this improvement is to split the backward computation into two parts, one that computes gradient for the input and another that computes for the parameters. Based on this idea, we handcraft novel pipeline schedules that significantly outperform the baseline methods. We further develop an algorithm that automatically finds an optimal schedule based on specific model configuration and memory limit. Additionally, to truly achieve zero bubble, we introduce a novel technique to bypass synchronizations during the optimizer step. Experimental evaluations show that our method outperforms the 1F1B schedule up to 23% in throughput under a similar memory limit. This number can be further pushed to 31% when the memory constraint is relaxed. We believe our results mark a major step forward in harnessing the true potential of pipeline parallelis"
     },
     {
       "paperId": "44ffd3cd333bb41b900926556edb1c452759c398",
@@ -42734,42 +42921,6 @@
       "abstract": null
     },
     {
-      "paperId": "d5a952d3938e496af0ac67bc0e3d6a34f7040566",
-      "title": "Which One Are You Referring To? Multimodal Object Identification in Situated Dialogue",
-      "teamAuthors": [
-        {
-          "slug": "pascale-fung",
-          "name": "Pascale Fung"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Holy Lovenia",
-          "authorId": "116344405",
-          "slug": null
-        },
-        {
-          "name": "Samuel Cahyawijaya",
-          "authorId": "66986482",
-          "slug": null
-        },
-        {
-          "name": "Pascale Fung",
-          "authorId": "2057151752",
-          "slug": "pascale-fung"
-        }
-      ],
-      "memberSlug": "pascale-fung",
-      "memberName": "Pascale Fung",
-      "publicationDate": "2023-02-28",
-      "year": 2023,
-      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
-      "url": "https://doi.org/10.48550/arXiv.2302.14680",
-      "citationCount": 1,
-      "tldr": "Three methods to tackle multimodal object identification are explored and the best method, scene-dialogue alignment, improves the performance by ~20% F1-score compared to the SIMMC 2.1 baselines.",
-      "abstract": "The demand for multimodal dialogue systems has been rising in various domains, emphasizing the importance of interpreting multimodal inputs from conversational and situational contexts. One main challenge in multimodal dialogue understanding is multimodal object identification, which constitutes the ability to identify objects relevant to a multimodal user-system conversation. We explore three methods to tackle this problem and evaluate them on the largest situated dialogue dataset, SIMMC 2.1. Our best method, scene-dialogue alignment, improves the performance by ~20% F1-score compared to the SIMMC 2.1 baselines. We provide analysis and discussion regarding the limitation of our methods and the potential directions for future works."
-    },
-    {
       "paperId": "76f4416826b3393cf8f28ffd1a3191706d2b4286",
       "title": "RoPAWS: Robust Semi-supervised Representation Learning from Uncurated Data",
       "teamAuthors": [
@@ -42824,6 +42975,42 @@
       "citationCount": 18,
       "tldr": "This work reinterprets PAWS as a generative classifier that models densities using kernel density estimation, and calibrates its prediction based on the densities of labeled and unlabeled data, which leads to a simple closed-form solution from the Bayes' rule.",
       "abstract": "Semi-supervised learning aims to train a model using limited labels. State-of-the-art semi-supervised methods for image classification such as PAWS rely on self-supervised representations learned with large-scale unlabeled but curated data. However, PAWS is often less effective when using real-world unlabeled data that is uncurated, e.g., contains out-of-class data. We propose RoPAWS, a robust extension of PAWS that can work with real-world unlabeled data. We first reinterpret PAWS as a generative classifier that models densities using kernel density estimation. From this probabilistic perspective, we calibrate its prediction based on the densities of labeled and unlabeled data, which leads to a simple closed-form solution from the Bayes' rule. We demonstrate that RoPAWS significantly improves PAWS for uncurated Semi-iNat by +5.3% and curated ImageNet by +0.4%."
+    },
+    {
+      "paperId": "d5a952d3938e496af0ac67bc0e3d6a34f7040566",
+      "title": "Which One Are You Referring To? Multimodal Object Identification in Situated Dialogue",
+      "teamAuthors": [
+        {
+          "slug": "pascale-fung",
+          "name": "Pascale Fung"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Holy Lovenia",
+          "authorId": "116344405",
+          "slug": null
+        },
+        {
+          "name": "Samuel Cahyawijaya",
+          "authorId": "66986482",
+          "slug": null
+        },
+        {
+          "name": "Pascale Fung",
+          "authorId": "2057151752",
+          "slug": "pascale-fung"
+        }
+      ],
+      "memberSlug": "pascale-fung",
+      "memberName": "Pascale Fung",
+      "publicationDate": "2023-02-28",
+      "year": 2023,
+      "venue": "Conference of the European Chapter of the Association for Computational Linguistics",
+      "url": "https://doi.org/10.48550/arXiv.2302.14680",
+      "citationCount": 1,
+      "tldr": "Three methods to tackle multimodal object identification are explored and the best method, scene-dialogue alignment, improves the performance by ~20% F1-score compared to the SIMMC 2.1 baselines.",
+      "abstract": "The demand for multimodal dialogue systems has been rising in various domains, emphasizing the importance of interpreting multimodal inputs from conversational and situational contexts. One main challenge in multimodal dialogue understanding is multimodal object identification, which constitutes the ability to identify objects relevant to a multimodal user-system conversation. We explore three methods to tackle this problem and evaluate them on the largest situated dialogue dataset, SIMMC 2.1. Our best method, scene-dialogue alignment, improves the performance by ~20% F1-score compared to the SIMMC 2.1 baselines. We provide analysis and discussion regarding the limitation of our methods and the potential directions for future works."
     },
     {
       "paperId": "0d58f8732153fffb15c0c6ee6e01a448fbc16e98",
@@ -43874,6 +44061,37 @@
       "abstract": ". Scaling object taxonomies is one of the important steps toward a robust real-world deployment of recognition systems. We have faced remarkable progress in images since the introduction of the LVIS benchmark. To continue this success in videos, a new video benchmark, TAO, was recently presented. Given the recent encouraging results from both detection and tracking communities, we are interested in marrying those two advances and building a strong large vocabulary video tracker. However, supervisions in LVIS and TAO are inherently sparse or even missing, posing two new challenges for training the large vocabulary trackers. First, no tracking supervisions are in LVIS, which leads to inconsistent learning of detection (with LVIS and TAO) and tracking (only with TAO). Second, the detection supervisions in TAO are partial, which results in catastrophic forgetting of absent LVIS categories during video fine-tuning. To resolve these challenges, we present a simple but effective learning framework that takes full advantage of all available training data to learn detection and tracking while not losing any LVIS categories to recognize. With this new learning scheme, we show that consistent"
     },
     {
+      "paperId": "736973165f98105fec3729b7db414ae4d80fcbeb",
+      "title": "Scalable Diffusion Models with Transformers",
+      "teamAuthors": [
+        {
+          "slug": "saining-xie",
+          "name": "Saining Xie"
+        }
+      ],
+      "authors": [
+        {
+          "name": "William S. Peebles",
+          "authorId": "35235273",
+          "slug": null
+        },
+        {
+          "name": "Saining Xie",
+          "authorId": "1817030",
+          "slug": "saining-xie"
+        }
+      ],
+      "memberSlug": "saining-xie",
+      "memberName": "Saining Xie",
+      "publicationDate": "2022-12-19",
+      "year": 2022,
+      "venue": "IEEE International Conference on Computer Vision",
+      "url": "https://doi.org/10.1109/ICCV51070.2023.00387",
+      "citationCount": 7119,
+      "tldr": "A new class of diffusion models based on the transformer architecture is explored, replacing the commonly-used U-Net backbone with a transformer that operates on latent patches that outperform all prior diffusion models on the class-conditional ImageNet 512×512 and 256×256 benchmarks.",
+      "abstract": "We explore a new class of diffusion models based on the transformer architecture. We train latent diffusion models of images, replacing the commonly-used U-Net backbone with a transformer that operates on latent patches. We analyze the scalability of our Diffusion Transformers (DiTs) through the lens of forward pass complexity as measured by Gflops. We find that DiTs with higher Gflops—through increased transformer depth/width or increased number of input tokens—consistently have lower FID. In addition to possessing good scalability properties, our largest DiT-XL/2 models outperform all prior diffusion models on the class-conditional ImageNet 512×512 and 256×256 benchmarks, achieving a state-of-the-art FID of 2.27 on the latter."
+    },
+    {
       "paperId": "03c19ddaa26068f23e27ba94b10f08160e87f668",
       "title": "NusaCrowd: Open Source Initiative for Indonesian NLP Resources",
       "teamAuthors": [
@@ -44133,37 +44351,6 @@
       "citationCount": 103,
       "tldr": "NusaCrowd's data collection enables the creation of the first zero-shot benchmarks for natural language understanding and generation in Indonesian and the local languages of Indonesia, including opening access to previously non-public resources.",
       "abstract": "We present NusaCrowd, a collaborative initiative to collect and unify existing resources for Indonesian languages, including opening access to previously non-public resources. Through this initiative, we have brought together 137 datasets and 118 standardized data loaders. The quality of the datasets has been assessed manually and automatically, and their value is demonstrated through multiple experiments. NusaCrowd's data collection enables the creation of the first zero-shot benchmarks for natural language understanding and generation in Indonesian and the local languages of Indonesia. Furthermore, NusaCrowd brings the creation of the first multilingual automatic speech recognition benchmark in Indonesian and the local languages of Indonesia. Our work strives to advance natural language processing (NLP) research for languages that are under-represented despite being widely spoken."
-    },
-    {
-      "paperId": "736973165f98105fec3729b7db414ae4d80fcbeb",
-      "title": "Scalable Diffusion Models with Transformers",
-      "teamAuthors": [
-        {
-          "slug": "saining-xie",
-          "name": "Saining Xie"
-        }
-      ],
-      "authors": [
-        {
-          "name": "William S. Peebles",
-          "authorId": "35235273",
-          "slug": null
-        },
-        {
-          "name": "Saining Xie",
-          "authorId": "1817030",
-          "slug": "saining-xie"
-        }
-      ],
-      "memberSlug": "saining-xie",
-      "memberName": "Saining Xie",
-      "publicationDate": "2022-12-19",
-      "year": 2022,
-      "venue": "IEEE International Conference on Computer Vision",
-      "url": "https://doi.org/10.1109/ICCV51070.2023.00387",
-      "citationCount": 7119,
-      "tldr": "A new class of diffusion models based on the transformer architecture is explored, replacing the commonly-used U-Net backbone with a transformer that operates on latent patches that outperform all prior diffusion models on the class-conditional ImageNet 512×512 and 256×256 benchmarks.",
-      "abstract": "We explore a new class of diffusion models based on the transformer architecture. We train latent diffusion models of images, replacing the commonly-used U-Net backbone with a transformer that operates on latent patches. We analyze the scalability of our Diffusion Transformers (DiTs) through the lens of forward pass complexity as measured by Gflops. We find that DiTs with higher Gflops—through increased transformer depth/width or increased number of input tokens—consistently have lower FID. In addition to possessing good scalability properties, our largest DiT-XL/2 models outperform all prior diffusion models on the class-conditional ImageNet 512×512 and 256×256 benchmarks, achieving a state-of-the-art FID of 2.27 on the latter."
     },
     {
       "paperId": "5f7a1992ce7bfab7ee2dfd1a6cb5494d4c55135d",
@@ -48153,6 +48340,72 @@
       "abstract": "With the rise of deep learning and intelligent vehicles, the smart assistant has become an essential in-car component to facilitate driving and provide extra functionalities. In-car smart assistants should be able to process general as well as car-related commands and perform corresponding actions, which eases driving and improves safety. However, in this research field, most datasets are in major languages, such as English and Chinese. There is a huge data scarcity issue for low-resource languages, hindering the development of research and applications for broader communities. Therefore, it is crucial to have more benchmarks to raise awareness and motivate the research in low-resource languages. To mitigate this problem, we collect a new dataset, namely Cantonese In-car Audio-Visual Speech Recognition (CI-AVSR), for in-car speech recognition in the Cantonese language with video and audio data. Together with it, we propose Cantonese Audio-Visual Speech Recognition for In-car Commands as a new challenge for the community to tackle low-resource speech recognition under in-car scenarios."
     },
     {
+      "paperId": "4fca50ab80e278f7210b632e501e3616dd3eb2a1",
+      "title": "Can we train vision and language zero-shot classiﬁcation models without syntax?",
+      "teamAuthors": [
+        {
+          "slug": "saining-xie",
+          "name": "Saining Xie"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Ajinkya Tejankar",
+          "authorId": "1471776526",
+          "slug": null
+        },
+        {
+          "name": "Maziar Sanjabi",
+          "authorId": "2095979",
+          "slug": null
+        },
+        {
+          "name": "Bichen Wu",
+          "authorId": "3130257",
+          "slug": null
+        },
+        {
+          "name": "Madian Khabsa",
+          "authorId": "2072010",
+          "slug": null
+        },
+        {
+          "name": "Saining Xie",
+          "authorId": "1817030",
+          "slug": "saining-xie"
+        },
+        {
+          "name": "H. Pirsiavash",
+          "authorId": "2367683",
+          "slug": null
+        },
+        {
+          "name": "Hamed Firooz",
+          "authorId": "22593971",
+          "slug": null
+        },
+        {
+          "name": "U. Davis",
+          "authorId": "51998396",
+          "slug": null
+        },
+        {
+          "name": "AI Meta",
+          "authorId": "2149781051",
+          "slug": null
+        }
+      ],
+      "memberSlug": "saining-xie",
+      "memberName": "Saining Xie",
+      "publicationDate": null,
+      "year": 2022,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/4fca50ab80e278f7210b632e501e3616dd3eb2a1",
+      "citationCount": 0,
+      "tldr": "Through extensive and careful experiments, it is shown that replacing intact captions with Bag-of-Words (BoW) does not signiﬁcantly degrade the zero-shot performance and can even slightly improve the performance on some datasets by balancing the frequency of words in BoW.",
+      "abstract": null
+    },
+    {
       "paperId": "b65daf36711e458696e91613fd65ea35d09c85c8",
       "title": "Guillotine Regularization: Improving Deep Networks Generalization by Removing their Head",
       "teamAuthors": [
@@ -48448,72 +48701,6 @@
       "url": "https://doi.org/10.48550/arXiv.2205.05989",
       "citationCount": 9,
       "tldr": "It is argued that A I S OCRATES is a promising step toward developing an NLP system that incorporates human values explicitly by prompt instructions, and addressed safety concerns by providing a human controllability option in choosing ethical principles.",
-      "abstract": null
-    },
-    {
-      "paperId": "4fca50ab80e278f7210b632e501e3616dd3eb2a1",
-      "title": "Can we train vision and language zero-shot classiﬁcation models without syntax?",
-      "teamAuthors": [
-        {
-          "slug": "saining-xie",
-          "name": "Saining Xie"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Ajinkya Tejankar",
-          "authorId": "1471776526",
-          "slug": null
-        },
-        {
-          "name": "Maziar Sanjabi",
-          "authorId": "2095979",
-          "slug": null
-        },
-        {
-          "name": "Bichen Wu",
-          "authorId": "3130257",
-          "slug": null
-        },
-        {
-          "name": "Madian Khabsa",
-          "authorId": "2072010",
-          "slug": null
-        },
-        {
-          "name": "Saining Xie",
-          "authorId": "1817030",
-          "slug": "saining-xie"
-        },
-        {
-          "name": "H. Pirsiavash",
-          "authorId": "2367683",
-          "slug": null
-        },
-        {
-          "name": "Hamed Firooz",
-          "authorId": "22593971",
-          "slug": null
-        },
-        {
-          "name": "U. Davis",
-          "authorId": "51998396",
-          "slug": null
-        },
-        {
-          "name": "AI Meta",
-          "authorId": "2149781051",
-          "slug": null
-        }
-      ],
-      "memberSlug": "saining-xie",
-      "memberName": "Saining Xie",
-      "publicationDate": null,
-      "year": 2022,
-      "venue": null,
-      "url": "https://www.semanticscholar.org/paper/4fca50ab80e278f7210b632e501e3616dd3eb2a1",
-      "citationCount": 0,
-      "tldr": "Through extensive and careful experiments, it is shown that replacing intact captions with Bag-of-Words (BoW) does not signiﬁcantly degrade the zero-shot performance and can even slightly improve the performance on some datasets by balancing the frequency of words in BoW.",
       "abstract": null
     },
     {
@@ -53159,6 +53346,47 @@
       "abstract": "Detection of rare traits or diseases in a large population is challenging. Pool testing allows covering larger swathes of population at a reduced cost, while simplifying logistics. However, testing precision decreases as it becomes unclear which member of a pool made the global test positive. In this paper we discuss testing strategies that provably approach best-possible strategy - optimal in the sense that no other strategy can give exact results with fewer tests. Our algorithms guarantee that they provide a complete and exact result for every individual, without exceeding $1/0.99$ times the number of tests the optimal strategy would require. This threshold is arbitrary: algorithms closer to the optimal bound can be described, however their complexity increases, making them less practical. Moreover, the way the algorithms process input samples leads to some individuals' status to be known sooner, thus allowing to take urgency into account when assigning individuals to tests."
     },
     {
+      "paperId": "c4025c12d802491a56d1801b7ca32a58ea1b14bb",
+      "title": "Memory Augmented Optimizers for Deep Learning",
+      "teamAuthors": [
+        {
+          "slug": "mahmoud-assran",
+          "name": "Mahmoud Assran"
+        }
+      ],
+      "authors": [
+        {
+          "name": "P. McRae",
+          "authorId": "2562424101",
+          "slug": null
+        },
+        {
+          "name": "Prasanna Parthasarathi",
+          "authorId": "32899078",
+          "slug": null
+        },
+        {
+          "name": "Mido Assran",
+          "authorId": "2065681534",
+          "slug": "mahmoud-assran"
+        },
+        {
+          "name": "A. P. Sarath Chandar",
+          "authorId": "2486642835",
+          "slug": null
+        }
+      ],
+      "memberSlug": "mahmoud-assran",
+      "memberName": "Mahmoud Assran",
+      "publicationDate": "2021-06-20",
+      "year": 2021,
+      "venue": "International Conference on Learning Representations",
+      "url": "https://doi.org/10.48550/arXiv.2106.10708",
+      "citationCount": 8,
+      "tldr": "This paper proposes a framework of memory-augmented gradient descent optimizers that retain a limited view of their gradient history in their internal memory and proves that the proposed class of optimizers with fixed-size memory converge under assumptions of strong convexity, regardless of which gradients are selected or how they are linearly combined to form the update step.",
+      "abstract": "Popular approaches for minimizing loss in data-driven learning often involve an abstraction or an explicit retention of the history of gradients for efficient parameter updates. The aggregated history of gradients nudges the parameter updates in the right direction even when the gradients at any given step are not informative. Although the history of gradients summarized in meta-parameters or explicitly stored in memory has been shown effective in theory and practice, the question of whether $all$ or only a subset of the gradients in the history are sufficient in deciding the parameter updates remains unanswered. In this paper, we propose a framework of memory-augmented gradient descent optimizers that retain a limited view of their gradient history in their internal memory. Such optimizers scale well to large real-life datasets, and our experiments show that the memory augmented extensions of standard optimizers enjoy accelerated convergence and improved performance on a majority of computer vision and language tasks that we considered. Additionally, we prove that the proposed class of optimizers with fixed-size memory converge under assumptions of strong convexity, regardless of "
+    },
+    {
       "paperId": "d5d375628b5ed09a4e40c54eccdd1ae97a3a31fc",
       "title": "Iterative Feature Matching: Toward Provable Domain Generalization with Logarithmic Environments",
       "teamAuthors": [
@@ -57460,47 +57688,6 @@
       "abstract": "In this paper, we study the problem of sequentially building houses in the game of Minecraft, and demonstrate that learning the ordering can make for more effective autoregressive models. Given a partially built house made by a human player, our system tries to place additional blocks in a human-like manner to complete the house. We introduce a new dataset, HouseCraft, for this new task. HouseCraft contains the sequential order in which 2,500 Minecraft houses were built from scratch by humans. The human action sequences enable us to learn an order-aware generative model called Voxel-CNN. In contrast to many generative models where the sequential generation ordering either does not matter (e.g. holistic generation with GANs), or is manually/arbitrarily set by simple rules (e.g. raster-scan order), our focus is on an ordered generation that imitates humans. To evaluate if a generative model can accurately predict human-like actions, we propose several novel quantitative metrics. We demonstrate that our Voxel-CNN model is simple and effective at this creative task, and can serve as a strong baseline for future research in this direction. The HouseCraft dataset and code with baseline m"
     },
     {
-      "paperId": "704fceb0f6e8a8236db2f58168a295080a996740",
-      "title": "Progressive Knowledge Distillation For Generative Modeling",
-      "teamAuthors": [
-        {
-          "slug": "adrien-bardes",
-          "name": "Adrien Bardes"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Yu-Xiong Wang",
-          "authorId": "2302062",
-          "slug": null
-        },
-        {
-          "name": "Adrien Bardes",
-          "authorId": "1453740540",
-          "slug": "adrien-bardes"
-        },
-        {
-          "name": "R. Salakhutdinov",
-          "authorId": "2257253563",
-          "slug": null
-        },
-        {
-          "name": "M. Hebert",
-          "authorId": "145670946",
-          "slug": null
-        }
-      ],
-      "memberSlug": "adrien-bardes",
-      "memberName": "Adrien Bardes",
-      "publicationDate": "2019-09-25",
-      "year": 2019,
-      "venue": null,
-      "url": "https://www.semanticscholar.org/paper/704fceb0f6e8a8236db2f58168a295080a996740",
-      "citationCount": 2,
-      "tldr": null,
-      "abstract": null
-    },
-    {
       "paperId": "51d4f2aec59da6d150932e03e7a45eac8c2945f8",
       "title": "Neural Architecture Search by Learning Action Space for Monte Carlo Tree Search",
       "teamAuthors": [
@@ -57543,6 +57730,47 @@
       "venue": null,
       "url": "https://www.semanticscholar.org/paper/51d4f2aec59da6d150932e03e7a45eac8c2945f8",
       "citationCount": 3,
+      "tldr": null,
+      "abstract": null
+    },
+    {
+      "paperId": "704fceb0f6e8a8236db2f58168a295080a996740",
+      "title": "Progressive Knowledge Distillation For Generative Modeling",
+      "teamAuthors": [
+        {
+          "slug": "adrien-bardes",
+          "name": "Adrien Bardes"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Yu-Xiong Wang",
+          "authorId": "2302062",
+          "slug": null
+        },
+        {
+          "name": "Adrien Bardes",
+          "authorId": "1453740540",
+          "slug": "adrien-bardes"
+        },
+        {
+          "name": "R. Salakhutdinov",
+          "authorId": "2257253563",
+          "slug": null
+        },
+        {
+          "name": "M. Hebert",
+          "authorId": "145670946",
+          "slug": null
+        }
+      ],
+      "memberSlug": "adrien-bardes",
+      "memberName": "Adrien Bardes",
+      "publicationDate": "2019-09-25",
+      "year": 2019,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/704fceb0f6e8a8236db2f58168a295080a996740",
+      "citationCount": 2,
       "tldr": null,
       "abstract": null
     },
@@ -61204,63 +61432,6 @@
       "abstract": null
     },
     {
-      "paperId": "3d155c8f96ce779426431413ef7f5fe4a1d4b17b",
-      "title": "Helical Antennas-Empirical Analysis",
-      "teamAuthors": [
-        {
-          "slug": "mahmoud-assran",
-          "name": "Mahmoud Assran"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Mido Assran",
-          "authorId": "2065681534",
-          "slug": "mahmoud-assran"
-        },
-        {
-          "name": "J. Kraus",
-          "authorId": "51085735",
-          "slug": null
-        }
-      ],
-      "memberSlug": "mahmoud-assran",
-      "memberName": "Mahmoud Assran",
-      "publicationDate": null,
-      "year": 2016,
-      "venue": null,
-      "url": "https://www.semanticscholar.org/paper/3d155c8f96ce779426431413ef7f5fe4a1d4b17b",
-      "citationCount": 0,
-      "tldr": null,
-      "abstract": null
-    },
-    {
-      "paperId": "818193de2b8603f3cb5470b44f8944463db50ebb",
-      "title": "Helical Antennas Lecture Report",
-      "teamAuthors": [
-        {
-          "slug": "mahmoud-assran",
-          "name": "Mahmoud Assran"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Mido Assran",
-          "authorId": "2065681534",
-          "slug": "mahmoud-assran"
-        }
-      ],
-      "memberSlug": "mahmoud-assran",
-      "memberName": "Mahmoud Assran",
-      "publicationDate": null,
-      "year": 2016,
-      "venue": null,
-      "url": "https://www.semanticscholar.org/paper/818193de2b8603f3cb5470b44f8944463db50ebb",
-      "citationCount": 0,
-      "tldr": null,
-      "abstract": null
-    },
-    {
       "paperId": "df9dce57cafe733d94189afe1ac7fb1fd51e99c6",
       "title": "Acceleration Methods for MRI",
       "teamAuthors": [
@@ -62218,37 +62389,6 @@
       "abstract": "Psoriasis is a common chronic inflammatory disease of the skin. We sought to use bacterial community abundance data to assess the feasibility of developing multivariate molecular signatures for differentiation of cutaneous psoriatic lesions, clinically unaffected contralateral skin from psoriatic patients and similar cutaneous loci in matched healthy control subjects. Using 16S rRNA high-throughput DNA sequencing, we assayed the cutaneous microbiome for 51 such matched specimen triplets including subjects of both genders, different age groups, ethnicities and multiple body sites. None of the subjects had recently received relevant treatments or antibiotics. We found that molecular signatures for the diagnosis of psoriasis result in significant accuracy ranging from 0.75 to 0.89 AUC, depending on the classification task. We also found a significant effect of DNA sequencing and downstream analysis protocols on the accuracy of molecular signatures. Our results demonstrate that it is feasible to develop accurate molecular signatures for the diagnosis of psoriasis from microbiomic data."
     },
     {
-      "paperId": "5393034033f019b2e0926b71a948485913ea4166",
-      "title": "Comparative Analysis of Heuristics for Makespan Minimising in Flow Shop Scheduling",
-      "teamAuthors": [
-        {
-          "slug": "ayaan-naveed-malik",
-          "name": "Ayaan Naveed Malik"
-        }
-      ],
-      "authors": [
-        {
-          "name": "A. Malik",
-          "authorId": "2276271702",
-          "slug": "ayaan-naveed-malik"
-        },
-        {
-          "name": "A. Dhingra",
-          "authorId": "48462043",
-          "slug": null
-        }
-      ],
-      "memberSlug": "ayaan-naveed-malik",
-      "memberName": "Ayaan Naveed Malik",
-      "publicationDate": null,
-      "year": 2013,
-      "venue": null,
-      "url": "https://www.semanticscholar.org/paper/5393034033f019b2e0926b71a948485913ea4166",
-      "citationCount": 3,
-      "tldr": null,
-      "abstract": null
-    },
-    {
       "paperId": "bf53409d44de1f6087d12e7953a27f536f8faf1c",
       "title": "Microbiomic Signatures of Psoriasis: Feasibility and Methodology",
       "teamAuthors": [
@@ -62287,6 +62427,37 @@
       "url": "https://www.semanticscholar.org/paper/bf53409d44de1f6087d12e7953a27f536f8faf1c",
       "citationCount": 1,
       "tldr": "It is found that molecular signatures for the diagnosis of psoriasis result in significant accuracy ranging from 0.75 to 0.89 AUC, depending on the classification task.",
+      "abstract": null
+    },
+    {
+      "paperId": "5393034033f019b2e0926b71a948485913ea4166",
+      "title": "Comparative Analysis of Heuristics for Makespan Minimising in Flow Shop Scheduling",
+      "teamAuthors": [
+        {
+          "slug": "ayaan-naveed-malik",
+          "name": "Ayaan Naveed Malik"
+        }
+      ],
+      "authors": [
+        {
+          "name": "A. Malik",
+          "authorId": "2276271702",
+          "slug": "ayaan-naveed-malik"
+        },
+        {
+          "name": "A. Dhingra",
+          "authorId": "48462043",
+          "slug": null
+        }
+      ],
+      "memberSlug": "ayaan-naveed-malik",
+      "memberName": "Ayaan Naveed Malik",
+      "publicationDate": null,
+      "year": 2013,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/5393034033f019b2e0926b71a948485913ea4166",
+      "citationCount": 3,
+      "tldr": null,
       "abstract": null
     },
     {
@@ -62728,6 +62899,57 @@
       "abstract": null
     },
     {
+      "paperId": "a91c6ad6d97d958cc0bccc11a4e02cf272cab25d",
+      "title": "PLANNER: Generating Diversiﬁed Paragraph via Latent Language Diffusion Model",
+      "teamAuthors": [
+        {
+          "slug": "jiatao-gu",
+          "name": "Jiatao Gu"
+        }
+      ],
+      "authors": [
+        {
+          "name": "Yi-Zhe Zhang",
+          "authorId": "48378494",
+          "slug": null
+        },
+        {
+          "name": "Jia-Tao Gu",
+          "authorId": "2287733778",
+          "slug": "jiatao-gu"
+        },
+        {
+          "name": "Zhuofeng Wu",
+          "authorId": "2109569304",
+          "slug": null
+        },
+        {
+          "name": "Shuang-Fei Zhai",
+          "authorId": "2443456",
+          "slug": null
+        },
+        {
+          "name": "J. Susskind",
+          "authorId": "49158771",
+          "slug": null
+        },
+        {
+          "name": "N. Jaitly",
+          "authorId": "3111912",
+          "slug": null
+        }
+      ],
+      "memberSlug": "jiatao-gu",
+      "memberName": "Jiatao Gu",
+      "publicationDate": null,
+      "year": null,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/a91c6ad6d97d958cc0bccc11a4e02cf272cab25d",
+      "citationCount": 3,
+      "tldr": "PANNER is proposed, a model that combines latent semantic diffusion with autoregressive generation, to generate high-quality long-form text in an efﬁcient manner and results on semantic generation, text completion and summarization show its effectiveness.",
+      "abstract": null
+    },
+    {
       "paperId": "be2bd2ca84460ab58c5563789b8cd482e977ee76",
       "title": "The Diashow Paradox: Stronger 3D-Aware Representations Emerge from Image Sets, Not Videos Anonymous ICCV submission",
       "teamAuthors": [
@@ -63011,57 +63233,6 @@
       "url": "https://www.semanticscholar.org/paper/be2bd2ca84460ab58c5563789b8cd482e977ee76",
       "citationCount": 0,
       "tldr": "Two hypotheses are formulated to explain the need for high-quality video datasets and highlight the inherent complexity of video-019 based pre-training, which underscore the need for high-quality video 018 datasets and highlight the inherent complexity of video-019 based pre-training.",
-      "abstract": null
-    },
-    {
-      "paperId": "a91c6ad6d97d958cc0bccc11a4e02cf272cab25d",
-      "title": "PLANNER: Generating Diversiﬁed Paragraph via Latent Language Diffusion Model",
-      "teamAuthors": [
-        {
-          "slug": "jiatao-gu",
-          "name": "Jiatao Gu"
-        }
-      ],
-      "authors": [
-        {
-          "name": "Yi-Zhe Zhang",
-          "authorId": "48378494",
-          "slug": null
-        },
-        {
-          "name": "Jia-Tao Gu",
-          "authorId": "2287733778",
-          "slug": "jiatao-gu"
-        },
-        {
-          "name": "Zhuofeng Wu",
-          "authorId": "2109569304",
-          "slug": null
-        },
-        {
-          "name": "Shuang-Fei Zhai",
-          "authorId": "2443456",
-          "slug": null
-        },
-        {
-          "name": "J. Susskind",
-          "authorId": "49158771",
-          "slug": null
-        },
-        {
-          "name": "N. Jaitly",
-          "authorId": "3111912",
-          "slug": null
-        }
-      ],
-      "memberSlug": "jiatao-gu",
-      "memberName": "Jiatao Gu",
-      "publicationDate": null,
-      "year": null,
-      "venue": null,
-      "url": "https://www.semanticscholar.org/paper/a91c6ad6d97d958cc0bccc11a4e02cf272cab25d",
-      "citationCount": 3,
-      "tldr": "PANNER is proposed, a model that combines latent semantic diffusion with autoregressive generation, to generate high-quality long-form text in an efﬁcient manner and results on semantic generation, text completion and summarization show its effectiveness.",
       "abstract": null
     },
     {
