@@ -28,6 +28,48 @@
   "reports": [],
   "papers": [
     {
+      "paperId": "d2138863ed0e8597a5d8a5a909928aa54afc77ef",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/d2138863ed0e8597a5d8a5a909928aa54afc77ef",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": "randall-balestriero",
+          "name": "Randall Balestriero"
+        },
+        {
+          "slug": null,
+          "name": "A. Liu"
+        },
+        {
+          "slug": null,
+          "name": "Hoaran Sun"
+        },
+        {
+          "slug": null,
+          "name": "Yagiz Devre"
+        },
+        {
+          "slug": null,
+          "name": "Lukas Kuhn"
+        },
+        {
+          "slug": null,
+          "name": "Michael Li"
+        },
+        {
+          "slug": null,
+          "name": "Lucas Baker"
+        },
+        {
+          "slug": null,
+          "name": "John Sous"
+        }
+      ]
+    },
+    {
       "paperId": "19591bb8117dc4ad3c98bb21dde7b09111163eda",
       "title": "LaLa-World: Scaling Latent World Models with Natural Language Actions",
       "year": 2026,
@@ -412,35 +454,35 @@
     {
       "title": "LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels",
       "year": 2026,
-      "citationCount": 439,
+      "citationCount": 479,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2603.19312"
     },
     {
-      "title": "Causal-JEPA: Learning World Models through Object-Level Latent Interventions",
-      "year": 2026,
-      "citationCount": 37,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2602.11389"
-    },
-    {
       "title": "Causal-JEPA: Learning World Models through Object-Level Latent Masking",
       "year": 2026,
-      "citationCount": 35,
+      "citationCount": 41,
       "venue": null,
       "url": "https://www.semanticscholar.org/paper/bed6ecff103c1a6f3a516d9b9d4847be8aff5294"
     },
     {
+      "title": "Causal-JEPA: Learning World Models through Object-Level Latent Interventions",
+      "year": 2026,
+      "citationCount": 39,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2602.11389"
+    },
+    {
       "title": "stable-worldmodel: A Platform for Reproducible World Modeling Research and Evaluation",
       "year": 2026,
-      "citationCount": 33,
+      "citationCount": 39,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2605.21800"
     },
     {
       "title": "LpWM: A Case for Sparse Representations in World Models",
       "year": 2026,
-      "citationCount": 14,
+      "citationCount": 16,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2608.22764"
     }
@@ -449,7 +491,7 @@
   "githubActivity": {
     "username": "lucas-maes",
     "githubUrl": "https://github.com/lucas-maes",
-    "recentEventCount": 1
+    "recentEventCount": 3
   },
   "news": [
     {
@@ -477,6 +519,11 @@
         "slug": "yann-lecun",
         "name": "Yann LeCun",
         "sharedPapers": 7
+      },
+      {
+        "slug": "randall-balestriero",
+        "name": "Randall Balestriero",
+        "sharedPapers": 1
       }
     ],
     "externalCoAuthors": [
@@ -493,12 +540,40 @@
         "papers": 3
       },
       {
+        "name": "Lukas Kuhn",
+        "papers": 2
+      },
+      {
         "name": "Nassim Massaudi",
         "papers": 2
       },
       {
         "name": "Dan Haramati",
         "papers": 2
+      },
+      {
+        "name": "A. Liu",
+        "papers": 1
+      },
+      {
+        "name": "Hoaran Sun",
+        "papers": 1
+      },
+      {
+        "name": "Yagiz Devre",
+        "papers": 1
+      },
+      {
+        "name": "Michael Li",
+        "papers": 1
+      },
+      {
+        "name": "Lucas Baker",
+        "papers": 1
+      },
+      {
+        "name": "John Sous",
+        "papers": 1
       },
       {
         "name": "Jun-Ha Song",
@@ -522,10 +597,6 @@
       },
       {
         "name": "Sangdoo Yun",
-        "papers": 1
-      },
-      {
-        "name": "Lukas Kuhn",
         "papers": 1
       },
       {

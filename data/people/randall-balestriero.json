@@ -14,6 +14,62 @@
   "reports": [],
   "papers": [
     {
+      "paperId": "d2138863ed0e8597a5d8a5a909928aa54afc77ef",
+      "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/d2138863ed0e8597a5d8a5a909928aa54afc77ef",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": "lucas-maes",
+          "name": "Lucas Maes"
+        },
+        {
+          "slug": null,
+          "name": "A. Liu"
+        },
+        {
+          "slug": null,
+          "name": "Hoaran Sun"
+        },
+        {
+          "slug": null,
+          "name": "Yagiz Devre"
+        },
+        {
+          "slug": null,
+          "name": "Lukas Kuhn"
+        },
+        {
+          "slug": null,
+          "name": "Michael Li"
+        },
+        {
+          "slug": null,
+          "name": "Lucas Baker"
+        },
+        {
+          "slug": null,
+          "name": "John Sous"
+        }
+      ]
+    },
+    {
+      "paperId": "9e696b9dc332a5b894cfffe5e13a821e9f555903",
+      "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/9e696b9dc332a5b894cfffe5e13a821e9f555903",
+      "citationCount": 2,
+      "coAuthors": [
+        {
+          "slug": "yann-lecun",
+          "name": "Yann LeCun"
+        }
+      ]
+    },
+    {
       "paperId": "5d61c45c14456aeb9689ec80aeae5152931387b1",
       "title": "Counterfactual World Models: JEPAs That Reason About\"What If\"",
       "year": 2026,
@@ -152,7 +208,12 @@
       {
         "slug": "yann-lecun",
         "name": "Yann LeCun",
-        "sharedPapers": 3
+        "sharedPapers": 4
+      },
+      {
+        "slug": "lucas-maes",
+        "name": "Lucas Maes",
+        "sharedPapers": 1
       },
       {
         "slug": "chen-wei",
@@ -166,6 +227,34 @@
       }
     ],
     "externalCoAuthors": [
+      {
+        "name": "A. Liu",
+        "papers": 1
+      },
+      {
+        "name": "Hoaran Sun",
+        "papers": 1
+      },
+      {
+        "name": "Yagiz Devre",
+        "papers": 1
+      },
+      {
+        "name": "Lukas Kuhn",
+        "papers": 1
+      },
+      {
+        "name": "Michael Li",
+        "papers": 1
+      },
+      {
+        "name": "Lucas Baker",
+        "papers": 1
+      },
+      {
+        "name": "John Sous",
+        "papers": 1
+      },
       {
         "name": "Kerda Varaku",
         "papers": 1

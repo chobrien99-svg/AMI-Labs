@@ -1,10 +1,19 @@
 {
   "coAuthorship": [
     {
+      "a": "lucas-maes",
+      "b": "randall-balestriero",
+      "paperCount": 1,
+      "papers": [
+        "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning"
+      ]
+    },
+    {
       "a": "randall-balestriero",
       "b": "yann-lecun",
-      "paperCount": 3,
+      "paperCount": 4,
       "papers": [
+        "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
         "Counterfactual World Models: JEPAs That Reason About\"What If\"",
         "LeHami: Symplectic Latent Dynamics Toward Long-Horizon Rollouts in World Models",
         "Gaussian Embeddings: How JEPAs Secretly Learn Your Data Density"
