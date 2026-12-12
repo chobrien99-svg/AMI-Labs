@@ -197,6 +197,48 @@
       ]
     },
     {
+      "paperId": "8c9fae86358a5e7b48f7ab802934abbcff98c0f5",
+      "title": "VerusEval: Evaluating LLM-Generated Verus Specifications Beyond Verifier Acceptance",
+      "year": 2026,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2610.26464",
+      "citationCount": 1,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "Ding Wang"
+        },
+        {
+          "slug": null,
+          "name": "Chao Jiang"
+        },
+        {
+          "slug": null,
+          "name": "Du-Gang Liu"
+        },
+        {
+          "slug": null,
+          "name": "Zhi-Wu Xu"
+        },
+        {
+          "slug": null,
+          "name": "Cheng Wen"
+        },
+        {
+          "slug": null,
+          "name": "Ming Zhong"
+        },
+        {
+          "slug": null,
+          "name": "Yu-Wei Liu"
+        },
+        {
+          "slug": null,
+          "name": "Lin Huang"
+        }
+      ]
+    },
+    {
       "paperId": "220a20b046af83f448b405111d76c45168ae2421",
       "title": "KVerus: Scalable and Resilient Formal Verification Proof Generation for Rust Code",
       "year": 2026,
@@ -895,6 +937,13 @@
   ],
   "topPublications": [
     {
+      "title": "PipeOffload: Improving Scalability of Pipeline Parallelism with Memory Optimization",
+      "year": 2025,
+      "citationCount": 14,
+      "venue": "International Conference on Machine Learning",
+      "url": "https://doi.org/10.48550/arXiv.2503.01328"
+    },
+    {
       "title": "CortenMM: Efficient Memory Management with Strong Correctness Guarantees",
       "year": 2025,
       "citationCount": 13,
@@ -902,32 +951,25 @@
       "url": "https://doi.org/10.1145/3731569.3764836"
     },
     {
-      "title": "PipeOffload: Improving Scalability of Pipeline Parallelism with Memory Optimization",
-      "year": 2025,
-      "citationCount": 13,
-      "venue": "International Conference on Machine Learning",
-      "url": "https://doi.org/10.48550/arXiv.2503.01328"
-    },
-    {
-      "title": "EMULATE: A Multi-Agent Framework for Determining the Veracity of Atomic Claims by Emulating Human Actions",
-      "year": 2025,
-      "citationCount": 7,
-      "venue": "Proceedings of the Eighth Fact Extraction and VERification Workshop (FEVER)",
-      "url": "https://doi.org/10.48550/arXiv.2505.16576"
-    },
-    {
       "title": "KVerus: Scalable and Resilient Formal Verification Proof Generation for Rust Code",
       "year": 2026,
-      "citationCount": 6,
+      "citationCount": 7,
       "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
       "url": "https://doi.org/10.1145/3832783.3834503"
     },
     {
       "title": "Revisiting Parameter Server in LLM Post-Training",
       "year": 2026,
-      "citationCount": 5,
+      "citationCount": 6,
       "venue": "International Conference on Learning Representations",
       "url": "https://doi.org/10.48550/arXiv.2601.19362"
+    },
+    {
+      "title": "StarVerus: LLM-Powered Multi-Agent Collaboration for Industrial Rust Code Verification Automation",
+      "year": 2026,
+      "citationCount": 5,
+      "venue": "Knowledge Discovery and Data Mining",
+      "url": "https://doi.org/10.1145/3770855.3818485"
     }
   ],
   "githubProjects": [],
@@ -960,16 +1002,28 @@
     ],
     "externalCoAuthors": [
       {
+        "name": "Lin Huang",
+        "papers": 6
+      },
+      {
         "name": "Penghui Qi",
         "papers": 6
       },
       {
-        "name": "Lin Huang",
+        "name": "Jialin Li",
         "papers": 5
       },
       {
-        "name": "Jialin Li",
-        "papers": 5
+        "name": "Chao Jiang",
+        "papers": 4
+      },
+      {
+        "name": "Ding Wang",
+        "papers": 4
+      },
+      {
+        "name": "Cheng Wen",
+        "papers": 4
       },
       {
         "name": "Chaoyi Ruan",
@@ -980,32 +1034,20 @@
         "papers": 4
       },
       {
-        "name": "Chao Jiang",
-        "papers": 3
-      },
-      {
-        "name": "Ding Wang",
-        "papers": 3
-      },
-      {
-        "name": "Cheng Wen",
-        "papers": 3
-      },
-      {
         "name": "Du-Gang Liu",
-        "papers": 2
+        "papers": 3
       },
       {
         "name": "Zhi-Wu Xu",
-        "papers": 2
+        "papers": 3
       },
       {
         "name": "Ming Zhong",
-        "papers": 2
+        "papers": 3
       },
       {
         "name": "Yu-Wei Liu",
-        "papers": 2
+        "papers": 3
       },
       {
         "name": "Yuwei Liu",
