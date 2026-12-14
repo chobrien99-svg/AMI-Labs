@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-07T01:38:27.605Z",
+  "generatedAt": "2026-12-14T08:50:18.611Z",
   "window": {
     "days": 7,
-    "since": "2026-11-30",
-    "until": "2026-12-07"
+    "since": "2026-12-07",
+    "until": "2026-12-14"
   },
   "model": "claude-sonnet-4-6",
   "facts": {
@@ -13,214 +13,194 @@
       "items": []
     },
     "jobs": {
-      "total": 9,
-      "newSinceLast": 2,
+      "total": 10,
+      "newSinceLast": 1,
       "newItems": [
         {
-          "title": "Lead Counsel, AI, Data & IP",
+          "title": "Office Manager/ Executive Assistant - Singapore",
           "department": "General and Administration",
-          "location": "Paris",
-          "url": "https://jobs.ashbyhq.com/ami/dae520dd-f44a-483d-a990-e5ea2036d0d1"
-        },
-        {
-          "title": "IT Operations Manager",
-          "department": "Technical Staff",
-          "location": "New York",
-          "url": "https://jobs.ashbyhq.com/ami/808a83a9-5f71-4c8b-a143-7f7975048d35"
+          "location": "Montreal",
+          "url": "https://jobs.ashbyhq.com/ami/7aceca43-278d-4363-9949-ca88253ae2c1"
         }
       ],
       "byDepartment": {
         "All Departments": 1,
         "Technical Staff": 6,
-        "General and Administration": 2
+        "General and Administration": 3
       }
     },
     "publications": {
-      "total": 841,
+      "total": 845,
       "newSinceLast": 4,
       "newItems": [
         {
-          "memberName": "Lucas Maes",
+          "memberName": "Yann LeCun",
           "teamAuthors": [
-            "Lucas Maes",
-            "Randall Balestriero"
+            "Michael Rabbat",
+            "Yann LeCun"
           ],
-          "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+          "title": "EgoExoWM: Agent-Environment Factorization for World Models",
+          "year": 2026,
+          "publicationDate": "2026-12-08",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/829a0e7881d70fe7937956e162bad4e9363e4bca",
+          "citationCount": 0,
+          "tldr": "This work proposes EgoExoWM, a world model in which the agent predicts its own future states with a minimal analytical ego model, and these predictions condition a learned model that captures the agent-environment interaction.",
+          "abstract": "World models learn system dynamics from observation, typically by training large networks to predict future states from the current state and actions. Most natural systems, however, split into an agent (ego) and the environment (exo) it acts on, such as a robot arm manipulating objects on a table. The full system may be high-dimensional and noisy, but the agent itself is low-dimensional and well defined, and its motion follows well-known deterministic equations. As such, learning the agent's dynamics from data spends capacity on a solved problem. We, therefore, propose EgoExoWM, a world model "
+        },
+        {
+          "memberName": "Yann LeCun",
+          "teamAuthors": [
+            "Yann LeCun"
+          ],
+          "title": "DOLA: Latent Action Representation Learning from Delta Observations",
           "year": 2026,
           "publicationDate": "2026-12-03",
           "venue": null,
-          "url": "https://www.semanticscholar.org/paper/d2138863ed0e8597a5d8a5a909928aa54afc77ef",
+          "url": "https://www.semanticscholar.org/paper/8b8d8bf351d76d177ebc999cb7c134fa89c2d3fc",
           "citationCount": 0,
-          "tldr": "This work establishes an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data, and studies the limit of fresh data by fitting a scaling law over one nominal pass.",
-          "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the"
+          "tldr": "DOLA (Delta-Observation Latent Actions) is presented, which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation.",
+          "abstract": "Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models"
         },
         {
-          "memberName": "Yann LeCun",
+          "memberName": "Lucas Maes",
           "teamAuthors": [
-            "Randall Balestriero",
-            "Yann LeCun"
+            "Lucas Maes"
           ],
-          "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+          "title": "Bounding the Scope of Fresh-Produce Recalls Through a Mass-Balance Traceability Model of Commingled Lots, Repacked Units, and Missing Tote Identifiers",
           "year": 2026,
-          "publicationDate": "2026-11-30",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/9e696b9dc332a5b894cfffe5e13a821e9f555903",
-          "citationCount": 2,
-          "tldr": "Platonic Reasoning is introduced, which lets a language model reason about a modality without training any network on paired data, opening a path to reason in language about the modalities of science that will never be paired with text.",
-          "abstract": "Science records the world in many modalities beyond language, from brain activity to physical simulations, and self-supervised encoders learn rich representations of them. Understanding what these encoders learn requires reasoning in language, but multimodal reasoning relies on large amounts of paired data that most modalities will never have. We introduce \\emph{Platonic Reasoning}, which lets a language model reason about a modality without training any network on paired data. Platonic Reasoning needs four ingredients: a frozen encoder of the modality, the {\\em anchor}, unpaired text about th"
+          "publicationDate": null,
+          "venue": "Journal of Intelligent Agriculture and Food Systems",
+          "url": "https://doi.org/10.68159/e947794323",
+          "citationCount": 0,
+          "tldr": null,
+          "abstract": null
         },
         {
-          "memberName": "Yann LeCun",
+          "memberName": "Xinyi Wan",
           "teamAuthors": [
-            "Yann LeCun"
+            "Xinyi Wan"
           ],
-          "title": "The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps",
+          "title": "VerusEval: Evaluating LLM-Generated Verus Specifications Beyond Verifier Acceptance",
           "year": 2026,
-          "publicationDate": "2026-11-19",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/216507a1e3e4033a0f621ddfda950069b96f4c66",
-          "citationCount": 0,
-          "tldr": "This paper introduces sliced variance regularization (SVReg), which imposes a variance floor on latent projections along random directions and proposes Slow SVReg, which favors slowly changing factors with a slowness term and a gated residual predictor, which keeps these factors and improves planning.",
-          "abstract": "A latent world model for planning needs two properties: latent distances that smoothly track progress toward a goal (geometry), and task-relevant factors that remain decodable from the latent representation (content). Common approaches prevent representation collapse with a stop-gradient (SG) target or a distributional regularizer, but we find that both often yield poor latent geometry. In this paper, we introduce sliced variance regularization (SVReg), which imposes a variance floor on latent projections along random directions. SVReg learns a smooth map of the agent's state. Its latent traje"
-        },
-        {
-          "memberName": "Yann LeCun",
-          "teamAuthors": [
-            "Yann LeCun"
-          ],
-          "title": "TabPFN-3.5: Technical Report",
-          "year": 2026,
-          "publicationDate": "2026-09-15",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/92da2ee3d078a87451ad689c4d1f7fbfb70c6741",
-          "citationCount": 0,
-          "tldr": "The new TabPFN-3.5 sets a new state of the art on standard tabular prediction in TabArena, and extends it to the data practitioners encounter in practice: non-i.i.d. data with temporal or grouped splits, tables with strings, text and images, high-cardinality categorical features, and wide tables with many features.",
-          "abstract": "We introduce TabPFN-3.5, our new flagship Tabular Foundation Model. It significantly outperforms its predecessor, TabPFN-3, and all existing baselines across a broad range of tabular problems. TabPFN-3.5 sets a new state of the art on standard tabular prediction in TabArena, and extends it to the data practitioners encounter in practice: non-i.i.d. data with temporal or grouped splits, tables with strings, text and images, high-cardinality categorical features, and wide tables with many features. These gains carry over to our task-specific harnesses: state of the art on relational data and str"
+          "publicationDate": null,
+          "venue": "arXiv.org",
+          "url": "https://doi.org/10.48550/arXiv.2610.26464",
+          "citationCount": 1,
+          "tldr": null,
+          "abstract": null
         }
       ],
       "recent": [
         {
-          "memberName": "Lucas Maes",
-          "teamAuthors": [
-            "Lucas Maes",
-            "Randall Balestriero"
-          ],
-          "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
-          "year": 2026,
-          "publicationDate": "2026-12-03",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/d2138863ed0e8597a5d8a5a909928aa54afc77ef",
-          "citationCount": 0,
-          "tldr": "This work establishes an empirical scaling law for training to convergence, a protocol that reflects the current practice of training for more than one pass over data mixtures due to the limited amount of available data, and studies the limit of fresh data by fitting a scaling law over one nominal pass.",
-          "abstract": "The Joint-Embedding Predictive Architecture (JEPA) is a new paradigm of machine learning that learns and predicts in representation space rather than input space, and has thus received wide interest due to its promise in vision and robotics. However, until now, there has been no systematic study of how JEPA pretraining scales. In this work, we study a video JEPA model, LeVJEPA, and derive its scaling laws for encoders of 5.5M--1.01B parameters pretrained on approximately 170,000 hours of video data. We establish an empirical scaling law for training to convergence, a protocol that reflects the"
-        },
-        {
           "memberName": "Yann LeCun",
           "teamAuthors": [
-            "Randall Balestriero",
+            "Michael Rabbat",
             "Yann LeCun"
           ],
-          "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+          "title": "EgoExoWM: Agent-Environment Factorization for World Models",
           "year": 2026,
-          "publicationDate": "2026-11-30",
+          "publicationDate": "2026-12-08",
           "venue": null,
-          "url": "https://www.semanticscholar.org/paper/9e696b9dc332a5b894cfffe5e13a821e9f555903",
-          "citationCount": 2,
-          "tldr": "Platonic Reasoning is introduced, which lets a language model reason about a modality without training any network on paired data, opening a path to reason in language about the modalities of science that will never be paired with text.",
-          "abstract": "Science records the world in many modalities beyond language, from brain activity to physical simulations, and self-supervised encoders learn rich representations of them. Understanding what these encoders learn requires reasoning in language, but multimodal reasoning relies on large amounts of paired data that most modalities will never have. We introduce \\emph{Platonic Reasoning}, which lets a language model reason about a modality without training any network on paired data. Platonic Reasoning needs four ingredients: a frozen encoder of the modality, the {\\em anchor}, unpaired text about th"
+          "url": "https://www.semanticscholar.org/paper/829a0e7881d70fe7937956e162bad4e9363e4bca",
+          "citationCount": 0,
+          "tldr": "This work proposes EgoExoWM, a world model in which the agent predicts its own future states with a minimal analytical ego model, and these predictions condition a learned model that captures the agent-environment interaction.",
+          "abstract": "World models learn system dynamics from observation, typically by training large networks to predict future states from the current state and actions. Most natural systems, however, split into an agent (ego) and the environment (exo) it acts on, such as a robot arm manipulating objects on a table. The full system may be high-dimensional and noisy, but the agent itself is low-dimensional and well defined, and its motion follows well-known deterministic equations. As such, learning the agent's dynamics from data spends capacity on a solved problem. We, therefore, propose EgoExoWM, a world model "
         }
       ]
     },
     "github": {
-      "windowEventCount": 23,
+      "windowEventCount": 50,
       "byMember": {
-        "Li Haoyi": 1,
-        "Lucas Maes": 2,
-        "Min Lin": 1,
-        "Xinyi Wan": 12,
-        "Xuefeng Hu": 4,
-        "Yannick Loriot": 3
+        "Brian Li": 1,
+        "Delong Chen": 1,
+        "Jiatao Gu": 15,
+        "Lucas Maes": 15,
+        "Rohit Girdhar": 10,
+        "Xinyi Wan": 2,
+        "Xuefeng Hu": 1,
+        "Yannick Loriot": 5
       },
       "notable": [
         {
-          "member": "Yannick Loriot",
-          "type": "IssuesEvent",
-          "repo": "aiortc/aiortc",
-          "description": "Opened issue #1533 in aiortc/aiortc",
-          "url": "https://github.com/aiortc/aiortc/issues/1533",
-          "timestamp": "2026-12-04T19:54:19Z"
+          "member": "Lucas Maes",
+          "type": "PullRequestEvent",
+          "repo": "lucas-maes/tinytrack",
+          "description": "merged PR #8 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack",
+          "timestamp": "2026-12-13T18:41:47Z"
         },
         {
-          "member": "Yannick Loriot",
-          "type": "IssuesEvent",
-          "repo": "aiortc/aiortc",
-          "description": "Opened issue #1531 in aiortc/aiortc",
-          "url": "https://github.com/aiortc/aiortc/issues/1531",
-          "timestamp": "2026-12-03T17:28:46Z"
+          "member": "Lucas Maes",
+          "type": "PullRequestEvent",
+          "repo": "lucas-maes/tinytrack",
+          "description": "Opened PR #8 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack",
+          "timestamp": "2026-12-13T18:41:37Z"
         },
         {
-          "member": "Yannick Loriot",
-          "type": "IssuesEvent",
-          "repo": "aiortc/aiortc",
-          "description": "Opened issue #1532 in aiortc/aiortc",
-          "url": "https://github.com/aiortc/aiortc/issues/1532",
-          "timestamp": "2026-12-03T15:43:41Z"
+          "member": "Lucas Maes",
+          "type": "IssueCommentEvent",
+          "repo": "lucas-maes/tinytrack",
+          "description": "Commented on issue #7 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack/pull/7#issuecomment-7661653564",
+          "timestamp": "2026-12-12T23:04:12Z"
         },
         {
-          "member": "Xinyi Wan",
+          "member": "Rohit Girdhar",
           "type": "DeleteEvent",
-          "repo": "ufotalent/mlsys-simulator",
-          "description": "Deleted branch calibration/w7900d-parameters in ufotalent/mlsys-simulator",
-          "url": "https://github.com/ufotalent/mlsys-simulator",
-          "timestamp": "2026-12-03T02:47:43Z"
+          "repo": "rohitgirdhar/obsidian-worktree-switcher",
+          "description": "Deleted branch t3/worktree-label-setting in rohitgirdhar/obsidian-worktree-switcher",
+          "url": "https://github.com/rohitgirdhar/obsidian-worktree-switcher",
+          "timestamp": "2026-12-11T14:47:59Z"
         },
         {
-          "member": "Xinyi Wan",
+          "member": "Rohit Girdhar",
           "type": "PullRequestEvent",
-          "repo": "mlsys-io/hello-mlsys-agent",
-          "description": "Opened PR #14 in mlsys-io/hello-mlsys-agent",
-          "url": "https://github.com/mlsys-io/hello-mlsys-agent",
-          "timestamp": "2026-12-03T02:45:40Z"
+          "repo": "rohitgirdhar/obsidian-worktree-switcher",
+          "description": "merged PR #5 in rohitgirdhar/obsidian-worktree-switcher",
+          "url": "https://github.com/rohitgirdhar/obsidian-worktree-switcher",
+          "timestamp": "2026-12-11T14:47:56Z"
         },
         {
-          "member": "Xinyi Wan",
+          "member": "Lucas Maes",
+          "type": "DeleteEvent",
+          "repo": "lucas-maes/tinytrack",
+          "description": "Deleted branch chore/release-v0.1.5 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack",
+          "timestamp": "2026-12-11T04:19:23Z"
+        },
+        {
+          "member": "Lucas Maes",
           "type": "PullRequestEvent",
-          "repo": "eyuansu62/mlsys-simulator",
-          "description": "closed PR #20 in eyuansu62/mlsys-simulator",
-          "url": "https://github.com/eyuansu62/mlsys-simulator",
-          "timestamp": "2026-12-02T16:34:10Z"
+          "repo": "lucas-maes/tinytrack",
+          "description": "merged PR #6 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack",
+          "timestamp": "2026-12-11T04:19:21Z"
         },
         {
-          "member": "Xinyi Wan",
+          "member": "Lucas Maes",
           "type": "PullRequestEvent",
-          "repo": "eyuansu62/mlsys-simulator",
-          "description": "Opened PR #20 in eyuansu62/mlsys-simulator",
-          "url": "https://github.com/eyuansu62/mlsys-simulator",
-          "timestamp": "2026-12-02T16:30:21Z"
+          "repo": "lucas-maes/tinytrack",
+          "description": "Opened PR #6 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack",
+          "timestamp": "2026-12-11T04:19:12Z"
         },
         {
-          "member": "Xinyi Wan",
+          "member": "Lucas Maes",
           "type": "CreateEvent",
-          "repo": "ufotalent/mlsys-simulator",
-          "description": "Created branch calibration/w7900d-parameters in ufotalent/mlsys-simulator",
-          "url": "https://github.com/ufotalent/mlsys-simulator",
-          "timestamp": "2026-12-02T16:29:57Z"
+          "repo": "lucas-maes/tinytrack",
+          "description": "Created branch chore/release-v0.1.5 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack",
+          "timestamp": "2026-12-11T04:19:03Z"
         },
         {
-          "member": "Xinyi Wan",
-          "type": "PullRequestEvent",
-          "repo": "eyuansu62/mlsys-simulator",
-          "description": "closed PR #19 in eyuansu62/mlsys-simulator",
-          "url": "https://github.com/eyuansu62/mlsys-simulator",
-          "timestamp": "2026-12-02T15:54:43Z"
-        },
-        {
-          "member": "Xinyi Wan",
-          "type": "PullRequestEvent",
-          "repo": "eyuansu62/mlsys-simulator",
-          "description": "Opened PR #19 in eyuansu62/mlsys-simulator",
-          "url": "https://github.com/eyuansu62/mlsys-simulator",
-          "timestamp": "2026-12-02T15:54:43Z"
+          "member": "Lucas Maes",
+          "type": "DeleteEvent",
+          "repo": "lucas-maes/tinytrack",
+          "description": "Deleted branch fix/ssh-media-and-silent-auth in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack",
+          "timestamp": "2026-12-11T04:09:26Z"
         }
       ]
     },
@@ -228,7 +208,13 @@
       "capital": 12449.43,
       "capitalChanged": false,
       "prevCapital": 12449.43,
-      "newDirigeants": [],
+      "newDirigeants": [
+        {
+          "nom": "Alexandre Lebrun",
+          "qualite": "Directeur général",
+          "dateNomination": "2026-12-09"
+        }
+      ],
       "adresse": "10 RUE DE PENTHIEVRE, 75008, PARIS",
       "denomination": "Advanced Machine Intelligence"
     },
@@ -244,138 +230,112 @@
       "recentMilestones": []
     },
     "social": {
-      "windowCount": 20,
+      "windowCount": 14,
       "byTag": {
-        "research": 5
+        "research": 6,
+        "product": 1
       },
       "notable": [
         {
-          "author": "Randall Balestriero",
-          "handle": "randall_balestr",
-          "text": "You can prove when/why a rotation is not enough for PRH (see https://t.co/zhnL2rbdSh), for example if the modalities have asymmetric information content, you need a linear map instead (much bigger space than just rotations). This is only the beginning! https://t.co/3MZefuDy0F",
-          "url": "https://x.com/randall_balestr/status/2129265767182938303",
-          "createdAt": "2026-12-05T17:24:53.000Z",
-          "tags": [],
-          "metrics": {
-            "likes": 231,
-            "retweets": 18,
-            "replies": 7,
-            "quotes": 0
-          },
-          "highEngagement": true
-        },
-        {
-          "author": "Randall Balestriero",
-          "handle": "randall_balestr",
-          "text": "AI models dazzle us with predictions: physics simulations, brain signals, weather... What if we could go deeper and access the knowledge behind them?\nPlatonic Reasoning lets you talk to any frozen model, even when it never saw text and no paired text data exists w/ @ylecun 🧵 https://t.co/YjLroOPnhK",
-          "url": "https://x.com/randall_balestr/status/2127816712791695421",
-          "createdAt": "2026-12-01T17:26:51.000Z",
-          "tags": [],
-          "metrics": {
-            "likes": 138,
-            "retweets": 22,
-            "replies": 2,
-            "quotes": 8
-          },
-          "highEngagement": true
-        },
-        {
-          "author": "Pascale Fung",
-          "handle": "pascalefung",
-          "text": "The AMI Labs NeurIPS Mixer is coming to Paris 🎉 on Thursday, Dec 10th!!  #NeurIPS \nIt will be an evening over good wine to talk about how we are building towards real intelligence in the real world. If you’re a researcher curious about our work, we’d love to meet you.\nRegister",
-          "url": "https://x.com/pascalefung/status/2128832888233697767",
-          "createdAt": "2026-12-04T12:44:47.000Z",
+          "author": "Jiatao Gu ✈️ NeurIPS Atlanta",
+          "handle": "thoma_gu",
+          "text": "Agents need world models to anticipate outcomes and decide what to do next. Should a world model predict in pixels or in latent space?\n\nMeet normalizing-flow world model -- plan in latent space and inspect predicted futures by inverting the flow. \n🔗 https://t.co/rvLQQde6Fm https://t.co/A6mDtaFgj4",
+          "url": "https://x.com/thoma_gu/status/2130055315064295772",
+          "createdAt": "2026-12-07T21:42:16.000Z",
           "tags": [
             "research"
           ],
           "metrics": {
-            "likes": 128,
-            "retweets": 14,
-            "replies": 4,
-            "quotes": 6
+            "likes": 173,
+            "retweets": 19,
+            "replies": 12,
+            "quotes": 4
           },
           "highEngagement": true
         },
         {
-          "author": "Junlin Han",
-          "handle": "han_junlin",
-          "text": "My last paper at FAIR, with an amazing team! Building scaling science is never easy. We explore endpoint scaling laws with scaling collapse to predict loss and eval benchmark trajectories (and even param norms!).  \n\nThis is indeed universal! In joint training, we saw the same https://t.co/KcQD99OaSA",
-          "url": "https://x.com/han_junlin/status/2127471889316708673",
-          "createdAt": "2026-11-30T18:36:39.000Z",
+          "author": "Jiatao Gu ✈️ NeurIPS Atlanta",
+          "handle": "thoma_gu",
+          "text": "I will be at #NeurIPS2026 Atlanta, Dec 10-13 and present:\n\n- CupOFMoCA (Thu afternoon)\n- STARFlow2 &amp; Normalizing Trajectory Models (Fri afternoon)\n\nExcited to meet new &amp; old friends, grab a coffee and chat about generative models, world models, and physical AI and agents! https://t.co/K9BNukKhbZ",
+          "url": "https://x.com/thoma_gu/status/2130408376978862426",
+          "createdAt": "2026-12-08T21:05:12.000Z",
           "tags": [
             "research"
           ],
           "metrics": {
-            "likes": 121,
-            "retweets": 8,
-            "replies": 7,
-            "quotes": 2
-          },
-          "highEngagement": true
-        },
-        {
-          "author": "Randall Balestriero",
-          "handle": "randall_balestr",
-          "text": "LeVJEPA is a stable pretraining recipe for videos\n- SIGReg anti collapse\n- 2 losses, 1 hyper-parameter\n- flop efficient (95% token masking, so... small gpus and fast training)\n- it also scales nicely\n- and comes with some favorable scaling laws as of today!\n\nCongrats! https://t.co/lJO3ACGKG8",
-          "url": "https://x.com/randall_balestr/status/2128893854262951956",
-          "createdAt": "2026-12-04T16:47:02.000Z",
-          "tags": [
-            "research"
-          ],
-          "metrics": {
-            "likes": 107,
-            "retweets": 12,
-            "replies": 2,
-            "quotes": 0
-          },
-          "highEngagement": true
-        },
-        {
-          "author": "Randall Balestriero",
-          "handle": "randall_balestr",
-          "text": "Around Yale this Wednesday? Drop by the Institute for Foundations of Data Science, Kline Tower 13th Floor, Room 1327 at noon!\nWe will speak about JEPAs for counterfactual reasoning + a new surprise coming out very soon!\nHint: it uses a rotation matrix\nhttps://t.co/Xb4POrLmpp https://t.co/yxT088ZmUV",
-          "url": "https://x.com/randall_balestr/status/2127501186102120752",
-          "createdAt": "2026-11-30T20:33:04.000Z",
-          "tags": [
-            "research"
-          ],
-          "metrics": {
-            "likes": 44,
-            "retweets": 7,
-            "replies": 2,
+            "likes": 41,
+            "retweets": 2,
+            "replies": 1,
             "quotes": 1
           },
-          "highEngagement": true
+          "highEngagement": false
         },
         {
           "author": "Brian Li",
           "handle": "Brian_Bo_Li",
-          "text": "During NeurIPS, I will be in Paris with AMI Labs, come meet us! https://t.co/5RpYAKd7XQ",
-          "url": "https://x.com/Brian_Bo_Li/status/2128844956198658362",
-          "createdAt": "2026-12-04T13:32:44.000Z",
-          "tags": [],
-          "metrics": {
-            "likes": 49,
-            "retweets": 1,
-            "replies": 1,
-            "quotes": 0
-          },
-          "highEngagement": true
-        },
-        {
-          "author": "Randall Balestriero",
-          "handle": "randall_balestr",
-          "text": "And we will be in Amphitheater Bordeaux! After a quick 5min opening remark, our three presenters will expose their arguments (about 35min each) on how a world model should encode and remember its inputs! https://t.co/REocA5UTgY",
-          "url": "https://x.com/randall_balestr/status/2127472051929670079",
-          "createdAt": "2026-11-30T18:37:18.000Z",
+          "text": "1000% true.\n\nMy feeling is that current LLM RL still relies heavily on world knowledge from pretraining, even with all the so-called mid-training and cold-start training.\n\nIt's too heavy, too static, it works but not elegant.\n\nRL in world models is a different story. There’s so https://t.co/qDo4U6Snb9",
+          "url": "https://x.com/Brian_Bo_Li/status/2130681926759436551",
+          "createdAt": "2026-12-09T15:12:12.000Z",
           "tags": [
             "research"
           ],
           "metrics": {
-            "likes": 16,
+            "likes": 36,
             "retweets": 1,
-            "replies": 0,
+            "replies": 2,
             "quotes": 0
+          },
+          "highEngagement": false
+        },
+        {
+          "author": "Václav Volhejn",
+          "handle": "vvolhejn",
+          "text": "New paper about how world models can combine video+state info! My fav part is uncertainty estimation by sampling multiple times from a video-&gt;states model. When a car goes out of view, you can see the predictions for it gradually spreading out.\nwith Alyx Liao &amp; @royaleerieme 🫶 https://t.co/ZkyOgjhXZv https://t.co/yEwaOxnCB4",
+          "url": "https://x.com/vvolhejn/status/2130300135146127369",
+          "createdAt": "2026-12-08T13:55:05.000Z",
+          "tags": [
+            "research"
+          ],
+          "metrics": {
+            "likes": 28,
+            "retweets": 2,
+            "replies": 2,
+            "quotes": 0
+          },
+          "highEngagement": false
+        },
+        {
+          "author": "Basile Terver",
+          "handle": "BasileTerv987",
+          "text": "An end-to-end simple and elegant JEPA method with a stochastic (flow) predictor that works across various domains, robotic manipulation (Robocasa, DROID), egocentric navigation and driving. \nDefinitely worth a read !\n+ they release checkpoints and code 😍 https://t.co/pomIXDqszf",
+          "url": "https://x.com/BasileTerv987/status/2129949771410411807",
+          "createdAt": "2026-12-07T14:42:52.000Z",
+          "tags": [
+            "research",
+            "product"
+          ],
+          "metrics": {
+            "likes": 30,
+            "retweets": 1,
+            "replies": 1,
+            "quotes": 0
+          },
+          "highEngagement": false
+        },
+        {
+          "author": "Julia Kempe",
+          "handle": "KempeLab",
+          "text": "If interested in world models, come to our session at the ELLIS Unconference, Salle Bordeaux, 10:30am-12:30 tomorrow to hear @ylecun @ericxing @bschoelkopf ! https://t.co/TeSE8fGrzZ",
+          "url": "https://x.com/KempeLab/status/2130026048440131792",
+          "createdAt": "2026-12-07T19:45:58.000Z",
+          "tags": [
+            "research"
+          ],
+          "metrics": {
+            "likes": 7,
+            "retweets": 1,
+            "replies": 1,
+            "quotes": 1
           },
           "highEngagement": false
         }
@@ -391,11 +351,14 @@
       "9f59ac61-f20b-4d33-9343-9603f693523f",
       "6f9b8424-f48d-4515-8ddc-3d99c0d2ddd1",
       "51fb97ed-e0fc-4702-ba02-c2c916e1b7fe",
+      "7aceca43-278d-4363-9949-ca88253ae2c1",
       "dae520dd-f44a-483d-a990-e5ea2036d0d1",
       "808a83a9-5f71-4c8b-a143-7f7975048d35"
     ],
     "publicationKeys": [
+      "829a0e7881d70fe7937956e162bad4e9363e4bca",
       "d2138863ed0e8597a5d8a5a909928aa54afc77ef",
+      "8b8d8bf351d76d177ebc999cb7c134fa89c2d3fc",
       "9e696b9dc332a5b894cfffe5e13a821e9f555903",
       "e7646524df3e7e81af684c20035901daf1e99ecf",
       "216507a1e3e4033a0f621ddfda950069b96f4c66",
@@ -413,9 +376,9 @@
       "a832668668cd74b803094718563b7c27df91934f",
       "4236633c397e895b6bc0e3f22f44bcfbf0daf4a3",
       "50e2faf1f8fcb438164baa7765f54e3a21a2649a",
-      "65431961fdd203c8b91c99ae94cea8c654d58172",
       "19591bb8117dc4ad3c98bb21dde7b09111163eda",
       "a133f958e29b04eeb8d61f814cf1c60f3f254c6b",
+      "65431961fdd203c8b91c99ae94cea8c654d58172",
       "5640528f5d1029420c0bd8bd7dbe4a779ca58d71",
       "48cb3f3103251bf435a5664b848c182c4d1a980f",
       "537fc1713d2d1b38f9e7706a40503603c1bb8a8d",
@@ -440,8 +403,8 @@
       "fe07fb55b897fa343cf1ab6f4bdea46a1b047aaf",
       "4fa80977d52f72bd8e1bf88ff93398e96f3029d1",
       "34dac978ca1e5a5895734fdb083e0ad55bc27564",
-      "92da2ee3d078a87451ad689c4d1f7fbfb70c6741",
       "7ce92639ff0405050dea2dcca24ce0ca8eb155db",
+      "92da2ee3d078a87451ad689c4d1f7fbfb70c6741",
       "681c066e8a6bd7e3dec5ececfdb4cc67bfbabf9d",
       "e40f833a0af01994146b2869788bd8f4bc8928b4",
       "4a3b78b69f23a6998eb8424def1b537942dcc5ce",
@@ -460,8 +423,10 @@
       "1231876b4c92c7a26d4e0cbea9cac388d6dafefb",
       "4968dd6bacd7120b8393ec8223293bd24503230c",
       "8c99e207b0477e86b051e42125d0b356fd41e9de",
+      "8ce7ec9fc68aeb817be1600758d2ca9f7cc71039",
       "7d909170d91e1b35b4b9a8ac01731d7aed2cd53e",
       "a2a082e5e54309fa08f368e0b7a7661b3eabfa00",
+      "8c9fae86358a5e7b48f7ab802934abbcff98c0f5",
       "35f8de974adebb5e036af5f4524d8358ef1f0171",
       "1fd17e33165f4509a6e0b890ecb6483b9b7d844a",
       "9c221b069ff407309d7a3b8ad0089aa625cc8634",
@@ -537,8 +502,8 @@
       "50509dcc04f3972ba0e10f4fe635aa92cbfac9fc",
       "35fc38884dacfaf54e87d739fdb4104bc49b63e5",
       "d2be98c6a481205ed1958a5b7b10d98cbb528a12",
-      "8e8195f6706bc07c7fdf0707df640caee5b35079",
       "6f9e6a47b8c2a65d3fa758bb4062f096b4afd34d",
+      "8e8195f6706bc07c7fdf0707df640caee5b35079",
       "088a45338d45f05f6a7460fb152615fb96150f6e",
       "ff6752c7461f1a6bdeef485efa93cec0db788945",
       "6e82aaa7a4fb2e062a2b41d447a4bf82ab08dc52",
@@ -582,12 +547,12 @@
       "050898e50d4e4f7d2f7b2a8cd0e90f65e278addb",
       "81b81f2149b5aa5f556c4db01e5366384087c196",
       "5577066b9b69301f6fd61d9b6949fbdd2aed68d7",
-      "39d9c3f1cd4bd5069713e50dc7301570575fc055",
       "c5c1eea3338ffaf46b548cd7e6678c2118393e47",
+      "39d9c3f1cd4bd5069713e50dc7301570575fc055",
       "c70ea55cb8740b8260bca874d9f0921c6a8aa319",
-      "d1a47b22d36c1747ec88686a0301626119ec83a4",
       "751ef04264d661f6a59e49f3fbd181ac46ef5eed",
       "a990b37c970a48b71533db1f49f51310a07755cb",
+      "d1a47b22d36c1747ec88686a0301626119ec83a4",
       "235d09c83de3b9e36a5aba57e99e604e4336770a",
       "8ed00582f7a027dd5af73f01ae82ac867702673b",
       "42793a3ad8f3d0ec9ad613417c1e7a2ed2999ece",
@@ -597,8 +562,8 @@
       "2268d5094a7baad2fb680584465c5584fb195587",
       "31256700f04eb7c2dbf7e9c50b39fc83f84cee79",
       "927498a8ccc57dc94e9654099c64d060aba5f4f8",
-      "5d261402310229304989af0b4501b3e4b3df6491",
       "466e5de3b198c25211d5bd154beb8df6a86e2e60",
+      "5d261402310229304989af0b4501b3e4b3df6491",
       "121d34fe66a35ef11e408de4119477971ee6e2cc",
       "967998eb3d491827832d9d5d5389a242bcce2ee3",
       "61024282f1523543a5b06326cb58c9b6ad14cdd1",
@@ -680,10 +645,10 @@
       "624ec6f47dc048cc406e01073c93ccf3754e47eb",
       "74abb1a62b70e7f9019c7209ea4e65b72867a574",
       "6e31b451f0d06c59b142537626375a5579533495",
-      "ac2d302e041b603bc972627c92e2fa8f14ba1ac3",
       "b0d3b4be56a559305328e176a1ccf3ba4be56850",
-      "35fdb14f2b9ef61cc6876d33ec0f4ce6c20b0dc9",
+      "ac2d302e041b603bc972627c92e2fa8f14ba1ac3",
       "7943ec4a67151a559b25cd34369e661c9a7924c8",
+      "35fdb14f2b9ef61cc6876d33ec0f4ce6c20b0dc9",
       "b5c4c2f88fac2ca41854bbe8ae9740b9b03a0d3a",
       "ed92a7be6b2acc36baf0ed43454a97dbade0c893",
       "dd1643f983aaa8b41a1bd41756d17c64a89a47be",
@@ -716,10 +681,10 @@
       "2e230519ef242e592b3c19765639008c7046424f",
       "1d2af7a1415566e6251f1270428c15e75d0096a0",
       "c2278dd1325dbe58b5f281a0244eaf7024905063",
-      "a9fd657b71bb70da7ae918537286e2d6b234714e",
       "d75e16896cc50b720cea864d50b3173a2d053524",
       "168eb6d00131b2b2718bbc6c227c7d40ffdfa929",
       "fb48bffe6610ad544cb713af85b1579694dc4478",
+      "a9fd657b71bb70da7ae918537286e2d6b234714e",
       "1b6143c334860fe08d21d70f82c8a11a6cb7951b",
       "8400b197d2647e79b4bf8cb8d020b90f6ddf7ca1",
       "444f39b9b3414003b39ee1c6da4141aae979e3de",
@@ -769,8 +734,8 @@
       "3f93e52c7f855d98a451b100cf9f292d6667420c",
       "bd859c34e172d6cb59d0a07e37ebdc10a4d5dd21",
       "03ac7dfbb679e8710dc593180386c25a026f80ea",
-      "5e7d4bb5431bc91d0ffd1b4e1575d7227021eaf8",
       "d46c6507a7b40920d378ac4bdf1c52b6e09d05a3",
+      "5e7d4bb5431bc91d0ffd1b4e1575d7227021eaf8",
       "df5bb57e03c38a439d664d3c609a1c03a9a64009",
       "59638d5237a53ec2f713af2aebcb38f925a8a308",
       "8287fbf2c520f7604aae19a590ea9494d356aae7",
@@ -834,10 +799,10 @@
       "5dc01119b2e4911b0c1ae61233e36efe78588aed",
       "cbec8bf16a459b0ae38856f604a6a14cd1343477",
       "82a9b8984e26fdf234431459bdb445fbcfc3cb76",
-      "aaaf02c44c94309ec476fc7d3df6b8acf6b7bb10",
       "811b2a0677fda94ec1bf655ff9d3958d62474139",
       "b555fbe8d4e30fc1312c615ab7dfe6ac030dbcff",
       "a24d6ccacda9b9dd62c66eb81cac000eae32dda2",
+      "aaaf02c44c94309ec476fc7d3df6b8acf6b7bb10",
       "81c03a26af98522bacd6cf566807fc08d596dada",
       "70e96aa193f6d11661ddae6c3f8350831bd5965b",
       "d2b6db657204b8505ee6c7cf4833cb7811b6f162",
@@ -1220,6 +1185,9 @@
       "4b61039f3f336fe631b67d0010d5696388d877c3",
       "34642631a6ef8130b98ce73e61298bb9c89b0c71",
       "43a6503308bc5c7156596c0246da39394b2eceb4",
+      "6b2f415b612c59f4f1eed6445806aa6f5874137a",
+      "8da0a421f8f7b3a6cff6d691a7f9f38dc25218eb",
+      "cfee1826dd4743eab44c6e27a0cc5970effa4d80",
       "a91c6ad6d97d958cc0bccc11a4e02cf272cab25d",
       "be2bd2ca84460ab58c5563789b8cd482e977ee76",
       "470359a9416926371a7d1a104ca84e6eeef35def",
@@ -1231,9 +1199,6 @@
       "28dc53e76ede84d5c108752341c72519ef705405",
       "f7b9d5e3b398eb46088d5b49462f4d1b85c75c00",
       "8a289c7171c78422726186339f1dd35726bfe3cc",
-      "6b2f415b612c59f4f1eed6445806aa6f5874137a",
-      "8da0a421f8f7b3a6cff6d691a7f9f38dc25218eb",
-      "cfee1826dd4743eab44c6e27a0cc5970effa4d80",
       "7315ecd4d32bfce02c0c911550a1a59ebbfeb202",
       "6f77dd79bbe56019aaabfc3619bb1a34bb0f8abd",
       "e737e82510e722a85551ea071e7c1631a6d280b8"
@@ -1242,107 +1207,99 @@
     "dirigeantKeys": [
       "Laurent Solly|Président",
       "Chloé Giraut|Directeur général",
-      "Maxime Ubeda|Directeur général"
+      "Maxime Ubeda|Directeur général",
+      "Alexandre Lebrun|Directeur général"
     ],
     "marqueKeys": [],
     "brevetKeys": [],
     "dessinKeys": []
   },
   "status": "ok",
-  "headline": "AMI + JEPA scaling",
-  "stateOfPlay": "Three separate research outputs this week, a high-engagement social push, and a Paris mixer timed to NeurIPS all highlight AMI's scientific identity around the JEPA paradigm. There is even a slight hint it may be moving from proof-of-concept to scaling science. The publication of empirical scaling laws for LeVJEPA covers encoders from 5.5M to 1B parameters trained on roughly 170,000 hours of video. It arrives alongside two other papers that extend the JEPA program into multimodal reasoning and latent world-model geometry.",
+  "headline": "Alexandre Lebrun takes the CEO chair as AMI's research machine doubles down on world models",
+  "stateOfPlay": "The most consequential event of the week at AMI Labs arrived not in a research paper but in a French corporate filing: Alexandre Lebrun was formally appointed Directeur général on 9 December 2026. That governance move, quiet as it was, reframes everything else happening at the company this week — a NeurIPS presence anchored around world-model work, two new papers by LeCun and Rabbat on agent-environment factorization and latent action learning, and a team visibly consolidating its intellectual identity around a single architectural bet. AMI is no longer just a research lab feeling its way; with a named CEO, it looks increasingly like an organisation preparing to execute.",
   "threads": [
     {
-      "title": "Scaling laws for JEPA",
-      "category": "research",
-      "narrative": "The most consequential publication this week is the LeVJEPA scaling paper by Lucas Maes and Randall Balestriero. Until now, the JEPA paradigm—which learns by predicting in representation space rather than pixel space—had attracted serious theoretical interest but lacked the systematic scaling characterization that underpins confidence in large language models. Deriving empirical scaling laws across encoders of 5.5M to 1.01B parameters, trained on approximately 170,000 hours of video, closes that gap. The practical implication the paper points toward is compute efficiency: 95% token masking and a two-loss, single-hyperparameter recipe mean large-scale JEPA pretraining may be tractable on smaller hardware than pixel-reconstruction baselines.\n\nBalestriero amplified this directly on X, calling LeVJEPA 'flop efficient' and noting the favorable scaling behavior, framing it as a 'stable pretraining recipe.' That the same researcher simultaneously published Platonic Reasoning, which lets a frozen language model query the knowledge of any self-supervised encoder without paired text data—suggests a deliberate research arc: first establish that JEPA encoders scale predictably, then show those encoders can be queried in language without expensive alignment training. These two papers together outline a path from perception to reasoning that does not depend on massive paired multimodal datasets.",
+      "title": "Alexandre Lebrun's appointment as CEO signals AMI is shifting from lab to company",
+      "category": "corporate",
+      "narrative": "The registration of Alexandre Lebrun as Directeur général on 9 December is the week's sharpest signal. Lebrun is not a figurehead: he co-founded AMI alongside Yann LeCun and has a track record of building and selling AI ventures (most notably wit.ai to Meta). Installing him formally as CEO at this moment — with the company's share capital unchanged at €12,449 and no new funding announced — suggests the transition is structural rather than financial. AMI is clarifying its command structure, likely in anticipation of a phase that requires clearer accountability: fundraising, product commitments, or partnerships that need a named executive counterpart.\n\nThe timing, overlapping with a NeurIPS week in which AMI's researchers are publicly presenting world-model work, is probably not accidental. Conferences are where investors and potential partners take meetings. Having a CEO on record strengthens those conversations. It is worth watching whether this appointment is followed by a capital event or a commercial announcement in the coming weeks.",
       "evidence": [
         {
-          "label": "LeVJEPA scaling laws paper",
-          "url": "https://www.semanticscholar.org/paper/d2138863ed0e8597a5d8a5a909928aa54afc77ef"
-        },
-        {
-          "label": "Platonic Reasoning paper",
-          "url": "https://www.semanticscholar.org/paper/9e696b9dc332a5b894cfffe5e13a821e9f555903"
-        },
-        {
-          "label": "Balestriero on LeVJEPA scaling",
-          "url": "https://x.com/randall_balestr/status/2128893854262951956"
-        },
-        {
-          "label": "Balestriero on Platonic Reasoning",
-          "url": "https://x.com/randall_balestr/status/2127816712791695421"
+          "label": "Alexandre Lebrun appointed Directeur général, 9 December 2026",
+          "url": "https://jobs.ashbyhq.com/ami/7aceca43-278d-4363-9949-ca88253ae2c1"
         }
       ]
     },
     {
-      "title": "The world-model geometry paper + perception research",
+      "title": "EgoExoWM and DOLA together reveal a coherent architectural theory, not just two papers",
       "category": "research",
-      "narrative": "The third notable paper this week is 'The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps.' The three lead co-authors are based at NYU, with LeCun listed as a fourth co-author. So this is not, strictly speaking, an AMI production. Still, it addresses a problem that matters specifically for robotics and planning, not just perception benchmarks. The core claim is that standard anti-collapse methods (stop-gradient targets, distributional regularisers) often produce poor latent geometry, meaning an agent's internal map of its state space doesn't smoothly track progress toward goals. The paper introduces sliced variance regularisation (SVReg) and a slowness extension to fix this.\n\nScaling laws for video JEPA are infrastructure; latent geometry for planning is application. Meanwhile, Balestriero's Yale talk, flagged on X, was billed as covering 'JEPAs for counterfactual reasoning' with a teaser about a forthcoming result using a rotation matrix, which he later connected to the Platonic Reasoning work on linear maps for cross-modal alignment.",
+      "narrative": "Two papers published this week under LeCun's authorship are best read as a pair. EgoExoWM, co-authored with Michael Rabbat and posted on 8 December, proposes splitting a world model into two components: a lightweight analytical model for the agent's own body (which follows known, deterministic equations and therefore does not need to be learned), and a learned model for the agent-environment interaction. The insight is a form of structured inductive bias — stop wasting network capacity on physics you already understand. DOLA, published on 3 December, pursues a complementary idea: rather than requiring action-labelled demonstrations to learn visuomotor representations, it derives latent action representations directly from differences between consecutive visual embeddings, using autoregressive forward prediction to shape those representations.\n\nTogether, the two papers sketch a unified position: AMI believes that good world models should factor their representations along principled lines — ego vs. exo, observation delta vs. raw pixel — rather than throwing raw capacity at undifferentiated prediction. This is consistent with LeCun's long-standing JEPA programme (Joint Embedding Predictive Architecture), and it is the theoretical throughline that connects these papers to the team's public statements at NeurIPS this week. Jiatao Gu's high-engagement post on normalizing-flow world models — which attracted 173 likes and argued for planning in latent space while retaining the ability to inspect predicted futures by inverting the flow — fits the same intellectual frame: structured, interpretable latent-space prediction rather than pixel-level generation.",
       "evidence": [
         {
-          "label": "Content-Geometry Tradeoff paper",
-          "url": "https://www.semanticscholar.org/paper/216507a1e3e4033a0f621ddfda950069b96f4c66"
+          "label": "EgoExoWM paper (Rabbat, LeCun)",
+          "url": "https://www.semanticscholar.org/paper/829a0e7881d70fe7937956e162bad4e9363e4bca"
         },
         {
-          "label": "Balestriero Yale talk teaser",
-          "url": "https://x.com/randall_balestr/status/2127501186102120752"
+          "label": "DOLA paper (LeCun)",
+          "url": "https://www.semanticscholar.org/paper/8b8d8bf351d76d177ebc999cb7c134fa89c2d3fc"
         },
         {
-          "label": "Balestriero on linear maps and PRH",
-          "url": "https://x.com/randall_balestr/status/2129265767182938303"
+          "label": "Gu on normalizing-flow world models (Tweet)",
+          "url": "https://x.com/thoma_gu/status/2130055315064295772"
         }
       ]
     },
     {
-      "title": "A NeurIPS mixer in Paris and a Lead AI Counsel hire suggest AMI is entering a more public, more protected phase",
-      "category": "administrative",
-      "narrative": "There were two operational signals this. First, Co-founder Pascale Fung and Brian Li both promoted an AMI Labs NeurIPS Mixer in Paris on December 10th, explicitly pitched to researchers 'curious about our work' and framed around 'building towards real intelligence in the real world.' The event sounds like a blend of recruitment and community-building timed to when the global ML research community is in Europe.\n\nSecond, AMI posted a new opening for a Lead Counsel specializing in AI, Data, and IP, based in Paris. For a lab of this stage, adding senior legal capacity specifically in IP signals one of two things: either the JEPA-related research is approaching a point where commercial applications need protection, or partnerships and licensing conversations have begun that require structured legal support.",
+      "title": "NeurIPS becomes AMI's public stage — and Brian Li's post hints at the competitive argument they're making",
+      "category": "research",
+      "narrative": "Jiatao Gu's NeurIPS schedule — presenting CupOFMoCA, STARFlow2, and Normalizing Trajectory Models across Thursday and Friday — represents AMI's most concentrated public research moment of the year so far. The presentations span generative models, world models, and physical AI, which is a precise summary of AMI's declared agenda. That Gu is AMI's most active GitHub contributor this week (15 events) and also its most publicly visible researcher at the conference reinforces that he is a central figure in the technical output.\n\nThe more pointed public statement came from Brian Li, who argued on 9 December that current LLM-based reinforcement learning is 'too heavy, too static' because it leans on static world knowledge baked in at pretraining, and that 'RL in world models is a different story.' This is not idle musing — it is AMI's competitive positioning stated plainly. The team is explicitly framing its world-model approach as the alternative to the LLM-RL paradigm that dominates current AI investment. Whether that argument lands depends on results, but the team is now making it loudly and in public.",
       "evidence": [
         {
-          "label": "Pascale Fung on the NeurIPS Mixer",
-          "url": "https://x.com/pascalefung/status/2128832888233697767"
+          "label": "Gu's NeurIPS presentation schedule (Tweet)",
+          "url": "https://x.com/thoma_gu/status/2130408376978862426"
         },
         {
-          "label": "Brian Li on NeurIPS Paris",
-          "url": "https://x.com/Brian_Bo_Li/status/2128844956198658362"
+          "label": "Brian Li on RL in world models vs. LLM RL (Tweet)",
+          "url": "https://x.com/Brian_Bo_Li/status/2130681926759436551"
+        }
+      ]
+    },
+    {
+      "title": "A Singapore-labelled role posted to Montreal and a tinytrack release cycle point to quiet operational expansion",
+      "category": "hiring",
+      "narrative": "AMI's sole new job posting this week — an Office Manager / Executive Assistant listed under 'Singapore' but located in Montreal — is an odd data point that is hard to read cleanly. It could reflect a future Singapore office being staffed from an existing Montreal base, or simply a tagging error. Either way, it adds to a headcount of ten open roles weighted toward Technical Staff (six positions) and G&A (three), suggesting the organisation is building administrative infrastructure in parallel with research hiring — consistent with a company moving toward operational maturity under a new CEO.\n\nMeanwhile, Lucas Maes cut a v0.1.5 release of his tinytrack repository this week, with multiple PRs opened, merged, and cleaned up between 11 and 13 December. Tinytrack is a personal tool project, but the disciplined release cadence — branching, PRing, merging, and deleting feature branches — is a signal of someone who takes software craft seriously. That Maes also published a paper this week in the Journal of Intelligent Agriculture and Food Systems on supply-chain traceability suggests he is an unusually broad contributor at AMI, though the agriculture paper is likely pre-AMI work now clearing the publication pipeline.",
+      "evidence": [
+        {
+          "label": "Office Manager / EA — Singapore/Montreal posting",
+          "url": "https://jobs.ashbyhq.com/ami/7aceca43-278d-4363-9949-ca88253ae2c1"
         },
         {
-          "label": "Lead Counsel, AI, Data & IP job posting",
-          "url": "https://jobs.ashbyhq.com/ami/dae520dd-f44a-483d-a990-e5ea2036d0d1"
+          "label": "Lucas Maes tinytrack v0.1.5 activity",
+          "url": "https://github.com/lucas-maes/tinytrack"
         }
       ]
     }
   ],
   "signals": [
     {
-      "text": "Yannick Loriot opened three issues in the aiortc/aiortc repository this week — a WebRTC library — suggesting AMI is building or debugging real-time audio/video streaming infrastructure, possibly for a live robotics or telepresence application.",
+      "text": "Basile Terver highlighted a JEPA method with a stochastic flow predictor covering robotic manipulation, egocentric navigation, and driving — noting that checkpoints and code were released. This aligns with AMI's pattern of open-sourcing world-model tooling.",
       "category": "research",
-      "url": "https://github.com/aiortc/aiortc/issues/1533",
-      "linkLabel": "aiortc issue"
-    },
-    {
-      "text": "Xinyi Wan's concentrated activity in the mlsys-simulator and hello-mlsys-agent repositories — including a hardware-calibration branch targeting AMD W7900D parameters — points to ongoing ML systems simulation work, likely related to compute planning or hardware benchmarking.",
-      "category": "research",
-      "url": "https://github.com/mlsys-io/hello-mlsys-agent",
-      "linkLabel": "mlsys-agent repo"
-    },
-    {
-      "text": "Junlin Han noted that the LeVJEPA scaling paper is his 'last paper at FAIR,' implying he has since joined AMI Labs — a quiet but meaningful addition to the team's scaling-science capability.",
-      "category": "hiring",
-      "url": "https://x.com/han_junlin/status/2127471889316708673",
+      "url": "https://x.com/BasileTerv987/status/2129949771410411807",
       "linkLabel": "Tweet"
+    },
+    {
+      "text": "Julia Kempe flagged a world-models session at the ELLIS Unconference featuring Yann LeCun alongside Eric Xing and Bernhard Schölkopf — a reminder that LeCun is operating in the European academic policy circuit as well as the research one.",
+      "category": "research"
     }
   ],
-  "whatToWatch": "Balestriero's teased follow-on result — described as using a rotation matrix and connected to the Platonic Reasoning framework — appears imminent and could extend the cross-modal alignment story further.",
+  "whatToWatch": "With Alexandre Lebrun formally installed as CEO and a dense NeurIPS week behind them, the next meaningful signal will be whether AMI announces a funding round or commercial partnership in Q1 2027 — the CEO appointment creates the conditions for it. On the research side, watch for EgoExoWM and DOLA to accumulate citations and whether the team releases accompanying code, which would indicate these are foundational pieces rather than exploratory probes.",
   "whatToWatchLinks": [
     {
-      "url": "https://x.com/pascalefung/status/2128832888233697767",
-      "linkLabel": "NeurIPS Mixer announcement"
+      "url": "https://www.semanticscholar.org/paper/829a0e7881d70fe7937956e162bad4e9363e4bca",
+      "linkLabel": "EgoExoWM paper"
     },
     {
-      "url": "https://x.com/randall_balestr/status/2129265767182938303",
-      "linkLabel": "Balestriero on upcoming result"
+      "url": "https://www.semanticscholar.org/paper/8b8d8bf351d76d177ebc999cb7c134fa89c2d3fc",
+      "linkLabel": "DOLA paper"
     }
   ]
 }
