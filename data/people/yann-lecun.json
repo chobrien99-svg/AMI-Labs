@@ -45,6 +45,20 @@
   ],
   "papers": [
     {
+      "paperId": "460521ea943c2b06df093334b68421b84147f6cc",
+      "title": "Multiple Shooting for Gradient-Based Planning with World Models",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/460521ea943c2b06df093334b68421b84147f6cc",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "Oumayma Bounou"
+        }
+      ]
+    },
+    {
       "paperId": "829a0e7881d70fe7937956e162bad4e9363e4bca",
       "title": "EgoExoWM: Agent-Environment Factorization for World Models",
       "year": 2026,
@@ -1606,6 +1620,46 @@
       ]
     },
     {
+      "paperId": "7d909170d91e1b35b4b9a8ac01731d7aed2cd53e",
+      "title": "Causal-JEPA: Learning World Models through Object-Level Latent Interventions",
+      "year": 2026,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2602.11389",
+      "citationCount": 35,
+      "coAuthors": [
+        {
+          "slug": "quentin-le-lidec",
+          "name": "Quentin Le Lidec"
+        },
+        {
+          "slug": "lucas-maes",
+          "name": "Lucas Maes"
+        },
+        {
+          "slug": null,
+          "name": "Heejeong Nam"
+        },
+        {
+          "slug": null,
+          "name": "Randall Balestriero"
+        }
+      ]
+    },
+    {
+      "paperId": "1fd17e33165f4509a6e0b890ecb6483b9b7d844a",
+      "title": "Learning Abstractions: A Conversation with Yann LeCun",
+      "year": 2026,
+      "venue": "Daedalus",
+      "url": "https://doi.org/10.1162/daed.a.972",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "J. Manyika"
+        }
+      ]
+    },
+    {
       "paperId": "8c99e207b0477e86b051e42125d0b356fd41e9de",
       "title": "Cambrian-S: Towards Spatial Supersensing in Video",
       "year": 2026,
@@ -1664,46 +1718,6 @@
         {
           "slug": null,
           "name": "Sai-Ning Xie"
-        }
-      ]
-    },
-    {
-      "paperId": "7d909170d91e1b35b4b9a8ac01731d7aed2cd53e",
-      "title": "Causal-JEPA: Learning World Models through Object-Level Latent Interventions",
-      "year": 2026,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2602.11389",
-      "citationCount": 35,
-      "coAuthors": [
-        {
-          "slug": "quentin-le-lidec",
-          "name": "Quentin Le Lidec"
-        },
-        {
-          "slug": "lucas-maes",
-          "name": "Lucas Maes"
-        },
-        {
-          "slug": null,
-          "name": "Heejeong Nam"
-        },
-        {
-          "slug": null,
-          "name": "Randall Balestriero"
-        }
-      ]
-    },
-    {
-      "paperId": "1fd17e33165f4509a6e0b890ecb6483b9b7d844a",
-      "title": "Learning Abstractions: A Conversation with Yann LeCun",
-      "year": 2026,
-      "venue": "Daedalus",
-      "url": "https://doi.org/10.1162/daed.a.972",
-      "citationCount": 0,
-      "coAuthors": [
-        {
-          "slug": null,
-          "name": "J. Manyika"
         }
       ]
     },
@@ -4848,37 +4862,37 @@
     {
       "title": "Scaling Text-to-Image Diffusion Transformers with Representation Autoencoders",
       "year": 2026,
-      "citationCount": 76,
+      "citationCount": 79,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2601.16208"
     },
     {
       "title": "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning",
       "year": 2026,
-      "citationCount": 33,
+      "citationCount": 40,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2610.06805"
     },
     {
-      "title": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+      "title": "Representation Learning for Spatiotemporal Physical Systems",
       "year": 2026,
-      "citationCount": 20,
+      "citationCount": 11,
       "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2610.39302"
+      "url": "https://doi.org/10.48550/arXiv.2603.13227"
     },
     {
-      "title": "World Models Can Leverage Human Videos for Dexterous Manipulation",
-      "year": 2025,
-      "citationCount": 20,
+      "title": "Crys-JEPA: Accelerating Crystal Discovery via Embedding Screening and Generative Refinement",
+      "year": 2026,
+      "citationCount": 4,
       "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2512.13644"
+      "url": "https://doi.org/10.48550/arXiv.2605.14759"
     },
     {
-      "title": "Rectified LpJEPA: Joint-Embedding Predictive Architectures with Sparse and Maximum-Entropy Representations",
+      "title": "AD-E2E-JEPA: A Joint-Embedding Predictive Architecture For End-to-End Autonomous Driving",
       "year": 2026,
-      "citationCount": 16,
+      "citationCount": 4,
       "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2602.01456"
+      "url": "https://doi.org/10.48550/arXiv.2609.34085"
     }
   ],
   "githubProjects": [],
@@ -6250,6 +6264,10 @@
         "papers": 4
       },
       {
+        "name": "Oumayma Bounou",
+        "papers": 3
+      },
+      {
         "name": "Zichen Jeff Cui",
         "papers": 3
       },
@@ -6350,10 +6368,6 @@
         "papers": 2
       },
       {
-        "name": "Oumayma Bounou",
-        "papers": 2
-      },
-      {
         "name": "Judah Goldfeder",
         "papers": 2
       },
@@ -6390,6 +6404,10 @@
         "papers": 2
       },
       {
+        "name": "Heejeong Nam",
+        "papers": 2
+      },
+      {
         "name": "Pin-Zhi Huang",
         "papers": 2
       },
@@ -6415,10 +6433,6 @@
       },
       {
         "name": "Fei-Fei Li",
-        "papers": 2
-      },
-      {
-        "name": "Heejeong Nam",
         "papers": 2
       },
       {

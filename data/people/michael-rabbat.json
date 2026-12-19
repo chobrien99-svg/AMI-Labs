@@ -605,6 +605,36 @@
       ]
     },
     {
+      "paperId": "65f3e558fa1e558caf9cd952ce41fcdd82c8ff6d",
+      "title": "IntPhys 2: Benchmarking Intuitive Physics Understanding In Complex Synthetic Environments",
+      "year": 2025,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2506.09849",
+      "citationCount": 40,
+      "coAuthors": [
+        {
+          "slug": "quentin-garrido",
+          "name": "Quentin Garrido"
+        },
+        {
+          "slug": null,
+          "name": "Florian Bordes"
+        },
+        {
+          "slug": null,
+          "name": "Justine T Kao"
+        },
+        {
+          "slug": null,
+          "name": "Adina Williams"
+        },
+        {
+          "slug": null,
+          "name": "Emmanuel Dupoux"
+        }
+      ]
+    },
+    {
       "paperId": "b202faf38efbffcb26470c702e1140b047d6f6e7",
       "title": "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning",
       "year": 2025,
@@ -727,36 +757,6 @@
         {
           "slug": null,
           "name": "Nicolas Ballas"
-        }
-      ]
-    },
-    {
-      "paperId": "65f3e558fa1e558caf9cd952ce41fcdd82c8ff6d",
-      "title": "IntPhys 2: Benchmarking Intuitive Physics Understanding In Complex Synthetic Environments",
-      "year": 2025,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2506.09849",
-      "citationCount": 40,
-      "coAuthors": [
-        {
-          "slug": "quentin-garrido",
-          "name": "Quentin Garrido"
-        },
-        {
-          "slug": null,
-          "name": "Florian Bordes"
-        },
-        {
-          "slug": null,
-          "name": "Justine T Kao"
-        },
-        {
-          "slug": null,
-          "name": "Adina Williams"
-        },
-        {
-          "slug": null,
-          "name": "Emmanuel Dupoux"
         }
       ]
     },
@@ -1925,40 +1925,6 @@
       ]
     },
     {
-      "paperId": "1d8f5fc168cfa4f62a0b59fb5dece866d36ffe61",
-      "title": "Positive Unlabeled Contrastive Learning",
-      "year": 2022,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2206.01206",
-      "citationCount": 18,
-      "coAuthors": [
-        {
-          "slug": "li-jing",
-          "name": "Li Jing"
-        },
-        {
-          "slug": null,
-          "name": "Anish Acharya"
-        },
-        {
-          "slug": null,
-          "name": "S. Sanghavi"
-        },
-        {
-          "slug": null,
-          "name": "Bhargav Bhushanam"
-        },
-        {
-          "slug": null,
-          "name": "Dhruv Choudhary"
-        },
-        {
-          "slug": null,
-          "name": "I. Dhillon"
-        }
-      ]
-    },
-    {
       "paperId": "fc98ec17f28a06a2c3e283296494844eccba816f",
       "title": "Towards Fair Federated Recommendation Learning: Characterizing the Inter-Dependence of System and Data Heterogeneity",
       "year": 2022,
@@ -2939,37 +2905,37 @@
     {
       "title": "V-JEPA 2.1: Unlocking Dense Features in Video Self-Supervised Learning",
       "year": 2026,
-      "citationCount": 191,
+      "citationCount": 286,
       "venue": "European Conference on Computer Vision",
       "url": "https://doi.org/10.48550/arXiv.2603.14482"
     },
     {
       "title": "Learning Latent Action World Models In The Wild",
       "year": 2026,
-      "citationCount": 69,
+      "citationCount": 85,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2601.05230"
     },
     {
       "title": "Beyond Language Modeling: An Exploration of Multimodal Pretraining",
       "year": 2026,
-      "citationCount": 44,
+      "citationCount": 50,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2603.03276"
     },
     {
       "title": "Interpreting Physics in Video World Models",
       "year": 2026,
-      "citationCount": 35,
+      "citationCount": 47,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2602.07050"
     },
     {
-      "title": "World Models for Learning Dexterous Hand-Object Interactions from Human Videos",
-      "year": 2025,
-      "citationCount": 31,
-      "venue": null,
-      "url": "https://www.semanticscholar.org/paper/088a45338d45f05f6a7460fb152615fb96150f6e"
+      "title": "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning",
+      "year": 2026,
+      "citationCount": 40,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2610.06805"
     }
   ],
   "githubProjects": [],
@@ -3068,11 +3034,6 @@
       {
         "slug": "artem-zholus",
         "name": "Artem Zholus",
-        "sharedPapers": 1
-      },
-      {
-        "slug": "li-jing",
-        "name": "Li Jing",
         "sharedPapers": 1
       }
     ],
@@ -3182,6 +3143,14 @@
         "papers": 3
       },
       {
+        "name": "Florian Bordes",
+        "papers": 3
+      },
+      {
+        "name": "Adina Williams",
+        "papers": 3
+      },
+      {
         "name": "Vasil Khalidov",
         "papers": 3
       },
@@ -3191,14 +3160,6 @@
       },
       {
         "name": "Francisco Massa",
-        "papers": 3
-      },
-      {
-        "name": "Florian Bordes",
-        "papers": 3
-      },
-      {
-        "name": "Adina Williams",
         "papers": 3
       },
       {
@@ -3286,6 +3247,10 @@
         "papers": 2
       },
       {
+        "name": "Emmanuel Dupoux",
+        "papers": 2
+      },
+      {
         "name": "Russell Howes",
         "papers": 2
       },
@@ -3319,10 +3284,6 @@
       },
       {
         "name": "Marc Szafraniec",
-        "papers": 2
-      },
-      {
-        "name": "Emmanuel Dupoux",
         "papers": 2
       },
       {
@@ -3399,22 +3360,6 @@
       },
       {
         "name": "Qin-Qing Zheng",
-        "papers": 2
-      },
-      {
-        "name": "Anish Acharya",
-        "papers": 2
-      },
-      {
-        "name": "Bhargav Bhushanam",
-        "papers": 2
-      },
-      {
-        "name": "Dhruv Choudhary",
-        "papers": 2
-      },
-      {
-        "name": "S. Sanghavi",
         "papers": 2
       },
       {
@@ -3594,6 +3539,10 @@
         "papers": 1
       },
       {
+        "name": "Justine T Kao",
+        "papers": 1
+      },
+      {
         "name": "F. Hogan",
         "papers": 1
       },
@@ -3611,10 +3560,6 @@
       },
       {
         "name": "A. P. Sarath Chandar",
-        "papers": 1
-      },
-      {
-        "name": "Justine T Kao",
         "papers": 1
       },
       {
@@ -3770,7 +3715,23 @@
         "papers": 1
       },
       {
+        "name": "Anish Acharya",
+        "papers": 1
+      },
+      {
         "name": "Jing Li",
+        "papers": 1
+      },
+      {
+        "name": "Bhargav Bhushanam",
+        "papers": 1
+      },
+      {
+        "name": "Dhruv Choudhary",
+        "papers": 1
+      },
+      {
+        "name": "S. Sanghavi",
         "papers": 1
       },
       {
@@ -3971,10 +3932,6 @@
       },
       {
         "name": "Ari S. Morcos",
-        "papers": 1
-      },
-      {
-        "name": "I. Dhillon",
         "papers": 1
       },
       {

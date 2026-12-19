@@ -155,6 +155,32 @@
       ]
     },
     {
+      "paperId": "0bf685cfce5a3c92ae7d09d693f4c2791537af8d",
+      "title": "Towards Verified RCU Reclamation in Asterinas under Relaxed Memory",
+      "year": 2026,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arxiv.2612.17460",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "H. Chen"
+        },
+        {
+          "slug": null,
+          "name": "Yu-Wei Liu"
+        },
+        {
+          "slug": null,
+          "name": "S. Anderson"
+        },
+        {
+          "slug": null,
+          "name": "Lin Huang"
+        }
+      ]
+    },
+    {
       "paperId": "2b1d8926a978f468ce80781baac50661a44a851f",
       "title": "StarVerus: LLM-Powered Multi-Agent Collaboration for Industrial Rust Code Verification Automation",
       "year": 2026,
@@ -937,16 +963,9 @@
   ],
   "topPublications": [
     {
-      "title": "PipeOffload: Improving Scalability of Pipeline Parallelism with Memory Optimization",
-      "year": 2025,
-      "citationCount": 14,
-      "venue": "International Conference on Machine Learning",
-      "url": "https://doi.org/10.48550/arXiv.2503.01328"
-    },
-    {
       "title": "CortenMM: Efficient Memory Management with Strong Correctness Guarantees",
       "year": 2025,
-      "citationCount": 13,
+      "citationCount": 14,
       "venue": "Symposium on Operating Systems Principles",
       "url": "https://doi.org/10.1145/3731569.3764836"
     },
@@ -958,6 +977,13 @@
       "url": "https://doi.org/10.1145/3832783.3834503"
     },
     {
+      "title": "StarVerus: LLM-Powered Multi-Agent Collaboration for Industrial Rust Code Verification Automation",
+      "year": 2026,
+      "citationCount": 6,
+      "venue": "Knowledge Discovery and Data Mining",
+      "url": "https://doi.org/10.1145/3770855.3818485"
+    },
+    {
       "title": "Revisiting Parameter Server in LLM Post-Training",
       "year": 2026,
       "citationCount": 6,
@@ -965,11 +991,11 @@
       "url": "https://doi.org/10.48550/arXiv.2601.19362"
     },
     {
-      "title": "StarVerus: LLM-Powered Multi-Agent Collaboration for Industrial Rust Code Verification Automation",
+      "title": "AuroraRL: Fast, Fault-Tolerant, and Cost-Efficient Reinforcement Learning over Decentralized Network",
       "year": 2026,
-      "citationCount": 5,
-      "venue": "Knowledge Discovery and Data Mining",
-      "url": "https://doi.org/10.1145/3770855.3818485"
+      "citationCount": 3,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/7d77755819ac40a7e328e0f667c81e52c0dc525b"
     }
   ],
   "githubProjects": [],
@@ -1003,7 +1029,7 @@
     "externalCoAuthors": [
       {
         "name": "Lin Huang",
-        "papers": 6
+        "papers": 7
       },
       {
         "name": "Penghui Qi",
@@ -1026,6 +1052,10 @@
         "papers": 4
       },
       {
+        "name": "Yu-Wei Liu",
+        "papers": 4
+      },
+      {
         "name": "Chaoyi Ruan",
         "papers": 4
       },
@@ -1043,10 +1073,6 @@
       },
       {
         "name": "Ming Zhong",
-        "papers": 3
-      },
-      {
-        "name": "Yu-Wei Liu",
         "papers": 3
       },
       {
@@ -1087,6 +1113,14 @@
       },
       {
         "name": "Chao-Hua Yang",
+        "papers": 1
+      },
+      {
+        "name": "H. Chen",
+        "papers": 1
+      },
+      {
+        "name": "S. Anderson",
         "papers": 1
       },
       {

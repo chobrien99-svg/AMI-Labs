@@ -32,6 +32,52 @@
   "reports": [],
   "papers": [
     {
+      "paperId": "2e6692a17a86901bee48a7f05f2d8130425fdda9",
+      "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+      "year": 2026,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/2e6692a17a86901bee48a7f05f2d8130425fdda9",
+      "citationCount": 1,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "Hong-Yang Du"
+        },
+        {
+          "slug": null,
+          "name": "Yun-Fei Xie"
+        },
+        {
+          "slug": null,
+          "name": "Cheng Wan"
+        },
+        {
+          "slug": null,
+          "name": "Xiao-Yan Cong"
+        },
+        {
+          "slug": null,
+          "name": "Shi-Hang Gui"
+        },
+        {
+          "slug": null,
+          "name": "Shi-Tian Zhao"
+        },
+        {
+          "slug": null,
+          "name": "V. Guizilini"
+        },
+        {
+          "slug": null,
+          "name": "Jun-Jie Ye"
+        },
+        {
+          "slug": null,
+          "name": "Yue Wang"
+        }
+      ]
+    },
+    {
       "paperId": "645d22afb9f0c3e63e9730da708d37412e97a5da",
       "title": "Hierarchical Diffusion Transformer for End-to-End Image Generation",
       "year": 2026,
@@ -506,25 +552,25 @@
   ],
   "topPublications": [
     {
-      "title": "Perception Encoder: The best visual embeddings are not at the output of the network",
-      "year": 2025,
-      "citationCount": 449,
-      "venue": "Neural Information Processing Systems",
-      "url": "https://doi.org/10.48550/arXiv.2504.13181"
-    },
-    {
       "title": "Vision-Language-Vision Auto-Encoder: Scalable Knowledge Distillation from Diffusion Models",
       "year": 2025,
-      "citationCount": 7,
+      "citationCount": 8,
       "venue": "Neural Information Processing Systems",
       "url": "https://doi.org/10.48550/arXiv.2507.07104"
     },
     {
       "title": "Prompt-Based Invertible Mapping Alignment for Unsupervised Domain Adaptation",
       "year": 2025,
-      "citationCount": 5,
+      "citationCount": 6,
       "venue": "ACM Trans. Multim. Comput. Commun. Appl.",
       "url": "https://doi.org/10.1145/3725735"
+    },
+    {
+      "title": "Rethinking the Reconstruction-Generation Gap in Representation Autoencoders",
+      "year": 2026,
+      "citationCount": 3,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/5440bb525805c49a2263fcc87484037819db50a4"
     },
     {
       "title": "SRSplat: Feed-Forward Super-Resolution Gaussian Splatting from Sparse Multi-View Images",
@@ -536,7 +582,7 @@
     {
       "title": "Taming Outlier Tokens in Diffusion Transformers",
       "year": 2026,
-      "citationCount": 1,
+      "citationCount": 2,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2605.05206"
     }
@@ -584,6 +630,30 @@
         "papers": 4
       },
       {
+        "name": "Hong-Yang Du",
+        "papers": 2
+      },
+      {
+        "name": "Yun-Fei Xie",
+        "papers": 2
+      },
+      {
+        "name": "Xiao-Yan Cong",
+        "papers": 2
+      },
+      {
+        "name": "Shi-Hang Gui",
+        "papers": 2
+      },
+      {
+        "name": "Jun-Jie Ye",
+        "papers": 2
+      },
+      {
+        "name": "Yue Wang",
+        "papers": 2
+      },
+      {
         "name": "Tsu-Jui Fu",
         "papers": 2
       },
@@ -602,6 +672,18 @@
       {
         "name": "A. Yuille",
         "papers": 2
+      },
+      {
+        "name": "Cheng Wan",
+        "papers": 1
+      },
+      {
+        "name": "Shi-Tian Zhao",
+        "papers": 1
+      },
+      {
+        "name": "V. Guizilini",
+        "papers": 1
       },
       {
         "name": "Wei-Hang Guo",
@@ -624,23 +706,7 @@
         "papers": 1
       },
       {
-        "name": "Hong-Yang Du",
-        "papers": 1
-      },
-      {
-        "name": "Yun-Fei Xie",
-        "papers": 1
-      },
-      {
-        "name": "Jun-Jie Ye",
-        "papers": 1
-      },
-      {
         "name": "Jia-Wei Yang",
-        "papers": 1
-      },
-      {
-        "name": "Xiao-Yan Cong",
         "papers": 1
       },
       {
@@ -660,10 +726,6 @@
         "papers": 1
       },
       {
-        "name": "Shi-Hang Gui",
-        "papers": 1
-      },
-      {
         "name": "Dawei Liu",
         "papers": 1
       },
@@ -673,10 +735,6 @@
       },
       {
         "name": "J. Ni",
-        "papers": 1
-      },
-      {
-        "name": "Yue Wang",
         "papers": 1
       },
       {
