@@ -34,6 +34,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No snapshot changes."
           else
-            git commit -m "chore: update monitoring snapshots [$(date -u +%Y-%m-%d)]"
+            git commit -m "chore: update monitoring snapshots [$(date -u +%Y-%m-%d)] [skip deploy]"
             git push
           fi
