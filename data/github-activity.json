@@ -1,5 +1,5 @@
 {
-  "lastFetched": "2026-12-19T11:26:08.522Z",
+  "lastFetched": "2026-12-19T16:28:12.169Z",
   "members": [
     {
       "slug": "adithya-iyer",
@@ -20,7 +20,16 @@
       "name": "Amir Bar",
       "username": "amirbar",
       "githubUrl": "https://github.com/amirbar",
-      "events": []
+      "events": [
+        {
+          "type": "PushEvent",
+          "repo": "amirbar/amirbar.github.io",
+          "repoUrl": "https://github.com/amirbar/amirbar.github.io",
+          "description": "Pushed 0 commits to master on amirbar/amirbar.github.io",
+          "url": "https://github.com/amirbar/amirbar.github.io",
+          "timestamp": "2026-12-18T15:15:30Z"
+        }
+      ]
     },
     {
       "slug": "andrew-brown",
@@ -333,6 +342,14 @@
       "githubUrl": "https://github.com/lucas-maes",
       "events": [
         {
+          "type": "CreateEvent",
+          "repo": "lucas-maes/tinytrack",
+          "repoUrl": "https://github.com/lucas-maes/tinytrack",
+          "description": "Created branch chore/release-v0.1.9 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack",
+          "timestamp": "2026-12-19T00:18:34Z"
+        },
+        {
           "type": "PullRequestEvent",
           "repo": "lucas-maes/tinytrack",
           "repoUrl": "https://github.com/lucas-maes/tinytrack",
@@ -443,14 +460,6 @@
           "description": "Commented on issue #14 in lucas-maes/tinytrack",
           "url": "https://github.com/lucas-maes/tinytrack/pull/14#issuecomment-7744911989",
           "timestamp": "2026-12-15T18:07:35Z"
-        },
-        {
-          "type": "PullRequestEvent",
-          "repo": "lucas-maes/tinytrack",
-          "repoUrl": "https://github.com/lucas-maes/tinytrack",
-          "description": "merged PR #20 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-15T18:11:30Z"
         }
       ]
     },
