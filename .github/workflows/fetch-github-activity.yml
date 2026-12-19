@@ -33,6 +33,6 @@ jobs:
           if git diff --staged --quiet; then
             echo "No changes."
           else
-            git commit -m "chore: refresh GitHub activity [$(date -u +%Y-%m-%d\ %H:%M)]"
+            git commit -m "chore: refresh GitHub activity [$(date -u +%Y-%m-%d\ %H:%M)] [skip deploy]"
             git push
           fi
