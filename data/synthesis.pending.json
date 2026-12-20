@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-14T08:50:18.611Z",
+  "generatedAt": "2026-12-20T22:59:20.081Z",
   "window": {
     "days": 7,
-    "since": "2026-12-07",
-    "until": "2026-12-14"
+    "since": "2026-12-13",
+    "until": "2026-12-20"
   },
   "model": "claude-sonnet-4-6",
   "facts": {
@@ -17,10 +17,10 @@
       "newSinceLast": 1,
       "newItems": [
         {
-          "title": "Office Manager/ Executive Assistant - Singapore",
+          "title": "Group Financial Controller",
           "department": "General and Administration",
-          "location": "Montreal",
-          "url": "https://jobs.ashbyhq.com/ami/7aceca43-278d-4363-9949-ca88253ae2c1"
+          "location": "Paris",
+          "url": "https://jobs.ashbyhq.com/ami/f303d825-d788-450a-9d08-5026a2c9f9bb"
         }
       ],
       "byDepartment": {
@@ -30,177 +30,217 @@
       }
     },
     "publications": {
-      "total": 845,
-      "newSinceLast": 4,
+      "total": 850,
+      "newSinceLast": 7,
       "newItems": [
         {
           "memberName": "Yann LeCun",
           "teamAuthors": [
-            "Michael Rabbat",
             "Yann LeCun"
           ],
-          "title": "EgoExoWM: Agent-Environment Factorization for World Models",
+          "title": "Multiple Shooting for Gradient-Based Planning with World Models",
+          "year": 2026,
+          "publicationDate": "2026-12-17",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/460521ea943c2b06df093334b68421b84147f6cc",
+          "citationCount": 0,
+          "tldr": "PALM is proposed, a first-order multiple shooting planner for learned latent spaces that treats latent states as explicit optimization variables and enforces dynamics consistency through an augmented Lagrangian.",
+          "abstract": "Planning with world models is typically framed as a trajectory optimization problem where the goal is to find an action sequence that drives a system from an initial to a target state. Since world models are trained purely for prediction, the task-specific objective is specified only at inference, making the planner a key determinant of success. Standard approaches formulate this as a single shooting problem, where actions are the only optimization variables and the objective is evaluated by unrolling a learned latent dynamics model. However, optimizing through these rollouts compounds model e"
+        },
+        {
+          "memberName": "Chen Wei",
+          "teamAuthors": [
+            "Chen Wei"
+          ],
+          "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+          "year": 2026,
+          "publicationDate": "2026-12-10",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/2e6692a17a86901bee48a7f05f2d8130425fdda9",
+          "citationCount": 1,
+          "tldr": "It is argued that precise control belongs instead in explicit pixel space, and Code as Pixels is introduced, a training-free framework that guides image diffusion with language model programs that pairs deterministic code for precise control with diffusion for realistic generation and editing.",
+          "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a t"
+        },
+        {
+          "memberName": "Tengyu Ma",
+          "teamAuthors": [
+            "Tengyu Ma"
+          ],
+          "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
           "year": 2026,
           "publicationDate": "2026-12-08",
           "venue": null,
-          "url": "https://www.semanticscholar.org/paper/829a0e7881d70fe7937956e162bad4e9363e4bca",
-          "citationCount": 0,
-          "tldr": "This work proposes EgoExoWM, a world model in which the agent predicts its own future states with a minimal analytical ego model, and these predictions condition a learned model that captures the agent-environment interaction.",
-          "abstract": "World models learn system dynamics from observation, typically by training large networks to predict future states from the current state and actions. Most natural systems, however, split into an agent (ego) and the environment (exo) it acts on, such as a robot arm manipulating objects on a table. The full system may be high-dimensional and noisy, but the agent itself is low-dimensional and well defined, and its motion follows well-known deterministic equations. As such, learning the agent's dynamics from data spends capacity on a solved problem. We, therefore, propose EgoExoWM, a world model "
+          "url": "https://www.semanticscholar.org/paper/e950c9b9bcc4b4c03893f5b24cb7fcc42f2ecd5e",
+          "citationCount": 8,
+          "tldr": "This work introduces RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks, and evaluates 19 model-harness systems, finding that stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does.",
+          "abstract": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks i"
         },
         {
-          "memberName": "Yann LeCun",
+          "memberName": "Tengyu Ma",
           "teamAuthors": [
-            "Yann LeCun"
+            "Tengyu Ma"
           ],
-          "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+          "title": "Thoughtful Prediction for Data-Efficient Pretraining",
           "year": 2026,
           "publicationDate": "2026-12-03",
           "venue": null,
-          "url": "https://www.semanticscholar.org/paper/8b8d8bf351d76d177ebc999cb7c134fa89c2d3fc",
+          "url": "https://www.semanticscholar.org/paper/2e98d389ed10dbc0f2de9fce99869482d916c275",
           "citationCount": 0,
-          "tldr": "DOLA (Delta-Observation Latent Actions) is presented, which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation.",
-          "abstract": "Latent action models aim to learn action representations from video, enabling visuomotor learning beyond action-labeled demonstrations. Since actions cause state changes, their representations should reflect the visual changes they produce. We present DOLA (Delta-Observation Latent Actions), which builds this prior into a jointly learned visual encoder and inverse dynamics model: latent actions are constructed from differences between consecutive observation embeddings, with autoregressive forward prediction and action grounding shaping the representation. We then evaluate latent action models"
+          "tldr": "TRIP (Thoughtful ReInforcement Pretraining), which first warmstarts a text prediction reward model with CPT, teaching it to robustly condition on thoughts, enables a simple, stable pretraining algorithm that alternates between reasoning RL and CPT using thoughts.",
+          "abstract": "As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. The objective of compressing documents through next-token prediction has been highly successful, but makes each prediction with a fixed amount of computation. Prior works have considered applying reasoning reinforcement learning (RL) to pretraining as a data efficiency intervention, optimizing chain-of-thought to unroll challenging next-token predictions and hence learn more from a given document. However, t"
         },
         {
-          "memberName": "Lucas Maes",
+          "memberName": "Tengyu Ma",
           "teamAuthors": [
-            "Lucas Maes"
+            "Tengyu Ma"
           ],
-          "title": "Bounding the Scope of Fresh-Produce Recalls Through a Mass-Balance Traceability Model of Commingled Lots, Repacked Units, and Missing Tote Identifiers",
+          "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
           "year": 2026,
-          "publicationDate": null,
-          "venue": "Journal of Intelligent Agriculture and Food Systems",
-          "url": "https://doi.org/10.68159/e947794323",
-          "citationCount": 0,
-          "tldr": null,
-          "abstract": null
+          "publicationDate": "2026-12-01",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/9286f57710abc6ee0187251e8be5fb96c3db614d",
+          "citationCount": 1,
+          "tldr": "This work introduces LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces that could help predict the longer-term effects of decisions and train models where real outcomes are delayed and counterfactuals are not observed.",
+          "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions si"
         },
         {
           "memberName": "Xinyi Wan",
           "teamAuthors": [
             "Xinyi Wan"
           ],
-          "title": "VerusEval: Evaluating LLM-Generated Verus Specifications Beyond Verifier Acceptance",
+          "title": "Towards Verified RCU Reclamation in Asterinas under Relaxed Memory",
           "year": 2026,
-          "publicationDate": null,
+          "publicationDate": "2026-09-28",
           "venue": "arXiv.org",
-          "url": "https://doi.org/10.48550/arXiv.2610.26464",
-          "citationCount": 1,
-          "tldr": null,
-          "abstract": null
+          "url": "https://doi.org/10.48550/arxiv.2612.17460",
+          "citationCount": 0,
+          "tldr": "The technical challenges involved in incorporating weak-memory reasoning into the verification of a real-world operating-system kernel are presented, and the approaches to verifying RCU and integrating weak-memory semantics into the existing Asterinas verification framework are described.",
+          "abstract": "Conventional formal verification of operating systems often relies on the assumption that the underlying memory model is sequentially consistent (SC), under which memory operations appear to execute in a single global order consistent with each core's program order. While this abstraction can simplify reasoning, it is inadequate for low-level kernel code that makes intensive use of atomic operations and cross-core synchronization primitives, such as barriers and fences. Such mechanisms form the basis of synchronization constructs including read-copy-update (RCU) and atomic exchanges. Verifying"
+        },
+        {
+          "memberName": "Tengyu Ma",
+          "teamAuthors": [
+            "Tengyu Ma"
+          ],
+          "title": "Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution",
+          "year": 2022,
+          "publicationDate": "2022-02-21",
+          "venue": "International Conference on Learning Representations",
+          "url": "https://doi.org/10.48550/arXiv.2202.10054",
+          "citationCount": 1227,
+          "tldr": "It is found that fine-tuning can achieve worse accuracy than linear probing out-of-distribution (OOD) when the pretrained features are good and the distribution shift is large, and suggests that the easy two-step strategy of linear probing then full fine-tuning (LP-FT), sometimes used as a fine-tuning heuristic, combines the benefits of both fine-tuning and linear probing.",
+          "abstract": "When transferring a pretrained model to a downstream task, two popular methods are full fine-tuning (updating all the model parameters) and linear probing (updating only the last linear layer -- the\"head\"). It is well known that fine-tuning leads to better accuracy in-distribution (ID). However, in this paper, we find that fine-tuning can achieve worse accuracy than linear probing out-of-distribution (OOD) when the pretrained features are good and the distribution shift is large. On 10 distribution shift datasets (Breeds-Living17, Breeds-Entity30, DomainNet, CIFAR $\\to$ STL, CIFAR10.1, FMoW, I"
         }
       ],
       "recent": [
         {
           "memberName": "Yann LeCun",
           "teamAuthors": [
-            "Michael Rabbat",
             "Yann LeCun"
           ],
-          "title": "EgoExoWM: Agent-Environment Factorization for World Models",
+          "title": "Multiple Shooting for Gradient-Based Planning with World Models",
           "year": 2026,
-          "publicationDate": "2026-12-08",
+          "publicationDate": "2026-12-17",
           "venue": null,
-          "url": "https://www.semanticscholar.org/paper/829a0e7881d70fe7937956e162bad4e9363e4bca",
+          "url": "https://www.semanticscholar.org/paper/460521ea943c2b06df093334b68421b84147f6cc",
           "citationCount": 0,
-          "tldr": "This work proposes EgoExoWM, a world model in which the agent predicts its own future states with a minimal analytical ego model, and these predictions condition a learned model that captures the agent-environment interaction.",
-          "abstract": "World models learn system dynamics from observation, typically by training large networks to predict future states from the current state and actions. Most natural systems, however, split into an agent (ego) and the environment (exo) it acts on, such as a robot arm manipulating objects on a table. The full system may be high-dimensional and noisy, but the agent itself is low-dimensional and well defined, and its motion follows well-known deterministic equations. As such, learning the agent's dynamics from data spends capacity on a solved problem. We, therefore, propose EgoExoWM, a world model "
+          "tldr": "PALM is proposed, a first-order multiple shooting planner for learned latent spaces that treats latent states as explicit optimization variables and enforces dynamics consistency through an augmented Lagrangian.",
+          "abstract": "Planning with world models is typically framed as a trajectory optimization problem where the goal is to find an action sequence that drives a system from an initial to a target state. Since world models are trained purely for prediction, the task-specific objective is specified only at inference, making the planner a key determinant of success. Standard approaches formulate this as a single shooting problem, where actions are the only optimization variables and the objective is evaluated by unrolling a learned latent dynamics model. However, optimizing through these rollouts compounds model e"
         }
       ]
     },
     "github": {
-      "windowEventCount": 50,
+      "windowEventCount": 40,
       "byMember": {
-        "Brian Li": 1,
-        "Delong Chen": 1,
-        "Jiatao Gu": 15,
+        "Amir Bar": 1,
+        "Basile Terver": 1,
+        "Chenxia Tang": 1,
+        "Delong Chen": 4,
+        "Jiatao Gu": 14,
         "Lucas Maes": 15,
-        "Rohit Girdhar": 10,
-        "Xinyi Wan": 2,
-        "Xuefeng Hu": 1,
-        "Yannick Loriot": 5
+        "Rohit Girdhar": 3,
+        "Xinyi Wan": 1
       },
       "notable": [
         {
           "member": "Lucas Maes",
           "type": "PullRequestEvent",
           "repo": "lucas-maes/tinytrack",
-          "description": "merged PR #8 in lucas-maes/tinytrack",
+          "description": "merged PR #25 in lucas-maes/tinytrack",
           "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-13T18:41:47Z"
+          "timestamp": "2026-12-19T00:18:54Z"
         },
         {
           "member": "Lucas Maes",
           "type": "PullRequestEvent",
           "repo": "lucas-maes/tinytrack",
-          "description": "Opened PR #8 in lucas-maes/tinytrack",
+          "description": "Opened PR #25 in lucas-maes/tinytrack",
           "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-13T18:41:37Z"
-        },
-        {
-          "member": "Lucas Maes",
-          "type": "IssueCommentEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "Commented on issue #7 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack/pull/7#issuecomment-7661653564",
-          "timestamp": "2026-12-12T23:04:12Z"
-        },
-        {
-          "member": "Rohit Girdhar",
-          "type": "DeleteEvent",
-          "repo": "rohitgirdhar/obsidian-worktree-switcher",
-          "description": "Deleted branch t3/worktree-label-setting in rohitgirdhar/obsidian-worktree-switcher",
-          "url": "https://github.com/rohitgirdhar/obsidian-worktree-switcher",
-          "timestamp": "2026-12-11T14:47:59Z"
-        },
-        {
-          "member": "Rohit Girdhar",
-          "type": "PullRequestEvent",
-          "repo": "rohitgirdhar/obsidian-worktree-switcher",
-          "description": "merged PR #5 in rohitgirdhar/obsidian-worktree-switcher",
-          "url": "https://github.com/rohitgirdhar/obsidian-worktree-switcher",
-          "timestamp": "2026-12-11T14:47:56Z"
-        },
-        {
-          "member": "Lucas Maes",
-          "type": "DeleteEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "Deleted branch chore/release-v0.1.5 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-11T04:19:23Z"
-        },
-        {
-          "member": "Lucas Maes",
-          "type": "PullRequestEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "merged PR #6 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-11T04:19:21Z"
-        },
-        {
-          "member": "Lucas Maes",
-          "type": "PullRequestEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "Opened PR #6 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-11T04:19:12Z"
+          "timestamp": "2026-12-19T00:18:43Z"
         },
         {
           "member": "Lucas Maes",
           "type": "CreateEvent",
           "repo": "lucas-maes/tinytrack",
-          "description": "Created branch chore/release-v0.1.5 in lucas-maes/tinytrack",
+          "description": "Created branch chore/release-v0.1.9 in lucas-maes/tinytrack",
           "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-11T04:19:03Z"
+          "timestamp": "2026-12-19T00:18:34Z"
         },
         {
           "member": "Lucas Maes",
-          "type": "DeleteEvent",
+          "type": "IssueCommentEvent",
           "repo": "lucas-maes/tinytrack",
-          "description": "Deleted branch fix/ssh-media-and-silent-auth in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-11T04:09:26Z"
+          "description": "Commented on issue #24 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack/pull/24#issuecomment-7856360280",
+          "timestamp": "2026-12-18T23:32:53Z"
+        },
+        {
+          "member": "Lucas Maes",
+          "type": "IssueCommentEvent",
+          "repo": "lucas-maes/tinytrack",
+          "description": "Commented on issue #23 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack/pull/23#issuecomment-7856359974",
+          "timestamp": "2026-12-18T23:32:52Z"
+        },
+        {
+          "member": "Lucas Maes",
+          "type": "IssueCommentEvent",
+          "repo": "lucas-maes/tinytrack",
+          "description": "Commented on issue #22 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack/pull/22#issuecomment-7856359667",
+          "timestamp": "2026-12-18T23:32:51Z"
+        },
+        {
+          "member": "Lucas Maes",
+          "type": "IssueCommentEvent",
+          "repo": "lucas-maes/tinytrack",
+          "description": "Commented on issue #21 in lucas-maes/tinytrack",
+          "url": "https://github.com/lucas-maes/tinytrack/pull/21#issuecomment-7856359289",
+          "timestamp": "2026-12-18T23:32:50Z"
+        },
+        {
+          "member": "Rohit Girdhar",
+          "type": "PullRequestEvent",
+          "repo": "rohitgirdhar/obsidian-worktree-switcher",
+          "description": "merged PR #6 in rohitgirdhar/obsidian-worktree-switcher",
+          "url": "https://github.com/rohitgirdhar/obsidian-worktree-switcher",
+          "timestamp": "2026-12-16T03:51:19Z"
+        },
+        {
+          "member": "Rohit Girdhar",
+          "type": "PullRequestEvent",
+          "repo": "rohitgirdhar/obsidian-worktree-switcher",
+          "description": "Opened PR #6 in rohitgirdhar/obsidian-worktree-switcher",
+          "url": "https://github.com/rohitgirdhar/obsidian-worktree-switcher",
+          "timestamp": "2026-12-16T03:38:47Z"
+        },
+        {
+          "member": "Xinyi Wan",
+          "type": "PullRequestEvent",
+          "repo": "mlsys-io/hello-mlsys-agent",
+          "description": "merged PR #14 in mlsys-io/hello-mlsys-agent",
+          "url": "https://github.com/mlsys-io/hello-mlsys-agent",
+          "timestamp": "2026-12-15T13:20:55Z"
         }
       ]
     },
@@ -208,13 +248,7 @@
       "capital": 12449.43,
       "capitalChanged": false,
       "prevCapital": 12449.43,
-      "newDirigeants": [
-        {
-          "nom": "Alexandre Lebrun",
-          "qualite": "Directeur général",
-          "dateNomination": "2026-12-09"
-        }
-      ],
+      "newDirigeants": [],
       "adresse": "10 RUE DE PENTHIEVRE, 75008, PARIS",
       "denomination": "Advanced Machine Intelligence"
     },
@@ -230,116 +264,9 @@
       "recentMilestones": []
     },
     "social": {
-      "windowCount": 14,
-      "byTag": {
-        "research": 6,
-        "product": 1
-      },
-      "notable": [
-        {
-          "author": "Jiatao Gu ✈️ NeurIPS Atlanta",
-          "handle": "thoma_gu",
-          "text": "Agents need world models to anticipate outcomes and decide what to do next. Should a world model predict in pixels or in latent space?\n\nMeet normalizing-flow world model -- plan in latent space and inspect predicted futures by inverting the flow. \n🔗 https://t.co/rvLQQde6Fm https://t.co/A6mDtaFgj4",
-          "url": "https://x.com/thoma_gu/status/2130055315064295772",
-          "createdAt": "2026-12-07T21:42:16.000Z",
-          "tags": [
-            "research"
-          ],
-          "metrics": {
-            "likes": 173,
-            "retweets": 19,
-            "replies": 12,
-            "quotes": 4
-          },
-          "highEngagement": true
-        },
-        {
-          "author": "Jiatao Gu ✈️ NeurIPS Atlanta",
-          "handle": "thoma_gu",
-          "text": "I will be at #NeurIPS2026 Atlanta, Dec 10-13 and present:\n\n- CupOFMoCA (Thu afternoon)\n- STARFlow2 &amp; Normalizing Trajectory Models (Fri afternoon)\n\nExcited to meet new &amp; old friends, grab a coffee and chat about generative models, world models, and physical AI and agents! https://t.co/K9BNukKhbZ",
-          "url": "https://x.com/thoma_gu/status/2130408376978862426",
-          "createdAt": "2026-12-08T21:05:12.000Z",
-          "tags": [
-            "research"
-          ],
-          "metrics": {
-            "likes": 41,
-            "retweets": 2,
-            "replies": 1,
-            "quotes": 1
-          },
-          "highEngagement": false
-        },
-        {
-          "author": "Brian Li",
-          "handle": "Brian_Bo_Li",
-          "text": "1000% true.\n\nMy feeling is that current LLM RL still relies heavily on world knowledge from pretraining, even with all the so-called mid-training and cold-start training.\n\nIt's too heavy, too static, it works but not elegant.\n\nRL in world models is a different story. There’s so https://t.co/qDo4U6Snb9",
-          "url": "https://x.com/Brian_Bo_Li/status/2130681926759436551",
-          "createdAt": "2026-12-09T15:12:12.000Z",
-          "tags": [
-            "research"
-          ],
-          "metrics": {
-            "likes": 36,
-            "retweets": 1,
-            "replies": 2,
-            "quotes": 0
-          },
-          "highEngagement": false
-        },
-        {
-          "author": "Václav Volhejn",
-          "handle": "vvolhejn",
-          "text": "New paper about how world models can combine video+state info! My fav part is uncertainty estimation by sampling multiple times from a video-&gt;states model. When a car goes out of view, you can see the predictions for it gradually spreading out.\nwith Alyx Liao &amp; @royaleerieme 🫶 https://t.co/ZkyOgjhXZv https://t.co/yEwaOxnCB4",
-          "url": "https://x.com/vvolhejn/status/2130300135146127369",
-          "createdAt": "2026-12-08T13:55:05.000Z",
-          "tags": [
-            "research"
-          ],
-          "metrics": {
-            "likes": 28,
-            "retweets": 2,
-            "replies": 2,
-            "quotes": 0
-          },
-          "highEngagement": false
-        },
-        {
-          "author": "Basile Terver",
-          "handle": "BasileTerv987",
-          "text": "An end-to-end simple and elegant JEPA method with a stochastic (flow) predictor that works across various domains, robotic manipulation (Robocasa, DROID), egocentric navigation and driving. \nDefinitely worth a read !\n+ they release checkpoints and code 😍 https://t.co/pomIXDqszf",
-          "url": "https://x.com/BasileTerv987/status/2129949771410411807",
-          "createdAt": "2026-12-07T14:42:52.000Z",
-          "tags": [
-            "research",
-            "product"
-          ],
-          "metrics": {
-            "likes": 30,
-            "retweets": 1,
-            "replies": 1,
-            "quotes": 0
-          },
-          "highEngagement": false
-        },
-        {
-          "author": "Julia Kempe",
-          "handle": "KempeLab",
-          "text": "If interested in world models, come to our session at the ELLIS Unconference, Salle Bordeaux, 10:30am-12:30 tomorrow to hear @ylecun @ericxing @bschoelkopf ! https://t.co/TeSE8fGrzZ",
-          "url": "https://x.com/KempeLab/status/2130026048440131792",
-          "createdAt": "2026-12-07T19:45:58.000Z",
-          "tags": [
-            "research"
-          ],
-          "metrics": {
-            "likes": 7,
-            "retweets": 1,
-            "replies": 1,
-            "quotes": 1
-          },
-          "highEngagement": false
-        }
-      ]
+      "windowCount": 0,
+      "byTag": {},
+      "notable": []
     }
   },
   "_snapshot": {
@@ -349,16 +276,21 @@
       "df8b17c5-97e6-49e7-abb9-c21a39e4162a",
       "0d7332d8-b8e7-40d3-89b6-dfc02b40bfa2",
       "9f59ac61-f20b-4d33-9343-9603f693523f",
-      "6f9b8424-f48d-4515-8ddc-3d99c0d2ddd1",
       "51fb97ed-e0fc-4702-ba02-c2c916e1b7fe",
       "7aceca43-278d-4363-9949-ca88253ae2c1",
       "dae520dd-f44a-483d-a990-e5ea2036d0d1",
-      "808a83a9-5f71-4c8b-a143-7f7975048d35"
+      "808a83a9-5f71-4c8b-a143-7f7975048d35",
+      "f303d825-d788-450a-9d08-5026a2c9f9bb"
     ],
     "publicationKeys": [
+      "460521ea943c2b06df093334b68421b84147f6cc",
+      "2e6692a17a86901bee48a7f05f2d8130425fdda9",
       "829a0e7881d70fe7937956e162bad4e9363e4bca",
+      "e950c9b9bcc4b4c03893f5b24cb7fcc42f2ecd5e",
       "d2138863ed0e8597a5d8a5a909928aa54afc77ef",
+      "2e98d389ed10dbc0f2de9fce99869482d916c275",
       "8b8d8bf351d76d177ebc999cb7c134fa89c2d3fc",
+      "9286f57710abc6ee0187251e8be5fb96c3db614d",
       "9e696b9dc332a5b894cfffe5e13a821e9f555903",
       "e7646524df3e7e81af684c20035901daf1e99ecf",
       "216507a1e3e4033a0f621ddfda950069b96f4c66",
@@ -383,20 +315,21 @@
       "48cb3f3103251bf435a5664b848c182c4d1a980f",
       "537fc1713d2d1b38f9e7706a40503603c1bb8a8d",
       "afccda846d7dbe8f1ba666043ef30586ace10557",
-      "8451a69b7ff0c82cbc575bc86ce46f8af29d9fc6",
       "e4262d7dfe590316c0ea9d45ead9998e20170f1e",
-      "31418efab6a8d389afed475d40b5618945c2853b",
+      "8451a69b7ff0c82cbc575bc86ce46f8af29d9fc6",
       "58f8d85aa1d5eb1272c795523a70273c0f8f6dad",
+      "31418efab6a8d389afed475d40b5618945c2853b",
       "aaf2ecd57c0d1c99b70898ae05032dd7170ecf7f",
       "8b39cf2adfbecf073108ad70a67b45c0fd6bef67",
       "1b793cc81165f84d9b3fdd10b43451761b12170f",
       "dd2746b870572a22c58e66b9c34606ee09c4d318",
-      "1db373b4b04de2a05cd8c1d942bd582e8ff22536",
       "a62cfdeb7698a1294c4f8a11683634b2bb6d6801",
+      "1db373b4b04de2a05cd8c1d942bd582e8ff22536",
       "cede64a707325324571bf783bbb20e45002c1bcb",
       "ea3e758eab2563e271e030baefaa82286f4f4823",
-      "1cb318e4eee78c97d5ba10401b47f2d1ebc361ee",
       "59a8c68415fffc8cf2413bd4bbcfe55965bd4754",
+      "0bf685cfce5a3c92ae7d09d693f4c2791537af8d",
+      "1cb318e4eee78c97d5ba10401b47f2d1ebc361ee",
       "bf754770b2b52431faf2967aa9bfd6d51d349f8f",
       "5440bb525805c49a2263fcc87484037819db50a4",
       "70d193672e658d3210942c731168b435786a521a",
@@ -421,16 +354,16 @@
       "41401cb47d98892ae37b7a12d2a125afea245e76",
       "4f890d8373b93892ce2a50d87415653fc225a5a8",
       "1231876b4c92c7a26d4e0cbea9cac388d6dafefb",
-      "4968dd6bacd7120b8393ec8223293bd24503230c",
-      "8c99e207b0477e86b051e42125d0b356fd41e9de",
-      "8ce7ec9fc68aeb817be1600758d2ca9f7cc71039",
       "7d909170d91e1b35b4b9a8ac01731d7aed2cd53e",
-      "a2a082e5e54309fa08f368e0b7a7661b3eabfa00",
+      "8ce7ec9fc68aeb817be1600758d2ca9f7cc71039",
       "8c9fae86358a5e7b48f7ab802934abbcff98c0f5",
-      "35f8de974adebb5e036af5f4524d8358ef1f0171",
       "1fd17e33165f4509a6e0b890ecb6483b9b7d844a",
+      "8c99e207b0477e86b051e42125d0b356fd41e9de",
       "9c221b069ff407309d7a3b8ad0089aa625cc8634",
       "ce236392eec2ed9bedf4081038b1ab66f9fddeed",
+      "4968dd6bacd7120b8393ec8223293bd24503230c",
+      "a2a082e5e54309fa08f368e0b7a7661b3eabfa00",
+      "35f8de974adebb5e036af5f4524d8358ef1f0171",
       "e853967245079e097de13475b229d16988065719",
       "ef00907321ce5dd241f55a24fcdf49267320dd09",
       "6a2f658d6ea2d3a1f2d03b11d0cce65e9881bd96",
@@ -550,13 +483,13 @@
       "c5c1eea3338ffaf46b548cd7e6678c2118393e47",
       "39d9c3f1cd4bd5069713e50dc7301570575fc055",
       "c70ea55cb8740b8260bca874d9f0921c6a8aa319",
+      "d06c7100edb5baaf271e7f7099dfae5a46ee178a",
       "751ef04264d661f6a59e49f3fbd181ac46ef5eed",
       "a990b37c970a48b71533db1f49f51310a07755cb",
       "d1a47b22d36c1747ec88686a0301626119ec83a4",
       "235d09c83de3b9e36a5aba57e99e604e4336770a",
       "8ed00582f7a027dd5af73f01ae82ac867702673b",
       "42793a3ad8f3d0ec9ad613417c1e7a2ed2999ece",
-      "d06c7100edb5baaf271e7f7099dfae5a46ee178a",
       "853e540102e92f8150e14be5f7daf943f0a88194",
       "e73b7ee48a1b4375b4bb2fdaa0021df1b9c8d1a1",
       "2268d5094a7baad2fb680584465c5584fb195587",
@@ -570,12 +503,12 @@
       "4f8e6c36ff27dfc3d116d2eed48d79a8d0609622",
       "03bb7af83a20460ac022836611303ed21a524603",
       "66502329bc402a58b8d02c778dc5b37e2498c8c0",
-      "632a3faba12ebdb39e344dc57f193627752a56ea",
-      "b202faf38efbffcb26470c702e1140b047d6f6e7",
       "65f3e558fa1e558caf9cd952ce41fcdd82c8ff6d",
+      "b202faf38efbffcb26470c702e1140b047d6f6e7",
+      "632a3faba12ebdb39e344dc57f193627752a56ea",
       "7cb7ba6e0cacb40fa4cdf2d8e51504bffac7b32d",
-      "a8edca7e5b3e56e679ea0ccc9431cf37a42dcf4c",
       "bffdca2a8f44e13e7144527799bb9077d06259fe",
+      "a8edca7e5b3e56e679ea0ccc9431cf37a42dcf4c",
       "a146342d109a0802304ef99a863bcd893aa887c7",
       "ef2cb2427e5b6768a809f1da243ae00a0d2ee0ea",
       "24d9d00b91f99dde3c9a0ea5c79e63f2ed26151c",
@@ -681,9 +614,9 @@
       "2e230519ef242e592b3c19765639008c7046424f",
       "1d2af7a1415566e6251f1270428c15e75d0096a0",
       "c2278dd1325dbe58b5f281a0244eaf7024905063",
-      "d75e16896cc50b720cea864d50b3173a2d053524",
       "168eb6d00131b2b2718bbc6c227c7d40ffdfa929",
       "fb48bffe6610ad544cb713af85b1579694dc4478",
+      "d75e16896cc50b720cea864d50b3173a2d053524",
       "a9fd657b71bb70da7ae918537286e2d6b234714e",
       "1b6143c334860fe08d21d70f82c8a11a6cb7951b",
       "8400b197d2647e79b4bf8cb8d020b90f6ddf7ca1",
@@ -799,8 +732,8 @@
       "5dc01119b2e4911b0c1ae61233e36efe78588aed",
       "cbec8bf16a459b0ae38856f604a6a14cd1343477",
       "82a9b8984e26fdf234431459bdb445fbcfc3cb76",
-      "811b2a0677fda94ec1bf655ff9d3958d62474139",
       "b555fbe8d4e30fc1312c615ab7dfe6ac030dbcff",
+      "811b2a0677fda94ec1bf655ff9d3958d62474139",
       "a24d6ccacda9b9dd62c66eb81cac000eae32dda2",
       "aaaf02c44c94309ec476fc7d3df6b8acf6b7bb10",
       "81c03a26af98522bacd6cf566807fc08d596dada",
@@ -814,21 +747,21 @@
       "d92c797f587ce7f1b001920ab9e6b7d31960bd77",
       "8e46321b0b717bb595a8ff23f7464fab5c313919",
       "49146ba6e2eac5eb854297db0fc4685656d0a9f4",
-      "ef060988cfb8e3f415c3227d80aa06e2e40619cc",
       "146748b26209afac66a3c0a52fea8b72065b2b2c",
+      "ef060988cfb8e3f415c3227d80aa06e2e40619cc",
       "d16feddfeca2617ca2127b7d134ceb78ce8a8b40",
       "487b7090af70989dde3a0e16bc5d014eb5dfd498",
       "5d3b032270276a0c17ef5fb76679291186dccdca",
+      "5bccb4ffcd3ea8c5d5b25adeb15366cd9579aa34",
       "79bb31af3b7bf51569adde031ded4e832bc02d8d",
       "e94804f8df0e5a3eff6f0a278606d60dcb767d56",
-      "5bccb4ffcd3ea8c5d5b25adeb15366cd9579aa34",
       "5e833e3674fda71ac8544f052ae1c8501a52a10d",
       "4f1408ca267763cb2d20e0141ac53a63d766e69e",
       "2aae2dd79ef30022da59d8c33f0b3afa55d9c20d",
       "22d31891ba36a02fcef6ba79f29e4f3ca9b783a0",
       "32dcd0887537cece54e214f531d2c384470b023f",
-      "cbff55da4255cf523bf028e9faf8508f039a92e7",
       "6cb35dd6e1338faa0c3d6a6b0020bbcbcc18653d",
+      "cbff55da4255cf523bf028e9faf8508f039a92e7",
       "1bdd5fc17cc580efe998304692639c57c857cc84",
       "9e00b821c5434e30e526e8b5cdefea77be3e6658",
       "9b4f7c97c0b83a80c32bc0b93595cbcfb4ecb16d",
@@ -869,8 +802,8 @@
       "621cb2bca92c12ba8381ca8512c432f5ba7dd815",
       "1d6b1d998aec4093719eecd41cb1bde39b9e1ad0",
       "8335027d600d084cb99e144250d1ea387b2a0fc3",
-      "03c19ddaa26068f23e27ba94b10f08160e87f668",
       "736973165f98105fec3729b7db414ae4d80fcbeb",
+      "03c19ddaa26068f23e27ba94b10f08160e87f668",
       "5f7a1992ce7bfab7ee2dfd1a6cb5494d4c55135d",
       "b77df10c62c7df924e9fe7ede66f3fd2c6cd15ce",
       "dd77326d15fc524de4c0686237c9e9fafe5a511c",
@@ -879,27 +812,27 @@
       "7aa801b907b59b8ee4cfb1296d9dac22c5164c5d",
       "88788d73eb81dc0a1134f30a1ff815c727376681",
       "351ede318e91c96843870b784017ab2f84fa6036",
-      "34feea048b3a7a8643f32ae37bc0dda2442d9459",
       "07dbbb95eff2640e07ade6e42e666c14ae5d1d19",
+      "34feea048b3a7a8643f32ae37bc0dda2442d9459",
       "964bd39b546f0f6625ff3b9ef1083f797807ef2e",
       "32de8d5e2c38506227300691ca07a56f640017fd",
       "d7d6701a0c6a252c950f1d046c277157da5a463d",
       "ac34ff3f547c942066ecc3b90f5db062a40432a8",
       "5e071a75a6906434daffe24f612fd291db4e1496",
-      "5cc2001af252e89b106b2ecb781270cc36f2b408",
       "8a4e2828777c9b3703e8e2b68ac27d9af496261a",
+      "5cc2001af252e89b106b2ecb781270cc36f2b408",
       "45c90db7637686681f6e1feb75e9fb44cd71e5bc",
       "8b1aa3a20638363be3a6d941e907df704c738dfc",
       "5ecf91d9f3bcc5dee65e3a8ac1ab65dacf777de6",
       "d730cf22de923601140c7c435ef915d398997388",
       "203a1c0e5025489a52c030adbbc102a787685ee6",
       "5ad26b8d3043578ede5625d40f877cf980023338",
+      "2b23a0e5c1709d4a82e1bd09a83e2cef83d8dfe8",
+      "fc721f4fd6260ed3b86c64eaa204375e18863aad",
       "7cfbd36c0043098589cbaf18dca2b41d8dc24abe",
       "9c36c8f398a074801d6098287c4353bcf87a1d6c",
-      "fc721f4fd6260ed3b86c64eaa204375e18863aad",
-      "2b23a0e5c1709d4a82e1bd09a83e2cef83d8dfe8",
-      "77d4100d6fe291352e705147467f9acb1e308c60",
       "8be831a07abe8c5475c2bd91cc41bf4c1c2be771",
+      "77d4100d6fe291352e705147467f9acb1e308c60",
       "3aea4d8765e5677ce38d5d35b35b5ef82b7e5277",
       "b16855a3338052be6202eeea3a18b5496a67cef2",
       "0351a103915d2f10d1915b4892a988d9b15df406",
@@ -911,17 +844,17 @@
       "6153e4a228e3aa353cc970a1d01872d030a04297",
       "e979dd7efc96d742cb8a0adfe17bc4acc9f7201b",
       "d0ed8be702a3a10a91ea3661859ec6f1d5b26cd5",
+      "0c00e81e73bdcfcad82ff3a11e66b48b5012e0f8",
+      "4fca50ab80e278f7210b632e501e3616dd3eb2a1",
+      "cbaeb612e208eac2723f6d7a3e7f66350c10c801",
       "bb775023683e0909a47f680850bb04a8cabf962f",
       "e17d250eca28e6256a8f3b07442eb2b5ed3cabac",
-      "4fca50ab80e278f7210b632e501e3616dd3eb2a1",
       "b65daf36711e458696e91613fd65ea35d09c85c8",
       "cf209f6cfa987e7b9320c24a8e9cb70bf39f31a7",
-      "0c00e81e73bdcfcad82ff3a11e66b48b5012e0f8",
       "f42cb48e487171e7408b9f2ebf2d7dd5b5a4d675",
       "e796eadea7ccf76934ff0c1f196600aa88b5f717",
       "405d7c584bbf743ee8da020646e555a3e2b95a3a",
       "9583c43171c2f4605790def9d54a488a0e250aa9",
-      "cbaeb612e208eac2723f6d7a3e7f66350c10c801",
       "ae8598ad1b4a1828f9d4042b16c388565423542e",
       "3f60e8735f735cc84febde2340cb735e33fa1a76",
       "e3c598f5233d91f887edb626bb02ba86010a69c0",
@@ -930,7 +863,6 @@
       "d2b8e0e5964ed1da234c58fbf987f729f2be03cb",
       "0bbb60fd0fe2e0ffefacb16fc2c527cb2f01a71e",
       "11c16254f7b61687b5d9b7637de032461a6ebb5f",
-      "1d8f5fc168cfa4f62a0b59fb5dece866d36ffe61",
       "bca020e402056657f4021904a748ee75b91e4fc9",
       "7cc1ef5aca31db5641fd2f09f2b07207fd1d37e6",
       "6a726594b4c52b60dfa13b759347d703ada04f47",
@@ -947,7 +879,7 @@
       "3c23bbf381c182c9b89af845ddce6bfc66c8cec7",
       "467035370610662eafd4d03ac5dcc9444476d3c6",
       "a5b872df5fdca174142ced871f30822fe60daf42",
-      "29b77089a0a40f46372ce2dca9c3bb2dd5d46b1d",
+      "e9cd9e599dede559a9d213e84beb008ad13366e1",
       "07c6a2ccb65913f2478234e96dd50c9593989c5c",
       "d8da5d28807fe5f8af2e6942c67738bd9f12a1ec",
       "918ea9b6a17fc4e25087232b753e37a382c98445",
@@ -980,18 +912,18 @@
       "bfc3ed9955c5cd8676b2ec6a74cbc598ef5d751b",
       "c07b4f146416fab95548b42cf3d9acb482e1e5a5",
       "36d55c909e8c1be84f3a4f2631e3303ef5392fb0",
-      "4ea9b807600537af27fbb8409f5e541714030dfa",
       "0e9ac2cfc5a3ecb66eeace720901390f7809ba0a",
+      "4ea9b807600537af27fbb8409f5e541714030dfa",
       "fb04891d44f81cd3ae9e13886f0a8adaff3dd75c",
       "c4ec534bd46033b862f3b6746da4b185e2222d6f",
+      "b65bc8bd4e8900c38eb09bc1cbccea2499a86627",
+      "e4179bf0963012f9f13ce0ca61d3cdd12a87b336",
       "2634d753899c065f412c9b299b432cbd5b601b32",
       "04f6c77abfa457d546f07c1fdc59d47241720591",
       "d5adb5323818b0f73403ab2509f5dea7e8e8401c",
-      "b65bc8bd4e8900c38eb09bc1cbccea2499a86627",
       "744702eddf5a0851e1f74af5525666109e730d53",
       "ff5f70c925be95dce6fb766a085beae66ab7fbbb",
       "9fc8cbfa2bacd9933f7f50460db1627faeaa1a4f",
-      "e4179bf0963012f9f13ce0ca61d3cdd12a87b336",
       "b2d009db853956292e9041a7d340435c8913e6fb",
       "c4025c12d802491a56d1801b7ca32a58ea1b14bb",
       "d5d375628b5ed09a4e40c54eccdd1ae97a3a31fc",
@@ -1024,8 +956,8 @@
       "e21cc9de85542465e0723f3f175c2938e4eed5b6",
       "831561a02369128fcd31b2aa1b4c12f4d09109b2",
       "3caf26a81f8b8be27b8ebc09bdb93416b4c40fe6",
-      "c8455dcd1b5b75da175fc254b25e07e522594fad",
       "975e33347fd841ded9ebcd77d928b243ea786a8c",
+      "c8455dcd1b5b75da175fc254b25e07e522594fad",
       "d2b9d6455bd97c8ed284cd6a638a9015cbd1f9f3",
       "6e42bc2519fd5a3752eb27e69a83f560cce75e6a",
       "596637f664b6fc1a5ad694378bb555598fac40ac",
@@ -1068,24 +1000,24 @@
       "648d2cd200584f790bd6d07ba875eabc21710d6d",
       "382985a1996a22221b4eb6178c55772bd4f740c2",
       "85adb4175886659b6e6140f70be43f6681eb500b",
-      "dcc4c760c3f1cb17f953c487190b735030c33b78",
       "aa35ec679c4ef5007655be655b1cc57020a73314",
+      "dcc4c760c3f1cb17f953c487190b735030c33b78",
       "36eb73d2a722de2f82bf3bd07493dea2ea1c4e10",
       "844c7955f70beee9b4ccf08d27f41cd873d2116d",
       "1534d860ab98b64d23ffa741d0ae52b6cadbf503",
       "e61854de647b65e30510ad14726a798e818651d9",
-      "51d4f2aec59da6d150932e03e7a45eac8c2945f8",
-      "704fceb0f6e8a8236db2f58168a295080a996740",
       "bb797edf7556c57fe255d29a6c0647d6815f02b9",
       "f78f1e25a5a3dcb4745d31a27a15c87d246ec4c3",
+      "51d4f2aec59da6d150932e03e7a45eac8c2945f8",
+      "704fceb0f6e8a8236db2f58168a295080a996740",
       "d44ac0a7fd4734187bccafc4a2771027b8bb595e",
       "e12184b519c14d6964d1ab45ff13fd87f24891c5",
       "bfba23c642da07a0a82ffaa306f7707374383a7c",
       "862e96bd075ac44c9e4a172efd7a636fe9d03f83",
+      "3b9728e8de5739d5dc62fe4576c3d4115070313a",
       "9147121ab65d3ace2d32afe123500f1b4ee18edd",
       "c3801644100f6f7e521b3f28c2785a2d151988f4",
       "e2bddea12e066b33b430a0414bf70f082572326e",
-      "3b9728e8de5739d5dc62fe4576c3d4115070313a",
       "11eda6e5876dbab49e15819f8796eff7c3b771d5",
       "f3c7e853bb77d1ad360464aea81676cc9e3ca1fe",
       "4345a20eeca8f816d72b0d9dbf63d39f00a4ca88",
@@ -1119,11 +1051,11 @@
       "10bb4ef7a6719ea132e00f0ab5680919a4131d99",
       "de95601d9e3b20ec51aa33e1f27b1880d2c44ef2",
       "c979efe1f0a8b0b343ea332368e5b51dc153c522",
-      "4ff9176f02af3f66c4bbb0449ec1eb2d4a3a2d13",
-      "42ed2b05e1fb2edb1c19b6ed398285c7644e80fb",
       "9ed6f03f6822d3761da1a6811bfb54e28c919072",
       "d8c941f049a1850191c41ee5aa6ed2333d786334",
       "e17681fdc7de08e38c06a236507210116a7f46b6",
+      "4ff9176f02af3f66c4bbb0449ec1eb2d4a3a2d13",
+      "42ed2b05e1fb2edb1c19b6ed398285c7644e80fb",
       "36777066966899fb48c1850d5776af97f1c81942",
       "fb3affc0fcaa1d03a086efe5bead15017b7af63a",
       "8b6afef69b14b97a272c667b6b9004e441085c89",
@@ -1188,11 +1120,12 @@
       "6b2f415b612c59f4f1eed6445806aa6f5874137a",
       "8da0a421f8f7b3a6cff6d691a7f9f38dc25218eb",
       "cfee1826dd4743eab44c6e27a0cc5970effa4d80",
-      "a91c6ad6d97d958cc0bccc11a4e02cf272cab25d",
       "be2bd2ca84460ab58c5563789b8cd482e977ee76",
+      "4e45ac10580841b22471dd37d45f478fdaa1efa0",
+      "e737e82510e722a85551ea071e7c1631a6d280b8",
+      "a91c6ad6d97d958cc0bccc11a4e02cf272cab25d",
       "470359a9416926371a7d1a104ca84e6eeef35def",
       "e6a7d7c83ca792aad31b43ffc216d07a748041fb",
-      "4e45ac10580841b22471dd37d45f478fdaa1efa0",
       "559708856adda90d9946716ca4ea8573b8cd4cb6",
       "7251e6d031e44aa932256e3a3a096f1e3202ca64",
       "8cb7405a75657fa6f5774066bcb1c76b436e0e59",
@@ -1200,14 +1133,11 @@
       "f7b9d5e3b398eb46088d5b49462f4d1b85c75c00",
       "8a289c7171c78422726186339f1dd35726bfe3cc",
       "7315ecd4d32bfce02c0c911550a1a59ebbfeb202",
-      "6f77dd79bbe56019aaabfc3619bb1a34bb0f8abd",
-      "e737e82510e722a85551ea071e7c1631a6d280b8"
+      "6f77dd79bbe56019aaabfc3619bb1a34bb0f8abd"
     ],
     "capital": 12449.43,
     "dirigeantKeys": [
       "Laurent Solly|Président",
-      "Chloé Giraut|Directeur général",
-      "Maxime Ubeda|Directeur général",
       "Alexandre Lebrun|Directeur général"
     ],
     "marqueKeys": [],
@@ -1215,91 +1145,66 @@
     "dessinKeys": []
   },
   "status": "ok",
-  "headline": "Alexandre Lebrun takes the CEO chair as AMI's research machine doubles down on world models",
-  "stateOfPlay": "The most consequential event of the week at AMI Labs arrived not in a research paper but in a French corporate filing: Alexandre Lebrun was formally appointed Directeur général on 9 December 2026. That governance move, quiet as it was, reframes everything else happening at the company this week — a NeurIPS presence anchored around world-model work, two new papers by LeCun and Rabbat on agent-environment factorization and latent action learning, and a team visibly consolidating its intellectual identity around a single architectural bet. AMI is no longer just a research lab feeling its way; with a named CEO, it looks increasingly like an organisation preparing to execute.",
+  "headline": "LeCun's PALM paper makes the planner — not the model — the centre of gravity for world-model research",
+  "stateOfPlay": "The most consequential signal from AMI this week is a single authorship: Yann LeCun is listed on a new technical paper, PALM, that proposes a fundamentally different way to plan inside learned latent spaces. That paper, combined with sustained engineering activity on a trajectory-tracking utility and a quiet but telling new financial-controller hire, sketches a lab that is simultaneously deepening its core research thesis, building the scaffolding to run experiments at scale, and quietly preparing for a more complex organisational phase. The week is research-led and internally focused — no news coverage, no social posts, no IP filings — which is itself a signal of where AMI is in its cycle.",
   "threads": [
     {
-      "title": "Alexandre Lebrun's appointment as CEO signals AMI is shifting from lab to company",
-      "category": "corporate",
-      "narrative": "The registration of Alexandre Lebrun as Directeur général on 9 December is the week's sharpest signal. Lebrun is not a figurehead: he co-founded AMI alongside Yann LeCun and has a track record of building and selling AI ventures (most notably wit.ai to Meta). Installing him formally as CEO at this moment — with the company's share capital unchanged at €12,449 and no new funding announced — suggests the transition is structural rather than financial. AMI is clarifying its command structure, likely in anticipation of a phase that requires clearer accountability: fundraising, product commitments, or partnerships that need a named executive counterpart.\n\nThe timing, overlapping with a NeurIPS week in which AMI's researchers are publicly presenting world-model work, is probably not accidental. Conferences are where investors and potential partners take meetings. Having a CEO on record strengthens those conversations. It is worth watching whether this appointment is followed by a capital event or a commercial announcement in the coming weeks.",
-      "evidence": [
-        {
-          "label": "Alexandre Lebrun appointed Directeur général, 9 December 2026",
-          "url": "https://jobs.ashbyhq.com/ami/7aceca43-278d-4363-9949-ca88253ae2c1"
-        }
-      ]
-    },
-    {
-      "title": "EgoExoWM and DOLA together reveal a coherent architectural theory, not just two papers",
+      "title": "PALM reframes world-model planning as an optimisation problem in its own right",
       "category": "research",
-      "narrative": "Two papers published this week under LeCun's authorship are best read as a pair. EgoExoWM, co-authored with Michael Rabbat and posted on 8 December, proposes splitting a world model into two components: a lightweight analytical model for the agent's own body (which follows known, deterministic equations and therefore does not need to be learned), and a learned model for the agent-environment interaction. The insight is a form of structured inductive bias — stop wasting network capacity on physics you already understand. DOLA, published on 3 December, pursues a complementary idea: rather than requiring action-labelled demonstrations to learn visuomotor representations, it derives latent action representations directly from differences between consecutive visual embeddings, using autoregressive forward prediction to shape those representations.\n\nTogether, the two papers sketch a unified position: AMI believes that good world models should factor their representations along principled lines — ego vs. exo, observation delta vs. raw pixel — rather than throwing raw capacity at undifferentiated prediction. This is consistent with LeCun's long-standing JEPA programme (Joint Embedding Predictive Architecture), and it is the theoretical throughline that connects these papers to the team's public statements at NeurIPS this week. Jiatao Gu's high-engagement post on normalizing-flow world models — which attracted 173 likes and argued for planning in latent space while retaining the ability to inspect predicted futures by inverting the flow — fits the same intellectual frame: structured, interpretable latent-space prediction rather than pixel-level generation.",
+      "narrative": "The paper 'Multiple Shooting for Gradient-Based Planning with World Models', dated 17 December and carrying LeCun as author, proposes PALM — a planner that treats latent states as explicit optimisation variables rather than merely reading them off a forward rollout. The motivation is precise: standard single-shooting planners unroll a learned dynamics model from start to finish, so gradient errors compound along the entire trajectory and the planner inherits all of the model's accumulated inaccuracies. PALM breaks the trajectory into segments and enforces consistency between them through an augmented Lagrangian, borrowing a classical numerical technique (multiple shooting) and adapting it to learned latent spaces.\n\nWhat this reveals about AMI's direction is worth stating carefully. The lab is not simply training better world models; it is arguing that the architecture of the planner matters as much as the architecture of the model. That is a meaningful theoretical stake: it implies that progress on autonomous agents does not reduce entirely to scaling richer representations, but requires getting the inference-time optimisation right. For a lab associated with JEPA-style self-supervised learning — where the model learns predictive structure in latent space — investing in a planner that can exploit that latent structure more faithfully is a natural next step. The paper has zero citations yet, so it is brand-new, but its existence at this moment signals that world-model planning is an active research front at AMI, not just a talking point.",
       "evidence": [
         {
-          "label": "EgoExoWM paper (Rabbat, LeCun)",
-          "url": "https://www.semanticscholar.org/paper/829a0e7881d70fe7937956e162bad4e9363e4bca"
-        },
-        {
-          "label": "DOLA paper (LeCun)",
-          "url": "https://www.semanticscholar.org/paper/8b8d8bf351d76d177ebc999cb7c134fa89c2d3fc"
-        },
-        {
-          "label": "Gu on normalizing-flow world models (Tweet)",
-          "url": "https://x.com/thoma_gu/status/2130055315064295772"
+          "label": "PALM paper on Semantic Scholar",
+          "url": "https://www.semanticscholar.org/paper/460521ea943c2b06df093334b68421b84147f6cc"
         }
       ]
     },
     {
-      "title": "NeurIPS becomes AMI's public stage — and Brian Li's post hints at the competitive argument they're making",
+      "title": "Lucas Maes's tinytrack release points to experiment-infrastructure maturity",
       "category": "research",
-      "narrative": "Jiatao Gu's NeurIPS schedule — presenting CupOFMoCA, STARFlow2, and Normalizing Trajectory Models across Thursday and Friday — represents AMI's most concentrated public research moment of the year so far. The presentations span generative models, world models, and physical AI, which is a precise summary of AMI's declared agenda. That Gu is AMI's most active GitHub contributor this week (15 events) and also its most publicly visible researcher at the conference reinforces that he is a central figure in the technical output.\n\nThe more pointed public statement came from Brian Li, who argued on 9 December that current LLM-based reinforcement learning is 'too heavy, too static' because it leans on static world knowledge baked in at pretraining, and that 'RL in world models is a different story.' This is not idle musing — it is AMI's competitive positioning stated plainly. The team is explicitly framing its world-model approach as the alternative to the LLM-RL paradigm that dominates current AI investment. Whether that argument lands depends on results, but the team is now making it loudly and in public.",
+      "narrative": "Lucas Maes generated the highest individual GitHub activity this week — 15 events, all concentrated on the `lucas-maes/tinytrack` repository — culminating in the creation of a release branch for v0.1.9 and the merge of PR #25. Tinytrack is a lightweight experiment-tracking utility, the kind of internal tooling that becomes critical when a team runs many training or planning experiments simultaneously.\n\nThe versioned release cadence (v0.1.9 implies a sustained series of prior iterations) suggests this is not a weekend project but a tool the team actively depends on. That Maes is investing in a minor-version release at year-end — reviewing multiple open PRs on the same day before cutting the branch — points to a team that is running enough parallel experiments to justify maintaining its own tracking infrastructure. Read alongside the PALM paper, this is consistent with a lab that is iterating on planning algorithms and needs reliable tooling to compare runs. It is unglamorous work, but its discipline is a marker of operational seriousness.",
       "evidence": [
         {
-          "label": "Gu's NeurIPS presentation schedule (Tweet)",
-          "url": "https://x.com/thoma_gu/status/2130408376978862426"
-        },
-        {
-          "label": "Brian Li on RL in world models vs. LLM RL (Tweet)",
-          "url": "https://x.com/Brian_Bo_Li/status/2130681926759436551"
-        }
-      ]
-    },
-    {
-      "title": "A Singapore-labelled role posted to Montreal and a tinytrack release cycle point to quiet operational expansion",
-      "category": "hiring",
-      "narrative": "AMI's sole new job posting this week — an Office Manager / Executive Assistant listed under 'Singapore' but located in Montreal — is an odd data point that is hard to read cleanly. It could reflect a future Singapore office being staffed from an existing Montreal base, or simply a tagging error. Either way, it adds to a headcount of ten open roles weighted toward Technical Staff (six positions) and G&A (three), suggesting the organisation is building administrative infrastructure in parallel with research hiring — consistent with a company moving toward operational maturity under a new CEO.\n\nMeanwhile, Lucas Maes cut a v0.1.5 release of his tinytrack repository this week, with multiple PRs opened, merged, and cleaned up between 11 and 13 December. Tinytrack is a personal tool project, but the disciplined release cadence — branching, PRing, merging, and deleting feature branches — is a signal of someone who takes software craft seriously. That Maes also published a paper this week in the Journal of Intelligent Agriculture and Food Systems on supply-chain traceability suggests he is an unusually broad contributor at AMI, though the agriculture paper is likely pre-AMI work now clearing the publication pipeline.",
-      "evidence": [
-        {
-          "label": "Office Manager / EA — Singapore/Montreal posting",
-          "url": "https://jobs.ashbyhq.com/ami/7aceca43-278d-4363-9949-ca88253ae2c1"
-        },
-        {
-          "label": "Lucas Maes tinytrack v0.1.5 activity",
+          "label": "tinytrack repo",
           "url": "https://github.com/lucas-maes/tinytrack"
+        }
+      ]
+    },
+    {
+      "title": "A Group Financial Controller hire signals growing organisational complexity",
+      "category": "hiring",
+      "narrative": "The sole new job posting this week is a Group Financial Controller, listed under General and Administration in Paris. The title is specific: 'Group' implies multi-entity or multi-jurisdiction financial oversight, not just month-end bookkeeping for a single French SAS. At AMI's current disclosed capital of €12,449, this is not a headline financial figure — but the need for group-level financial control suggests the corporate structure is becoming more complex, possibly through subsidiaries, international entities, or funding arrangements that require consolidated reporting.\n\nAMI already has three open G&A roles out of ten total, a proportion (30 %) that is high for a lab at this stage and suggests the administrative backbone is being built out deliberately. This hire does not point to an imminent funding announcement on its own, but it is consistent with the kind of financial infrastructure a company puts in place ahead of, or immediately after, a significant capital event. It is worth watching alongside any future corporate filing changes.",
+      "evidence": [
+        {
+          "label": "Group Financial Controller posting",
+          "url": "https://jobs.ashbyhq.com/ami/f303d825-d788-450a-9d08-5026a2c9f9bb"
         }
       ]
     }
   ],
   "signals": [
     {
-      "text": "Basile Terver highlighted a JEPA method with a stochastic flow predictor covering robotic manipulation, egocentric navigation, and driving — noting that checkpoints and code were released. This aligns with AMI's pattern of open-sourcing world-model tooling.",
+      "text": "Tengyu Ma's RSI-Exam 1.0 benchmark (8 citations already) evaluates whether LLM agents can recursively self-improve on research tasks — a methodologically distinct thread from AMI's world-model agenda, suggesting the team's research portfolio is broader than the JEPA narrative alone.",
       "category": "research",
-      "url": "https://x.com/BasileTerv987/status/2129949771410411807",
-      "linkLabel": "Tweet"
+      "url": "https://www.semanticscholar.org/paper/e950c9b9bcc4b4c03893f5b24cb7fcc42f2ecd5e",
+      "linkLabel": "RSI-Exam 1.0 paper"
     },
     {
-      "text": "Julia Kempe flagged a world-models session at the ELLIS Unconference featuring Yann LeCun alongside Eric Xing and Bernhard Schölkopf — a reminder that LeCun is operating in the European academic policy circuit as well as the research one.",
-      "category": "research"
+      "text": "Xinyi Wan's merge into `mlsys-io/hello-mlsys-agent` hints at continued engagement with ML-systems agent infrastructure — consistent with the systems verification work (RCU in Asterinas) also attributed to Wan this week.",
+      "category": "research",
+      "url": "https://github.com/mlsys-io/hello-mlsys-agent",
+      "linkLabel": "hello-mlsys-agent repo"
     }
   ],
-  "whatToWatch": "With Alexandre Lebrun formally installed as CEO and a dense NeurIPS week behind them, the next meaningful signal will be whether AMI announces a funding round or commercial partnership in Q1 2027 — the CEO appointment creates the conditions for it. On the research side, watch for EgoExoWM and DOLA to accumulate citations and whether the team releases accompanying code, which would indicate these are foundational pieces rather than exploratory probes.",
+  "whatToWatch": "The PALM paper is the most concrete theoretical contribution AMI has surfaced in recent weeks, and its reception — citations, follow-on discussion, any accompanying code release — will indicate how seriously the broader planning and robotics community takes AMI's inference-time angle on world models. The Group Financial Controller hire, meanwhile, is a leading indicator: if a funding round or structural change is approaching, the corporate filings and capital figure are the places to watch first.",
   "whatToWatchLinks": [
     {
-      "url": "https://www.semanticscholar.org/paper/829a0e7881d70fe7937956e162bad4e9363e4bca",
-      "linkLabel": "EgoExoWM paper"
+      "url": "https://www.semanticscholar.org/paper/460521ea943c2b06df093334b68421b84147f6cc",
+      "linkLabel": "PALM paper"
     },
     {
-      "url": "https://www.semanticscholar.org/paper/8b8d8bf351d76d177ebc999cb7c134fa89c2d3fc",
-      "linkLabel": "DOLA paper"
+      "url": "https://jobs.ashbyhq.com/ami/f303d825-d788-450a-9d08-5026a2c9f9bb",
+      "linkLabel": "Financial Controller role"
     }
   ]
 }
