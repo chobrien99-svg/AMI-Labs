@@ -32,6 +32,48 @@
   "reports": [],
   "papers": [
     {
+      "paperId": "e5d24733eae7882ef97ca848a4d0ca7ae69e54f9",
+      "title": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models",
+      "year": 2026,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arxiv.2612.21758",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "Xiao-Wen Yang"
+        },
+        {
+          "slug": null,
+          "name": "Jin Ye"
+        },
+        {
+          "slug": null,
+          "name": "Miao Zhou"
+        },
+        {
+          "slug": null,
+          "name": "Bei-Ning Ruan"
+        },
+        {
+          "slug": null,
+          "name": "Peng-Yu Hua"
+        },
+        {
+          "slug": null,
+          "name": "Ya-Jie Li"
+        },
+        {
+          "slug": null,
+          "name": "Yu-Feng Li"
+        },
+        {
+          "slug": null,
+          "name": "Lan-Zhe Guo"
+        }
+      ]
+    },
+    {
       "paperId": "d93c8e6e37e806411a6aa6d289949cd4ef060bba",
       "title": "Partially Edited Audio: Generation, Defense, and Open Problems",
       "year": 2026,
@@ -180,11 +222,11 @@
       ]
     },
     {
-      "paperId": "28d1612b26e5e24af2647988e024fe3fb16420a4",
-      "title": "Mosaic: Unlocking Long-Context Inference for Diffusion LLMs via Global Memory Planning and Dynamic Peak Taming",
+      "paperId": "f44f9746582f1dbe97d7832aa7a1dc545a8c7e7a",
+      "title": "Mosaic: Unlocking Over 30$\\times$ Context Length for Diffusion LLMs Inference via Global Memory Planning and Dynamic Peak Taming",
       "year": 2026,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2601.06562",
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/f44f9746582f1dbe97d7832aa7a1dc545a8c7e7a",
       "citationCount": 4,
       "coAuthors": [
         {
@@ -197,7 +239,7 @@
         },
         {
           "slug": null,
-          "name": "Jiawei Zhang"
+          "name": "Jia-Wei Zhang"
         },
         {
           "slug": null,
@@ -205,11 +247,31 @@
         },
         {
           "slug": null,
+          "name": "Guo-Tao Yang"
+        },
+        {
+          "slug": null,
+          "name": "Zhi-Xin Zhao"
+        },
+        {
+          "slug": null,
+          "name": "Zheng-Chao Wang"
+        },
+        {
+          "slug": null,
           "name": "Sheng Chen"
         },
         {
           "slug": null,
-          "name": "Wenxin Li"
+          "name": "Wen-Xin Li"
+        },
+        {
+          "slug": null,
+          "name": "De-Zhi Ran"
+        },
+        {
+          "slug": null,
+          "name": "Tao Xie"
         },
         {
           "slug": null,
@@ -1692,23 +1754,23 @@
     {
       "title": "Meta Audiobox Aesthetics: Unified Automatic Quality Assessment for Speech, Music, and Sound",
       "year": 2025,
-      "citationCount": 231,
+      "citationCount": 279,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2502.05139"
     },
     {
       "title": "SAM Audio: Segment Anything in Audio",
       "year": 2025,
-      "citationCount": 57,
+      "citationCount": 79,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2512.18099"
     },
     {
-      "title": "Meta Audiobox Aesthetics: Unified Automatic Assessment for Speech, Music and Sound",
-      "year": 2025,
-      "citationCount": 18,
-      "venue": "Automatic Speech Recognition & Understanding",
-      "url": "https://doi.org/10.1109/ASRU65441.2025.11434623"
+      "title": "SAM Audio Judge: A Unified Multimodal Framework for Perceptual Evaluation of Audio Separation",
+      "year": 2026,
+      "citationCount": 9,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2601.19702"
     },
     {
       "title": "MR-FlowDPO: Multi-Reward Direct Preference Optimization for Flow-Matching Text-to-Music Generation",
@@ -1718,11 +1780,11 @@
       "url": "https://doi.org/10.48550/arXiv.2512.10264"
     },
     {
-      "title": "SAM Audio Judge: A Unified Multimodal Framework for Perceptual Evaluation of Audio Separation",
+      "title": "JASTIN: Aligning LLMs for Zero-Shot Audio and Speech Evaluation via Natural Language Instructions",
       "year": 2026,
       "citationCount": 5,
       "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2601.19702"
+      "url": "https://doi.org/10.48550/arXiv.2605.04505"
     }
   ],
   "githubProjects": [],
@@ -1865,6 +1927,38 @@
         "papers": 2
       },
       {
+        "name": "Xiao-Wen Yang",
+        "papers": 1
+      },
+      {
+        "name": "Jin Ye",
+        "papers": 1
+      },
+      {
+        "name": "Miao Zhou",
+        "papers": 1
+      },
+      {
+        "name": "Bei-Ning Ruan",
+        "papers": 1
+      },
+      {
+        "name": "Peng-Yu Hua",
+        "papers": 1
+      },
+      {
+        "name": "Ya-Jie Li",
+        "papers": 1
+      },
+      {
+        "name": "Yu-Feng Li",
+        "papers": 1
+      },
+      {
+        "name": "Lan-Zhe Guo",
+        "papers": 1
+      },
+      {
         "name": "Lin Zhang",
         "papers": 1
       },
@@ -1953,7 +2047,7 @@
         "papers": 1
       },
       {
-        "name": "Jiawei Zhang",
+        "name": "Jia-Wei Zhang",
         "papers": 1
       },
       {
@@ -1961,11 +2055,31 @@
         "papers": 1
       },
       {
+        "name": "Guo-Tao Yang",
+        "papers": 1
+      },
+      {
+        "name": "Zhi-Xin Zhao",
+        "papers": 1
+      },
+      {
+        "name": "Zheng-Chao Wang",
+        "papers": 1
+      },
+      {
         "name": "Sheng Chen",
         "papers": 1
       },
       {
-        "name": "Wenxin Li",
+        "name": "Wen-Xin Li",
+        "papers": 1
+      },
+      {
+        "name": "De-Zhi Ran",
+        "papers": 1
+      },
+      {
+        "name": "Tao Xie",
         "papers": 1
       },
       {

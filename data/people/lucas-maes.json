@@ -28,6 +28,56 @@
   "reports": [],
   "papers": [
     {
+      "paperId": "fe82ce1b6f92842b1c4580d7f6617a29e7a68ee1",
+      "title": "Post-training World Models for Control",
+      "year": 2026,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arxiv.2612.29520",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "Francesco Capuano"
+        },
+        {
+          "slug": null,
+          "name": "Tanish Baranwal"
+        },
+        {
+          "slug": null,
+          "name": "James Harvey"
+        },
+        {
+          "slug": null,
+          "name": "A. Goldie"
+        },
+        {
+          "slug": null,
+          "name": "Uljad Berdica"
+        },
+        {
+          "slug": null,
+          "name": "Bidipta Sarkar"
+        },
+        {
+          "slug": null,
+          "name": "Mattie Fellows"
+        },
+        {
+          "slug": null,
+          "name": "I. Posner"
+        },
+        {
+          "slug": null,
+          "name": "João F. Henriques"
+        },
+        {
+          "slug": null,
+          "name": "J. Foerster"
+        }
+      ]
+    },
+    {
       "paperId": "d2138863ed0e8597a5d8a5a909928aa54afc77ef",
       "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
       "year": 2026,
@@ -468,37 +518,37 @@
     {
       "title": "LeWorldModel: Stable End-to-End Joint-Embedding Predictive Architecture from Pixels",
       "year": 2026,
-      "citationCount": 543,
+      "citationCount": 608,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2603.19312"
     },
     {
       "title": "Causal-JEPA: Learning World Models through Object-Level Latent Masking",
       "year": 2026,
-      "citationCount": 50,
+      "citationCount": 54,
       "venue": null,
       "url": "https://www.semanticscholar.org/paper/bed6ecff103c1a6f3a516d9b9d4847be8aff5294"
     },
     {
       "title": "stable-worldmodel: A Platform for Reproducible World Modeling Research and Evaluation",
       "year": 2026,
-      "citationCount": 45,
+      "citationCount": 50,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2605.21800"
     },
     {
       "title": "Causal-JEPA: Learning World Models through Object-Level Latent Interventions",
       "year": 2026,
-      "citationCount": 41,
+      "citationCount": 43,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2602.11389"
     },
     {
-      "title": "LpWM: A Case for Sparse Representations in World Models",
+      "title": "stable-worldmodel-v1: Reproducible World Modeling Research and Evaluation",
       "year": 2026,
-      "citationCount": 17,
+      "citationCount": 18,
       "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2608.22764"
+      "url": "https://doi.org/10.48550/arXiv.2602.08968"
     }
   ],
   "githubProjects": [],
@@ -554,6 +604,10 @@
         "papers": 3
       },
       {
+        "name": "Francesco Capuano",
+        "papers": 2
+      },
+      {
         "name": "Lukas Kuhn",
         "papers": 2
       },
@@ -564,6 +618,42 @@
       {
         "name": "Dan Haramati",
         "papers": 2
+      },
+      {
+        "name": "Tanish Baranwal",
+        "papers": 1
+      },
+      {
+        "name": "James Harvey",
+        "papers": 1
+      },
+      {
+        "name": "A. Goldie",
+        "papers": 1
+      },
+      {
+        "name": "Uljad Berdica",
+        "papers": 1
+      },
+      {
+        "name": "Bidipta Sarkar",
+        "papers": 1
+      },
+      {
+        "name": "Mattie Fellows",
+        "papers": 1
+      },
+      {
+        "name": "I. Posner",
+        "papers": 1
+      },
+      {
+        "name": "João F. Henriques",
+        "papers": 1
+      },
+      {
+        "name": "J. Foerster",
+        "papers": 1
       },
       {
         "name": "A. Liu",
@@ -639,10 +729,6 @@
       },
       {
         "name": "Ayushi Chaurasia",
-        "papers": 1
-      },
-      {
-        "name": "Francesco Capuano",
         "papers": 1
       },
       {

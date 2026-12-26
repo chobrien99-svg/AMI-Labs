@@ -354,6 +354,36 @@
       ]
     },
     {
+      "paperId": "1eb4770c1e81317386f521961131909b6cc945cc",
+      "title": "LLM-based Multi-Agents System Attack via Continuous Optimization with Discrete Efficient Search",
+      "year": 2025,
+      "venue": "Second Annual Conference on Language Modeling (COLM 2025)",
+      "url": "https://doi.org/10.52202/087201-0411",
+      "citationCount": 6,
+      "coAuthors": [
+        {
+          "slug": "min-lin",
+          "name": "Min Lin"
+        },
+        {
+          "slug": null,
+          "name": "Wei-Cheng Yu"
+        },
+        {
+          "slug": null,
+          "name": "Kai Hu"
+        },
+        {
+          "slug": null,
+          "name": "Tianyu Pang"
+        },
+        {
+          "slug": null,
+          "name": "Matt Fredrikson"
+        }
+      ]
+    },
+    {
       "paperId": "853e540102e92f8150e14be5f7daf943f0a88194",
       "title": "When Precision Meets Position: BFloat16 Breaks Down RoPE in Long-Context Training",
       "year": 2025,
@@ -532,36 +562,6 @@
       ]
     },
     {
-      "paperId": "682e200b367a63eb5444d5bb1e86eb797f5215ed",
-      "title": "Towards Learning on Vertically Partitioned Data with Distributed Differential Privacy",
-      "year": 2025,
-      "venue": "IEEE International Conference on Data Engineering",
-      "url": "https://doi.org/10.1109/ICDE65448.2025.00161",
-      "citationCount": 0,
-      "coAuthors": [
-        {
-          "slug": null,
-          "name": "Ergute Bao"
-        },
-        {
-          "slug": null,
-          "name": "Fei Wei"
-        },
-        {
-          "slug": null,
-          "name": "Yin Yang"
-        },
-        {
-          "slug": null,
-          "name": "Xiao-Kui Xiao"
-        },
-        {
-          "slug": null,
-          "name": "Tian-Yu Pang"
-        }
-      ]
-    },
-    {
       "paperId": "9102b58c727577172e6c0cf53c9b928b752a33aa",
       "title": "Optimizing Anytime Reasoning via Budget Relative Policy Optimization",
       "year": 2025,
@@ -588,6 +588,36 @@
         {
           "slug": null,
           "name": "Wee-Sun Lee"
+        }
+      ]
+    },
+    {
+      "paperId": "682e200b367a63eb5444d5bb1e86eb797f5215ed",
+      "title": "Towards Learning on Vertically Partitioned Data with Distributed Differential Privacy",
+      "year": 2025,
+      "venue": "IEEE International Conference on Data Engineering",
+      "url": "https://doi.org/10.1109/ICDE65448.2025.00161",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "Ergute Bao"
+        },
+        {
+          "slug": null,
+          "name": "Fei Wei"
+        },
+        {
+          "slug": null,
+          "name": "Yin Yang"
+        },
+        {
+          "slug": null,
+          "name": "Xiao-Kui Xiao"
+        },
+        {
+          "slug": null,
+          "name": "Tian-Yu Pang"
         }
       ]
     },
@@ -1911,7 +1941,7 @@
       {
         "slug": "min-lin",
         "name": "Min Lin",
-        "sharedPapers": 36
+        "sharedPapers": 37
       },
       {
         "slug": "bingyi-kang",
@@ -1927,7 +1957,7 @@
     "externalCoAuthors": [
       {
         "name": "Tianyu Pang",
-        "papers": 33
+        "papers": 34
       },
       {
         "name": "Tian-Yu Pang",
@@ -2031,6 +2061,18 @@
       },
       {
         "name": "Wei Lu",
+        "papers": 2
+      },
+      {
+        "name": "Wei-Cheng Yu",
+        "papers": 2
+      },
+      {
+        "name": "Kai Hu",
+        "papers": 2
+      },
+      {
+        "name": "Matt Fredrikson",
         "papers": 2
       },
       {
@@ -2487,18 +2529,6 @@
       },
       {
         "name": "Yan Huang",
-        "papers": 1
-      },
-      {
-        "name": "Wei-Cheng Yu",
-        "papers": 1
-      },
-      {
-        "name": "Kai Hu",
-        "papers": 1
-      },
-      {
-        "name": "Matt Fredrikson",
         "papers": 1
       }
     ],

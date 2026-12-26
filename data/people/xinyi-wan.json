@@ -37,6 +37,44 @@
   "reports": [],
   "papers": [
     {
+      "paperId": "0a18a9a0f825d32068b2408c2939236e3ea44dcc",
+      "title": "SREORG: Refinement-Aware Program Specification Reorganization",
+      "year": 2026,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arxiv.2612.36505",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "Yu-Xi Ling"
+        },
+        {
+          "slug": null,
+          "name": "Yu-Fan Cai"
+        },
+        {
+          "slug": null,
+          "name": "Yu-Wei Liu"
+        },
+        {
+          "slug": null,
+          "name": "Lin Huang"
+        },
+        {
+          "slug": null,
+          "name": "Ming-Hua Wang"
+        },
+        {
+          "slug": null,
+          "name": "Nai-Peng Dong"
+        },
+        {
+          "slug": null,
+          "name": "Jin-Song Dong"
+        }
+      ]
+    },
+    {
       "paperId": "121839d39c89cf6d864b9140b990f73c604d55ee",
       "title": "Making Preemption Productive in Long-Output LLM Serving",
       "year": 2026,
@@ -963,16 +1001,9 @@
   ],
   "topPublications": [
     {
-      "title": "CortenMM: Efficient Memory Management with Strong Correctness Guarantees",
-      "year": 2025,
-      "citationCount": 14,
-      "venue": "Symposium on Operating Systems Principles",
-      "url": "https://doi.org/10.1145/3731569.3764836"
-    },
-    {
       "title": "KVerus: Scalable and Resilient Formal Verification Proof Generation for Rust Code",
       "year": 2026,
-      "citationCount": 7,
+      "citationCount": 8,
       "venue": "Proceedings of the 41st IEEE/ACM International Conference on Automated Software Engineering",
       "url": "https://doi.org/10.1145/3832783.3834503"
     },
@@ -993,9 +1024,16 @@
     {
       "title": "AuroraRL: Fast, Fault-Tolerant, and Cost-Efficient Reinforcement Learning over Decentralized Network",
       "year": 2026,
-      "citationCount": 3,
+      "citationCount": 4,
       "venue": null,
       "url": "https://www.semanticscholar.org/paper/7d77755819ac40a7e328e0f667c81e52c0dc525b"
+    },
+    {
+      "title": "VerusEval: Evaluating LLM-Generated Verus Specifications Beyond Verifier Acceptance",
+      "year": 2026,
+      "citationCount": 2,
+      "venue": "arXiv.org",
+      "url": "https://doi.org/10.48550/arXiv.2610.26464"
     }
   ],
   "githubProjects": [],
@@ -1029,11 +1067,15 @@
     "externalCoAuthors": [
       {
         "name": "Lin Huang",
-        "papers": 7
+        "papers": 8
       },
       {
         "name": "Penghui Qi",
         "papers": 6
+      },
+      {
+        "name": "Yu-Wei Liu",
+        "papers": 5
       },
       {
         "name": "Jialin Li",
@@ -1049,10 +1091,6 @@
       },
       {
         "name": "Cheng Wen",
-        "papers": 4
-      },
-      {
-        "name": "Yu-Wei Liu",
         "papers": 4
       },
       {
@@ -1094,6 +1132,26 @@
       {
         "name": "Qian Liu",
         "papers": 2
+      },
+      {
+        "name": "Yu-Xi Ling",
+        "papers": 1
+      },
+      {
+        "name": "Yu-Fan Cai",
+        "papers": 1
+      },
+      {
+        "name": "Ming-Hua Wang",
+        "papers": 1
+      },
+      {
+        "name": "Nai-Peng Dong",
+        "papers": 1
+      },
+      {
+        "name": "Jin-Song Dong",
+        "papers": 1
       },
       {
         "name": "Zi-Ji Shi",
