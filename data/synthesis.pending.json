@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T22:59:20.081Z",
+  "generatedAt": "2026-12-27T23:25:03.662Z",
   "window": {
     "days": 7,
-    "since": "2026-12-13",
-    "until": "2026-12-20"
+    "since": "2026-12-20",
+    "until": "2026-12-27"
   },
   "model": "claude-sonnet-4-6",
   "facts": {
@@ -14,15 +14,8 @@
     },
     "jobs": {
       "total": 10,
-      "newSinceLast": 1,
-      "newItems": [
-        {
-          "title": "Group Financial Controller",
-          "department": "General and Administration",
-          "location": "Paris",
-          "url": "https://jobs.ashbyhq.com/ami/f303d825-d788-450a-9d08-5026a2c9f9bb"
-        }
-      ],
+      "newSinceLast": 0,
+      "newItems": [],
       "byDepartment": {
         "All Departments": 1,
         "Technical Staff": 6,
@@ -30,217 +23,191 @@
       }
     },
     "publications": {
-      "total": 850,
-      "newSinceLast": 7,
+      "total": 853,
+      "newSinceLast": 5,
       "newItems": [
-        {
-          "memberName": "Yann LeCun",
-          "teamAuthors": [
-            "Yann LeCun"
-          ],
-          "title": "Multiple Shooting for Gradient-Based Planning with World Models",
-          "year": 2026,
-          "publicationDate": "2026-12-17",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/460521ea943c2b06df093334b68421b84147f6cc",
-          "citationCount": 0,
-          "tldr": "PALM is proposed, a first-order multiple shooting planner for learned latent spaces that treats latent states as explicit optimization variables and enforces dynamics consistency through an augmented Lagrangian.",
-          "abstract": "Planning with world models is typically framed as a trajectory optimization problem where the goal is to find an action sequence that drives a system from an initial to a target state. Since world models are trained purely for prediction, the task-specific objective is specified only at inference, making the planner a key determinant of success. Standard approaches formulate this as a single shooting problem, where actions are the only optimization variables and the objective is evaluated by unrolling a learned latent dynamics model. However, optimizing through these rollouts compounds model e"
-        },
-        {
-          "memberName": "Chen Wei",
-          "teamAuthors": [
-            "Chen Wei"
-          ],
-          "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
-          "year": 2026,
-          "publicationDate": "2026-12-10",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/2e6692a17a86901bee48a7f05f2d8130425fdda9",
-          "citationCount": 1,
-          "tldr": "It is argued that precise control belongs instead in explicit pixel space, and Code as Pixels is introduced, a training-free framework that guides image diffusion with language model programs that pairs deterministic code for precise control with diffusion for realistic generation and editing.",
-          "abstract": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We argue that precise control belongs instead in explicit pixel space, and introduce Code as Pixels, a t"
-        },
-        {
-          "memberName": "Tengyu Ma",
-          "teamAuthors": [
-            "Tengyu Ma"
-          ],
-          "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-          "year": 2026,
-          "publicationDate": "2026-12-08",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/e950c9b9bcc4b4c03893f5b24cb7fcc42f2ecd5e",
-          "citationCount": 8,
-          "tldr": "This work introduces RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks, and evaluates 19 model-harness systems, finding that stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does.",
-          "abstract": "Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks i"
-        },
-        {
-          "memberName": "Tengyu Ma",
-          "teamAuthors": [
-            "Tengyu Ma"
-          ],
-          "title": "Thoughtful Prediction for Data-Efficient Pretraining",
-          "year": 2026,
-          "publicationDate": "2026-12-03",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/2e98d389ed10dbc0f2de9fce99869482d916c275",
-          "citationCount": 0,
-          "tldr": "TRIP (Thoughtful ReInforcement Pretraining), which first warmstarts a text prediction reward model with CPT, teaching it to robustly condition on thoughts, enables a simple, stable pretraining algorithm that alternates between reasoning RL and CPT using thoughts.",
-          "abstract": "As the supply of compute has outpaced the growth of the human-written web, continued scaling of language model pretraining requires data-efficient algorithms that learn more from a corpus. The objective of compressing documents through next-token prediction has been highly successful, but makes each prediction with a fixed amount of computation. Prior works have considered applying reasoning reinforcement learning (RL) to pretraining as a data efficiency intervention, optimizing chain-of-thought to unroll challenging next-token predictions and hence learn more from a given document. However, t"
-        },
-        {
-          "memberName": "Tengyu Ma",
-          "teamAuthors": [
-            "Tengyu Ma"
-          ],
-          "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
-          "year": 2026,
-          "publicationDate": "2026-12-01",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/9286f57710abc6ee0187251e8be5fb96c3db614d",
-          "citationCount": 1,
-          "tldr": "This work introduces LLM-as-Environment, a framework for building simulation environments that use LLM-predicted state changes, large and detailed state spaces, and open-ended action spaces that could help predict the longer-term effects of decisions and train models where real outcomes are delayed and counterfactuals are not observed.",
-          "abstract": "We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an LLM actually make real-world decisions and observing their outcomes over time, or simulating how its decisions would play out. Simulation is desirable for its low cost and latency, but existing environments for long-term decisions si"
-        },
         {
           "memberName": "Xinyi Wan",
           "teamAuthors": [
             "Xinyi Wan"
           ],
-          "title": "Towards Verified RCU Reclamation in Asterinas under Relaxed Memory",
+          "title": "SREORG: Refinement-Aware Program Specification Reorganization",
           "year": 2026,
-          "publicationDate": "2026-09-28",
+          "publicationDate": "2026-12-22",
           "venue": "arXiv.org",
-          "url": "https://doi.org/10.48550/arxiv.2612.17460",
+          "url": "https://doi.org/10.48550/arxiv.2612.36505",
           "citationCount": 0,
-          "tldr": "The technical challenges involved in incorporating weak-memory reasoning into the verification of a real-world operating-system kernel are presented, and the approaches to verifying RCU and integrating weak-memory semantics into the existing Asterinas verification framework are described.",
-          "abstract": "Conventional formal verification of operating systems often relies on the assumption that the underlying memory model is sequentially consistent (SC), under which memory operations appear to execute in a single global order consistent with each core's program order. While this abstraction can simplify reasoning, it is inadequate for low-level kernel code that makes intensive use of atomic operations and cross-core synchronization primitives, such as barriers and fences. Such mechanisms form the basis of synchronization constructs including read-copy-update (RCU) and atomic exchanges. Verifying"
+          "tldr": "SREORG is presented, a refinement-aware framework for reorganizing Hoare-style specifications, grounded in lattice theory, that treats specifications as logical objects ordered by refinement, constructs specification orders, removes semantically redundant specifications, and identifies reuse opportunities where one implementation or proof can discharge multiple related specifications.",
+          "abstract": "Formal verification serves as a correctness oracle in many LLM-assisted code generation pipelines. However, its guarantees are only as reliable as the formal specifications they check against. While LLMs can generate specifications at large scale, the resulting specifications are often redundant, inconsistent, incomplete, and structurally disorganized, shifting the bottleneck from specification generation to specification validation and organization. In this paper, we present SREORG, a refinement-aware framework for reorganizing Hoare-style specifications, grounded in lattice theory. SREORG tr"
         },
         {
-          "memberName": "Tengyu Ma",
+          "memberName": "Lucas Maes",
           "teamAuthors": [
-            "Tengyu Ma"
+            "Lucas Maes"
           ],
-          "title": "Fine-Tuning can Distort Pretrained Features and Underperform Out-of-Distribution",
-          "year": 2022,
-          "publicationDate": "2022-02-21",
-          "venue": "International Conference on Learning Representations",
-          "url": "https://doi.org/10.48550/arXiv.2202.10054",
-          "citationCount": 1227,
-          "tldr": "It is found that fine-tuning can achieve worse accuracy than linear probing out-of-distribution (OOD) when the pretrained features are good and the distribution shift is large, and suggests that the easy two-step strategy of linear probing then full fine-tuning (LP-FT), sometimes used as a fine-tuning heuristic, combines the benefits of both fine-tuning and linear probing.",
-          "abstract": "When transferring a pretrained model to a downstream task, two popular methods are full fine-tuning (updating all the model parameters) and linear probing (updating only the last linear layer -- the\"head\"). It is well known that fine-tuning leads to better accuracy in-distribution (ID). However, in this paper, we find that fine-tuning can achieve worse accuracy than linear probing out-of-distribution (OOD) when the pretrained features are good and the distribution shift is large. On 10 distribution shift datasets (Breeds-Living17, Breeds-Entity30, DomainNet, CIFAR $\\to$ STL, CIFAR10.1, FMoW, I"
+          "title": "Post-training World Models for Control",
+          "year": 2026,
+          "publicationDate": "2026-12-17",
+          "venue": "arXiv.org",
+          "url": "https://doi.org/10.48550/arxiv.2612.29520",
+          "citationCount": 0,
+          "tldr": "A recipe to directly train WMs for planning: first, learn environmental dynamics from offline data via a standard JEPA objective; then, post-train for downstream performance using zeroth-order optimization.",
+          "abstract": "The premise of Joint Embedding Predictive Architecture World Models (JEPA WMs) is to enable planning by predicting dynamics in latent space. Yet JEPA WMs are never trained for planning itself, so prior works focusing on downstream performance rely on hand-engineered modifications deemed useful for control, such as using expert demonstrations, auxiliary loss terms, or more sophisticated planners. In contrast, we present a recipe to directly train WMs for planning: first, learn environmental dynamics from offline data via a standard JEPA objective; then, post-train for downstream performance usi"
+        },
+        {
+          "memberName": "Bowen Shi",
+          "teamAuthors": [
+            "Bowen Shi"
+          ],
+          "title": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models",
+          "year": 2026,
+          "publicationDate": "2026-12-14",
+          "venue": "arXiv.org",
+          "url": "https://doi.org/10.48550/arxiv.2612.21758",
+          "citationCount": 0,
+          "tldr": "TFM-as-Policy, a fundamentally different paradigm in which frozen tabular foundation models (TFMs) acquire System 1 policies through in-context learning is introduced, to demonstrate policy acquisition with frozen TFMs and identify the benefits and limitations of context adaptation and dual-system execution.",
+          "abstract": "Large language models used as policies (LLM-as-policy) enable reasoning and planning, but invoking autoregressive inference for every local action incurs substantial overhead. The promise of System 1+System 2 collaboration has attracted interest in fast System 1 models, yet existing approaches, such as JEV, rely primarily on LLMs. We introduce TFM-as-Policy, a fundamentally different paradigm in which frozen tabular foundation models (TFMs) acquire System 1 policies through in-context learning. Behavioral demonstrations form tabular context for action selection, with outcome conditioning where"
+        },
+        {
+          "memberName": "Bowen Shi",
+          "teamAuthors": [
+            "Bowen Shi"
+          ],
+          "title": "Mosaic: Unlocking Over 30$\\times$ Context Length for Diffusion LLMs Inference via Global Memory Planning and Dynamic Peak Taming",
+          "year": 2026,
+          "publicationDate": "2026-01-10",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/f44f9746582f1dbe97d7832aa7a1dc545a8c7e7a",
+          "citationCount": 4,
+          "tldr": "Mosaic is a memory-efficient inference system that shifts dLLM execution from local, static management to a global, dynamic paradigm, and is training-free and preserves exact model outputs, while reducing end-to-end latency by 2.5%-55.4%.",
+          "abstract": "Diffusion-based large language models (dLLMs) have emerged as a promising alternative to autoregressive models, leveraging simultaneous denoising to enable global planning and iterative refinement. These properties make dLLMs attractive for long-context generation. However, deploying dLLMs faces a prohibitive memory barrier, as existing inference systems are inefficient for the diffusion paradigm. We observe that current inference systems are misaligned with dLLMs. Unlike autoregressive models, whose memory footprint is dominated by the KV-Cache, dLLMs are bottlenecked by transient activations"
+        },
+        {
+          "memberName": "Min Lin",
+          "teamAuthors": [
+            "Chao Du",
+            "Min Lin"
+          ],
+          "title": "LLM-based Multi-Agents System Attack via Continuous Optimization with Discrete Efficient Search",
+          "year": 2025,
+          "publicationDate": null,
+          "venue": "Second Annual Conference on Language Modeling (COLM 2025)",
+          "url": "https://doi.org/10.52202/087201-0411",
+          "citationCount": 6,
+          "tldr": null,
+          "abstract": null
         }
       ],
       "recent": [
         {
-          "memberName": "Yann LeCun",
+          "memberName": "Xinyi Wan",
           "teamAuthors": [
-            "Yann LeCun"
+            "Xinyi Wan"
           ],
-          "title": "Multiple Shooting for Gradient-Based Planning with World Models",
+          "title": "SREORG: Refinement-Aware Program Specification Reorganization",
           "year": 2026,
-          "publicationDate": "2026-12-17",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/460521ea943c2b06df093334b68421b84147f6cc",
+          "publicationDate": "2026-12-22",
+          "venue": "arXiv.org",
+          "url": "https://doi.org/10.48550/arxiv.2612.36505",
           "citationCount": 0,
-          "tldr": "PALM is proposed, a first-order multiple shooting planner for learned latent spaces that treats latent states as explicit optimization variables and enforces dynamics consistency through an augmented Lagrangian.",
-          "abstract": "Planning with world models is typically framed as a trajectory optimization problem where the goal is to find an action sequence that drives a system from an initial to a target state. Since world models are trained purely for prediction, the task-specific objective is specified only at inference, making the planner a key determinant of success. Standard approaches formulate this as a single shooting problem, where actions are the only optimization variables and the objective is evaluated by unrolling a learned latent dynamics model. However, optimizing through these rollouts compounds model e"
+          "tldr": "SREORG is presented, a refinement-aware framework for reorganizing Hoare-style specifications, grounded in lattice theory, that treats specifications as logical objects ordered by refinement, constructs specification orders, removes semantically redundant specifications, and identifies reuse opportunities where one implementation or proof can discharge multiple related specifications.",
+          "abstract": "Formal verification serves as a correctness oracle in many LLM-assisted code generation pipelines. However, its guarantees are only as reliable as the formal specifications they check against. While LLMs can generate specifications at large scale, the resulting specifications are often redundant, inconsistent, incomplete, and structurally disorganized, shifting the bottleneck from specification generation to specification validation and organization. In this paper, we present SREORG, a refinement-aware framework for reorganizing Hoare-style specifications, grounded in lattice theory. SREORG tr"
         }
       ]
     },
     "github": {
-      "windowEventCount": 40,
+      "windowEventCount": 51,
       "byMember": {
-        "Amir Bar": 1,
-        "Basile Terver": 1,
+        "Basile Terver": 9,
+        "Brian Li": 14,
         "Chenxia Tang": 1,
-        "Delong Chen": 4,
-        "Jiatao Gu": 14,
-        "Lucas Maes": 15,
-        "Rohit Girdhar": 3,
-        "Xinyi Wan": 1
+        "Jiatao Gu": 7,
+        "Mahmoud Assran": 1,
+        "Rohit Girdhar": 15,
+        "Saining Xie": 1,
+        "Tommie Kerssies": 1,
+        "Xuefeng Hu": 2
       },
       "notable": [
         {
-          "member": "Lucas Maes",
-          "type": "PullRequestEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "merged PR #25 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-19T00:18:54Z"
+          "member": "Brian Li",
+          "type": "IssueCommentEvent",
+          "repo": "EvolvingLMMs-Lab/lmms-eval",
+          "description": "Commented on issue #2022 in EvolvingLMMs-Lab/lmms-eval",
+          "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2022#issuecomment-8119319797",
+          "timestamp": "2026-12-27T11:34:16Z"
         },
         {
-          "member": "Lucas Maes",
-          "type": "PullRequestEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "Opened PR #25 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-19T00:18:43Z"
+          "member": "Brian Li",
+          "type": "IssueCommentEvent",
+          "repo": "EvolvingLMMs-Lab/lmms-eval",
+          "description": "Commented on issue #1936 in EvolvingLMMs-Lab/lmms-eval",
+          "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1936#issuecomment-8119319549",
+          "timestamp": "2026-12-27T11:34:15Z"
         },
         {
-          "member": "Lucas Maes",
+          "member": "Brian Li",
+          "type": "IssueCommentEvent",
+          "repo": "EvolvingLMMs-Lab/lmms-eval",
+          "description": "Commented on issue #1994 in EvolvingLMMs-Lab/lmms-eval",
+          "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1994#issuecomment-8119319321",
+          "timestamp": "2026-12-27T11:34:15Z"
+        },
+        {
+          "member": "Brian Li",
+          "type": "IssueCommentEvent",
+          "repo": "EvolvingLMMs-Lab/lmms-eval",
+          "description": "Commented on issue #1992 in EvolvingLMMs-Lab/lmms-eval",
+          "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1992#issuecomment-8119319095",
+          "timestamp": "2026-12-27T11:34:14Z"
+        },
+        {
+          "member": "Brian Li",
+          "type": "IssueCommentEvent",
+          "repo": "EvolvingLMMs-Lab/lmms-eval",
+          "description": "Commented on issue #1956 in EvolvingLMMs-Lab/lmms-eval",
+          "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1956#issuecomment-8119318810",
+          "timestamp": "2026-12-27T11:34:13Z"
+        },
+        {
+          "member": "Brian Li",
+          "type": "IssueCommentEvent",
+          "repo": "EvolvingLMMs-Lab/lmms-eval",
+          "description": "Commented on issue #1955 in EvolvingLMMs-Lab/lmms-eval",
+          "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/1955#issuecomment-8119318569",
+          "timestamp": "2026-12-27T11:34:12Z"
+        },
+        {
+          "member": "Brian Li",
+          "type": "PullRequestEvent",
+          "repo": "EvolvingLMMs-Lab/lmms-eval",
+          "description": "Opened PR #2045 in EvolvingLMMs-Lab/lmms-eval",
+          "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
+          "timestamp": "2026-12-27T11:32:35Z"
+        },
+        {
+          "member": "Basile Terver",
+          "type": "PullRequestEvent",
+          "repo": "7Romain7/H-JEPA",
+          "description": "Opened PR #6 in 7Romain7/H-JEPA",
+          "url": "https://github.com/7Romain7/H-JEPA",
+          "timestamp": "2026-12-26T20:23:50Z"
+        },
+        {
+          "member": "Basile Terver",
           "type": "CreateEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "Created branch chore/release-v0.1.9 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack",
-          "timestamp": "2026-12-19T00:18:34Z"
+          "repo": "7Romain7/H-JEPA",
+          "description": "Created branch feat/policy-warm-cem-and-imagination-gap in 7Romain7/H-JEPA",
+          "url": "https://github.com/7Romain7/H-JEPA",
+          "timestamp": "2026-12-26T20:23:29Z"
         },
         {
-          "member": "Lucas Maes",
-          "type": "IssueCommentEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "Commented on issue #24 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack/pull/24#issuecomment-7856360280",
-          "timestamp": "2026-12-18T23:32:53Z"
-        },
-        {
-          "member": "Lucas Maes",
-          "type": "IssueCommentEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "Commented on issue #23 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack/pull/23#issuecomment-7856359974",
-          "timestamp": "2026-12-18T23:32:52Z"
-        },
-        {
-          "member": "Lucas Maes",
-          "type": "IssueCommentEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "Commented on issue #22 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack/pull/22#issuecomment-7856359667",
-          "timestamp": "2026-12-18T23:32:51Z"
-        },
-        {
-          "member": "Lucas Maes",
-          "type": "IssueCommentEvent",
-          "repo": "lucas-maes/tinytrack",
-          "description": "Commented on issue #21 in lucas-maes/tinytrack",
-          "url": "https://github.com/lucas-maes/tinytrack/pull/21#issuecomment-7856359289",
-          "timestamp": "2026-12-18T23:32:50Z"
-        },
-        {
-          "member": "Rohit Girdhar",
+          "member": "Basile Terver",
           "type": "PullRequestEvent",
-          "repo": "rohitgirdhar/obsidian-worktree-switcher",
-          "description": "merged PR #6 in rohitgirdhar/obsidian-worktree-switcher",
-          "url": "https://github.com/rohitgirdhar/obsidian-worktree-switcher",
-          "timestamp": "2026-12-16T03:51:19Z"
-        },
-        {
-          "member": "Rohit Girdhar",
-          "type": "PullRequestEvent",
-          "repo": "rohitgirdhar/obsidian-worktree-switcher",
-          "description": "Opened PR #6 in rohitgirdhar/obsidian-worktree-switcher",
-          "url": "https://github.com/rohitgirdhar/obsidian-worktree-switcher",
-          "timestamp": "2026-12-16T03:38:47Z"
-        },
-        {
-          "member": "Xinyi Wan",
-          "type": "PullRequestEvent",
-          "repo": "mlsys-io/hello-mlsys-agent",
-          "description": "merged PR #14 in mlsys-io/hello-mlsys-agent",
-          "url": "https://github.com/mlsys-io/hello-mlsys-agent",
-          "timestamp": "2026-12-15T13:20:55Z"
+          "repo": "7Romain7/H-JEPA",
+          "description": "Opened PR #5 in 7Romain7/H-JEPA",
+          "url": "https://github.com/7Romain7/H-JEPA",
+          "timestamp": "2026-12-26T20:23:29Z"
         }
       ]
     },
@@ -283,13 +250,16 @@
       "f303d825-d788-450a-9d08-5026a2c9f9bb"
     ],
     "publicationKeys": [
+      "0a18a9a0f825d32068b2408c2939236e3ea44dcc",
+      "fe82ce1b6f92842b1c4580d7f6617a29e7a68ee1",
       "460521ea943c2b06df093334b68421b84147f6cc",
+      "e5d24733eae7882ef97ca848a4d0ca7ae69e54f9",
       "2e6692a17a86901bee48a7f05f2d8130425fdda9",
       "829a0e7881d70fe7937956e162bad4e9363e4bca",
       "e950c9b9bcc4b4c03893f5b24cb7fcc42f2ecd5e",
       "d2138863ed0e8597a5d8a5a909928aa54afc77ef",
-      "2e98d389ed10dbc0f2de9fce99869482d916c275",
       "8b8d8bf351d76d177ebc999cb7c134fa89c2d3fc",
+      "2e98d389ed10dbc0f2de9fce99869482d916c275",
       "9286f57710abc6ee0187251e8be5fb96c3db614d",
       "9e696b9dc332a5b894cfffe5e13a821e9f555903",
       "e7646524df3e7e81af684c20035901daf1e99ecf",
@@ -317,19 +287,19 @@
       "afccda846d7dbe8f1ba666043ef30586ace10557",
       "e4262d7dfe590316c0ea9d45ead9998e20170f1e",
       "8451a69b7ff0c82cbc575bc86ce46f8af29d9fc6",
-      "58f8d85aa1d5eb1272c795523a70273c0f8f6dad",
       "31418efab6a8d389afed475d40b5618945c2853b",
+      "58f8d85aa1d5eb1272c795523a70273c0f8f6dad",
       "aaf2ecd57c0d1c99b70898ae05032dd7170ecf7f",
       "8b39cf2adfbecf073108ad70a67b45c0fd6bef67",
       "1b793cc81165f84d9b3fdd10b43451761b12170f",
       "dd2746b870572a22c58e66b9c34606ee09c4d318",
-      "a62cfdeb7698a1294c4f8a11683634b2bb6d6801",
       "1db373b4b04de2a05cd8c1d942bd582e8ff22536",
+      "a62cfdeb7698a1294c4f8a11683634b2bb6d6801",
       "cede64a707325324571bf783bbb20e45002c1bcb",
       "ea3e758eab2563e271e030baefaa82286f4f4823",
-      "59a8c68415fffc8cf2413bd4bbcfe55965bd4754",
       "0bf685cfce5a3c92ae7d09d693f4c2791537af8d",
       "1cb318e4eee78c97d5ba10401b47f2d1ebc361ee",
+      "59a8c68415fffc8cf2413bd4bbcfe55965bd4754",
       "bf754770b2b52431faf2967aa9bfd6d51d349f8f",
       "5440bb525805c49a2263fcc87484037819db50a4",
       "70d193672e658d3210942c731168b435786a521a",
@@ -389,8 +359,8 @@
       "ad608208f8faf24d2834217b026c7b8b82e46575",
       "7f012be3704ebd1ffaa7571f179368a7db8703f7",
       "e075577f6009b707439792696fd4f6a7ddc39145",
-      "0b1fcfc3cf056b07c8860b5878cad1c06639d373",
       "a410289d9adea1f9047373cd7d924daaf63a575d",
+      "0b1fcfc3cf056b07c8860b5878cad1c06639d373",
       "220a20b046af83f448b405111d76c45168ae2421",
       "04eec95aa8c9e20b1ae70e9687789a11fa70e4b8",
       "8f486c09cffd1d848db6da66591c430d683dae0f",
@@ -416,31 +386,31 @@
       "bed6ecff103c1a6f3a516d9b9d4847be8aff5294",
       "952a89a0add88d80674c0554aa116a83d82763df",
       "ca524f499028275f21776ea4b1fd41fd2ff7844b",
-      "81bd51aa553cdf24a4e5713a3d4562d310aa9ed3",
       "6547a3550964ce49ee9d57c995959a7743f3fa03",
       "3f633672ef74063e9c894659dca604c79434b3b1",
+      "81bd51aa553cdf24a4e5713a3d4562d310aa9ed3",
       "7e65d820f13cf94be083495fd2c433c0886f5a9b",
       "0571686b5b6a838759a3219cd8e8684a1992c0aa",
       "6209c4ab686552f9d644f56ff962018a67978e27",
       "c360c01140ed8e52983e314c7605a175403abcf5",
-      "9ddc2b3cc7e2a165ada3ea880da3b7936c498122",
       "307fd51e30ef676c96a065122e2a4fb8696cc3f8",
+      "9ddc2b3cc7e2a165ada3ea880da3b7936c498122",
       "9d317102e82a43db4c461976c4ec914a1e423e90",
       "0b457a087fa7c01f37de67065be19f3aa8583aa8",
       "f7cecd115a162e8b0324b3a70c61a0887e2c6192",
       "b8ed5bdadb1cd0fa2ccb329c135d5e57c3742de0",
       "711d95689035c3d9b2a8436878590047a91d5e87",
       "ab95885caa31c40779131ec9c6fd3da49f901629",
-      "28d1612b26e5e24af2647988e024fe3fb16420a4",
+      "f44f9746582f1dbe97d7832aa7a1dc545a8c7e7a",
       "50509dcc04f3972ba0e10f4fe635aa92cbfac9fc",
       "35fc38884dacfaf54e87d739fdb4104bc49b63e5",
       "d2be98c6a481205ed1958a5b7b10d98cbb528a12",
-      "6f9e6a47b8c2a65d3fa758bb4062f096b4afd34d",
       "8e8195f6706bc07c7fdf0707df640caee5b35079",
+      "6f9e6a47b8c2a65d3fa758bb4062f096b4afd34d",
       "088a45338d45f05f6a7460fb152615fb96150f6e",
       "ff6752c7461f1a6bdeef485efa93cec0db788945",
-      "6e82aaa7a4fb2e062a2b41d447a4bf82ab08dc52",
       "ae403792b0fa5eb2cd27162567eab8e61cefdab0",
+      "6e82aaa7a4fb2e062a2b41d447a4bf82ab08dc52",
       "d8121b539e7499bc153358663d975d2b22ac66fd",
       "9ed9abb407371ff86811ec0cb97e6c6097c8f217",
       "d957fc669a5c32fb2a7f7e5f3f703a12b9040395",
@@ -483,12 +453,13 @@
       "c5c1eea3338ffaf46b548cd7e6678c2118393e47",
       "39d9c3f1cd4bd5069713e50dc7301570575fc055",
       "c70ea55cb8740b8260bca874d9f0921c6a8aa319",
-      "d06c7100edb5baaf271e7f7099dfae5a46ee178a",
-      "751ef04264d661f6a59e49f3fbd181ac46ef5eed",
-      "a990b37c970a48b71533db1f49f51310a07755cb",
-      "d1a47b22d36c1747ec88686a0301626119ec83a4",
       "235d09c83de3b9e36a5aba57e99e604e4336770a",
       "8ed00582f7a027dd5af73f01ae82ac867702673b",
+      "1eb4770c1e81317386f521961131909b6cc945cc",
+      "751ef04264d661f6a59e49f3fbd181ac46ef5eed",
+      "a990b37c970a48b71533db1f49f51310a07755cb",
+      "d06c7100edb5baaf271e7f7099dfae5a46ee178a",
+      "d1a47b22d36c1747ec88686a0301626119ec83a4",
       "42793a3ad8f3d0ec9ad613417c1e7a2ed2999ece",
       "853e540102e92f8150e14be5f7daf943f0a88194",
       "e73b7ee48a1b4375b4bb2fdaa0021df1b9c8d1a1",
@@ -518,11 +489,11 @@
       "cce911c13b5f83db5a73252f78a4f82883e1ff5a",
       "dc008a333ac4aaf69ca9715c05741de40b18630a",
       "44c733e11c1de985f9cc31102a7e3d1a284421a2",
-      "682e200b367a63eb5444d5bb1e86eb797f5215ed",
       "9102b58c727577172e6c0cf53c9b928b752a33aa",
+      "682e200b367a63eb5444d5bb1e86eb797f5215ed",
       "b938bbd97662527b2dfb8fe31f2fe352ac035429",
-      "abf495840db5406c0cc2384d64cbd30e1fa6bf9a",
       "0bcc3208ee89b533fbe7e3bbed00b6ac2ef68b09",
+      "abf495840db5406c0cc2384d64cbd30e1fa6bf9a",
       "fbdbeb7fbe626f1a65db9afd9aad311e04d23f42",
       "1089cd13b3005369a0fbac5f4b8e6269b4cfcefe",
       "9ea340b113ff0681eb9bbaa2c002f86c54c7b85e",
@@ -541,8 +512,8 @@
       "ce414ee6bb8ad8f31d3dbce1748fccecbcc7c678",
       "b3bc3238dace58739b32a17cc55ba1428c0a62a0",
       "8632eafee313aabba4705703c7e99d81bea43b4f",
-      "d7630a918b68e6281318e0106dfe7bdacdb7161c",
       "7bb70c705fe877973650929afceb3d8c0dedce74",
+      "d7630a918b68e6281318e0106dfe7bdacdb7161c",
       "a99dee9602e21a71526b9681d8dba37c55b66941",
       "6393a8e8f8ac3e85a8ea986fdf7241bcb5d5dd47",
       "62d564bc589cf6c37139144d0d6984d4aff1cc4a",
@@ -554,15 +525,15 @@
       "8b5a505643f7935d2210e95a5685062230b54f6e",
       "af548607b73fcd51683842d2fbefb3f97205e885",
       "9d18a9d397a6beabf4b09128dd382d10fc989cf3",
-      "56710b17019a0264354929f7ef94e4db83c079b9",
       "56bb50c242752d35ea0f668860410620cd2c47cf",
+      "56710b17019a0264354929f7ef94e4db83c079b9",
       "e7831297d028f75191a7d13eaae79e5579600957",
       "2d2be33626a55a25a762031f89cabb4a9a6825de",
       "f06c6995371d5490ee40b1d4226657e0834e34e6",
       "892537d8ee88fd0e46e83fc52c5c45377ec2ec92",
       "252ac5d22e720c79707506dfc21341ca6eae9ff0",
-      "b1092759de1ba84e621d9bc65b6cd61a3c4a1633",
       "7eb573a63d04cc85fa2f3b84042bb766240c7690",
+      "b1092759de1ba84e621d9bc65b6cd61a3c4a1633",
       "464065726dbe1be51b32f05b4e33f0f66de20538",
       "671752289ffefa5b84bfae014c5bf1585756c932",
       "c0c70fee50c4dc087d6e812b74b6761787b9b4d6",
@@ -576,12 +547,12 @@
       "4d44f9ce850fd1ad976af1a7cf8a4a0d80de4334",
       "8430ea2921172c7c07e5286f19ffdf4a43d1d4b0",
       "624ec6f47dc048cc406e01073c93ccf3754e47eb",
-      "74abb1a62b70e7f9019c7209ea4e65b72867a574",
       "6e31b451f0d06c59b142537626375a5579533495",
-      "b0d3b4be56a559305328e176a1ccf3ba4be56850",
+      "74abb1a62b70e7f9019c7209ea4e65b72867a574",
       "ac2d302e041b603bc972627c92e2fa8f14ba1ac3",
-      "7943ec4a67151a559b25cd34369e661c9a7924c8",
+      "b0d3b4be56a559305328e176a1ccf3ba4be56850",
       "35fdb14f2b9ef61cc6876d33ec0f4ce6c20b0dc9",
+      "7943ec4a67151a559b25cd34369e661c9a7924c8",
       "b5c4c2f88fac2ca41854bbe8ae9740b9b03a0d3a",
       "ed92a7be6b2acc36baf0ed43454a97dbade0c893",
       "dd1643f983aaa8b41a1bd41756d17c64a89a47be",
@@ -591,8 +562,8 @@
       "c4b1a89de59602a3a2728f2705be6dcd4bfaa77f",
       "48472a217174053a146b0ebd3821e71b53f05a36",
       "a59f06bdda22df7474e93428239be38f2cdaf6ac",
-      "61bfd967a6ba21e50276e52f353fa74dd68990a6",
       "3ee7b090c1371801f5e7e7480d2282c1d87b7730",
+      "61bfd967a6ba21e50276e52f353fa74dd68990a6",
       "9eb6cd5a12b37b717061f0060987492e82fecba6",
       "bb4616d5b5049aaade6b1f9a9c477086bb71c0ea",
       "f7135dca58bf8c6131ff2fbb708eac887a262640",
@@ -614,16 +585,16 @@
       "2e230519ef242e592b3c19765639008c7046424f",
       "1d2af7a1415566e6251f1270428c15e75d0096a0",
       "c2278dd1325dbe58b5f281a0244eaf7024905063",
+      "66902fbf339ca56ba96e352e95c0ecf9faa29840",
+      "1b6143c334860fe08d21d70f82c8a11a6cb7951b",
       "168eb6d00131b2b2718bbc6c227c7d40ffdfa929",
       "fb48bffe6610ad544cb713af85b1579694dc4478",
       "d75e16896cc50b720cea864d50b3173a2d053524",
       "a9fd657b71bb70da7ae918537286e2d6b234714e",
-      "1b6143c334860fe08d21d70f82c8a11a6cb7951b",
       "8400b197d2647e79b4bf8cb8d020b90f6ddf7ca1",
       "444f39b9b3414003b39ee1c6da4141aae979e3de",
       "8a6580a0d894c05075fde1dbe3e1aede23d236f9",
       "b844ca1c019300e7c432b0474a968b53adc3e1e9",
-      "66902fbf339ca56ba96e352e95c0ecf9faa29840",
       "a86fd3b9e30262095dfa4bb17c2fccbd819a9a63",
       "670ffe4312a1c683f060ea31f00952d16f80c605",
       "1c2afb17680f5c23359845a405300231121c1bc1",
@@ -632,8 +603,8 @@
       "920731b589af90a5b79236f4939ac117bbb939f2",
       "d3dd08e86a6c9a175385a3b4d282c5c754f4f51d",
       "b61163c25c99c9fb236ca9da20cbe5796f7140bb",
-      "8790e320d966e3493e5db870aa2602c3be5a2312",
       "3fb26c0cf930b04635540e4815c4b8ca0581155c",
+      "8790e320d966e3493e5db870aa2602c3be5a2312",
       "b7d6274c7126026c81a6f5babc7524fc9837e760",
       "fa271d807d020dc844d7e99e539f8b2e6745b952",
       "3c4f868142221873d41f2c4e19cb415ce033d346",
@@ -641,8 +612,8 @@
       "3637afb75e5b83803aff08a3ffdd35b02fa93775",
       "4da96a97a09dab8181c90a3cb195ee0ccb7e8601",
       "1c6ec21869e57a3756453b9d8c3e61e79c12c69f",
-      "f2ade71bf8cfdef0ac82d50ad9e99b6bb8aa076a",
       "5b5601a55d0acb6a341149c22db982412082608c",
+      "f2ade71bf8cfdef0ac82d50ad9e99b6bb8aa076a",
       "727262167f8fc61cce09f3a3ec602b0426e7db4d",
       "dc2108f1fc59c51179a5aaa11a826437a8214f5c",
       "f7749635a5fc0492ef4705bee963ffa887bb2865",
@@ -658,8 +629,8 @@
       "a188930cfa21cb8c780ddaeccc219b07caeb5016",
       "8f77307a394f006633c27cca56a345c0879eb67c",
       "4c01dfec69f5d55daae00b668665e94eb9da7f39",
-      "c0875f62cf69911fc9599c5d0f96df0972d489d9",
       "2accffa2c7073b1a513f97da7c58a2ef1d7c0ec6",
+      "c0875f62cf69911fc9599c5d0f96df0972d489d9",
       "83202a222542ec0ad3f33141acb831e3be25470d",
       "672ad7c1bd1a6e4e47e4748b878a448225f07a10",
       "e34868427f607bd35f11576963c36b95673e5a75",
@@ -688,8 +659,8 @@
       "3af8e9671eafa1d86ef914ff30f14a1e4d96e1d4",
       "4caefad1404f5a4ec155db3799fabdf97005b93c",
       "fa1e3a5c9f6e269d2a1ddbfe768a85b19ad94cf8",
-      "47bb105aeade86fd82ae22573cb77709d42760a9",
       "2f5b235bc24565358fcee6c32b1a16e12f5548aa",
+      "47bb105aeade86fd82ae22573cb77709d42760a9",
       "7e88160ab2b3c9224ce0b9a66bec1740728984bf",
       "1e672bf4d38a93c4c140ee208216425444368fa6",
       "fc9994f5d0b966b16cbe61e6393b9f8be65bc416",
@@ -718,8 +689,8 @@
       "a281094d05e96b7cca044fdd87ff7c3c65649e20",
       "6ffe9688e4c3ff3f4c254417b32274d9f90bde68",
       "132dadc4c62c74a7174aa21ccaaa0fc2d7d92fc0",
-      "eec3a05bc647552e85e8eccc4421d90e0b337b8b",
       "1a735015a1f7ef4f2ba2273ce5fcaaacfa9d1ea2",
+      "eec3a05bc647552e85e8eccc4421d90e0b337b8b",
       "7143623c7f1886ba67cc71692cc963741306ae4f",
       "c429eae166a6874ca5801d84a0eb5a51fd6f1e72",
       "5c112d7afee764a1466755417aa02e11bbec7c9c",
@@ -732,11 +703,11 @@
       "5dc01119b2e4911b0c1ae61233e36efe78588aed",
       "cbec8bf16a459b0ae38856f604a6a14cd1343477",
       "82a9b8984e26fdf234431459bdb445fbcfc3cb76",
+      "81c03a26af98522bacd6cf566807fc08d596dada",
       "b555fbe8d4e30fc1312c615ab7dfe6ac030dbcff",
       "811b2a0677fda94ec1bf655ff9d3958d62474139",
       "a24d6ccacda9b9dd62c66eb81cac000eae32dda2",
       "aaaf02c44c94309ec476fc7d3df6b8acf6b7bb10",
-      "81c03a26af98522bacd6cf566807fc08d596dada",
       "70e96aa193f6d11661ddae6c3f8350831bd5965b",
       "d2b6db657204b8505ee6c7cf4833cb7811b6f162",
       "8a9b4df61a3099b33417d05fe37bba32def45b9a",
@@ -844,8 +815,8 @@
       "6153e4a228e3aa353cc970a1d01872d030a04297",
       "e979dd7efc96d742cb8a0adfe17bc4acc9f7201b",
       "d0ed8be702a3a10a91ea3661859ec6f1d5b26cd5",
-      "0c00e81e73bdcfcad82ff3a11e66b48b5012e0f8",
       "4fca50ab80e278f7210b632e501e3616dd3eb2a1",
+      "0c00e81e73bdcfcad82ff3a11e66b48b5012e0f8",
       "cbaeb612e208eac2723f6d7a3e7f66350c10c801",
       "bb775023683e0909a47f680850bb04a8cabf962f",
       "e17d250eca28e6256a8f3b07442eb2b5ed3cabac",
@@ -1113,26 +1084,25 @@
       "018b51aa7821c2ac441f2abe1e70277ea31dca69",
       "1ce617b8736ad7f0097ef9798cba43e66feb8d0b",
       "d9a1b72040702b03083df8f2c43af2da52272c81",
-      "5d9262570e5c805b37304802f623c3d99cb83fca",
       "4b61039f3f336fe631b67d0010d5696388d877c3",
       "34642631a6ef8130b98ce73e61298bb9c89b0c71",
       "43a6503308bc5c7156596c0246da39394b2eceb4",
+      "7251e6d031e44aa932256e3a3a096f1e3202ca64",
+      "28dc53e76ede84d5c108752341c72519ef705405",
+      "7315ecd4d32bfce02c0c911550a1a59ebbfeb202",
+      "be2bd2ca84460ab58c5563789b8cd482e977ee76",
       "6b2f415b612c59f4f1eed6445806aa6f5874137a",
       "8da0a421f8f7b3a6cff6d691a7f9f38dc25218eb",
       "cfee1826dd4743eab44c6e27a0cc5970effa4d80",
-      "be2bd2ca84460ab58c5563789b8cd482e977ee76",
       "4e45ac10580841b22471dd37d45f478fdaa1efa0",
       "e737e82510e722a85551ea071e7c1631a6d280b8",
       "a91c6ad6d97d958cc0bccc11a4e02cf272cab25d",
       "470359a9416926371a7d1a104ca84e6eeef35def",
       "e6a7d7c83ca792aad31b43ffc216d07a748041fb",
       "559708856adda90d9946716ca4ea8573b8cd4cb6",
-      "7251e6d031e44aa932256e3a3a096f1e3202ca64",
       "8cb7405a75657fa6f5774066bcb1c76b436e0e59",
-      "28dc53e76ede84d5c108752341c72519ef705405",
       "f7b9d5e3b398eb46088d5b49462f4d1b85c75c00",
       "8a289c7171c78422726186339f1dd35726bfe3cc",
-      "7315ecd4d32bfce02c0c911550a1a59ebbfeb202",
       "6f77dd79bbe56019aaabfc3619bb1a34bb0f8abd"
     ],
     "capital": 12449.43,
@@ -1145,66 +1115,72 @@
     "dessinKeys": []
   },
   "status": "ok",
-  "headline": "LeCun's PALM paper makes the planner — not the model — the centre of gravity for world-model research",
-  "stateOfPlay": "The most consequential signal from AMI this week is a single authorship: Yann LeCun is listed on a new technical paper, PALM, that proposes a fundamentally different way to plan inside learned latent spaces. That paper, combined with sustained engineering activity on a trajectory-tracking utility and a quiet but telling new financial-controller hire, sketches a lab that is simultaneously deepening its core research thesis, building the scaffolding to run experiments at scale, and quietly preparing for a more complex organisational phase. The week is research-led and internally focused — no news coverage, no social posts, no IP filings — which is itself a signal of where AMI is in its cycle.",
+  "headline": "JEPA world models move from theory to control pipeline as the team works through the holiday week",
+  "stateOfPlay": "In a quiet pre-Christmas stretch with no external news, no new hires, and no social activity, AMI's research output and GitHub commits carry all the signal. Two papers and a cluster of commits converge on the same question: how do JEPA-style world models actually get used for planning and control, not just trained? That is the week's throughline — a shift from architecture research toward the engineering of usable JEPA pipelines. The holiday slowdown has not stopped a handful of members from pushing code and preprints, and what they are working on tells us more about AMI's near-term priorities than any press release would.",
   "threads": [
     {
-      "title": "PALM reframes world-model planning as an optimisation problem in its own right",
+      "title": "Post-training JEPA world models is the problem AMI is now actively solving",
       "category": "research",
-      "narrative": "The paper 'Multiple Shooting for Gradient-Based Planning with World Models', dated 17 December and carrying LeCun as author, proposes PALM — a planner that treats latent states as explicit optimisation variables rather than merely reading them off a forward rollout. The motivation is precise: standard single-shooting planners unroll a learned dynamics model from start to finish, so gradient errors compound along the entire trajectory and the planner inherits all of the model's accumulated inaccuracies. PALM breaks the trajectory into segments and enforces consistency between them through an augmented Lagrangian, borrowing a classical numerical technique (multiple shooting) and adapting it to learned latent spaces.\n\nWhat this reveals about AMI's direction is worth stating carefully. The lab is not simply training better world models; it is arguing that the architecture of the planner matters as much as the architecture of the model. That is a meaningful theoretical stake: it implies that progress on autonomous agents does not reduce entirely to scaling richer representations, but requires getting the inference-time optimisation right. For a lab associated with JEPA-style self-supervised learning — where the model learns predictive structure in latent space — investing in a planner that can exploit that latent structure more faithfully is a natural next step. The paper has zero citations yet, so it is brand-new, but its existence at this moment signals that world-model planning is an active research front at AMI, not just a talking point.",
+      "narrative": "The most telling paper of the week is Lucas Maes's \"Post-training World Models for Control,\" posted December 17th. Its premise is a pointed diagnosis: JEPA world models are trained to predict latent dynamics but are never optimised for the downstream task they are supposed to serve — planning. The paper proposes a two-stage fix: learn dynamics from offline data with a standard JEPA objective, then post-train specifically for planning performance using zeroth-order optimisation. The framing is significant. It implicitly concedes that the original JEPA training recipe leaves a gap between representation learning and usable control, and it offers a systematic way to close that gap without hand-engineering auxiliary losses or bespoke planners.\n\nThis is not an isolated theoretical contribution. Basile Terver spent the Christmas weekend pushing branches and pull requests into the H-JEPA repository, including one explicitly named `feat/policy-warm-cem-and-imagination-gap`. The branch name alone is analytically rich: CEM (cross-entropy method) is a zeroth-order planner of the kind Maes's paper advocates, and \"imagination gap\" maps directly onto the problem the paper identifies — the divergence between the world model's simulated rollouts and actual environment dynamics. Code and paper are pointing at exactly the same bottleneck, which suggests this is live research infrastructure rather than a one-off preprint.",
       "evidence": [
         {
-          "label": "PALM paper on Semantic Scholar",
-          "url": "https://www.semanticscholar.org/paper/460521ea943c2b06df093334b68421b84147f6cc"
+          "label": "Post-training World Models for Control (Maes, arXiv)",
+          "url": "https://doi.org/10.48550/arxiv.2612.29520"
+        },
+        {
+          "label": "H-JEPA repo — imagination-gap branch (Terver)",
+          "url": "https://github.com/7Romain7/H-JEPA"
         }
       ]
     },
     {
-      "title": "Lucas Maes's tinytrack release points to experiment-infrastructure maturity",
+      "title": "Brian Li's sustained push on multimodal evaluation suggests a benchmarking role AMI is quietly claiming",
       "category": "research",
-      "narrative": "Lucas Maes generated the highest individual GitHub activity this week — 15 events, all concentrated on the `lucas-maes/tinytrack` repository — culminating in the creation of a release branch for v0.1.9 and the merge of PR #25. Tinytrack is a lightweight experiment-tracking utility, the kind of internal tooling that becomes critical when a team runs many training or planning experiments simultaneously.\n\nThe versioned release cadence (v0.1.9 implies a sustained series of prior iterations) suggests this is not a weekend project but a tool the team actively depends on. That Maes is investing in a minor-version release at year-end — reviewing multiple open PRs on the same day before cutting the branch — points to a team that is running enough parallel experiments to justify maintaining its own tracking infrastructure. Read alongside the PALM paper, this is consistent with a lab that is iterating on planning algorithms and needs reliable tooling to compare runs. It is unglamorous work, but its discipline is a marker of operational seriousness.",
+      "narrative": "Brian Li generated 14 GitHub events this week, nearly all concentrated in a single burst on December 27th inside the `EvolvingLMMs-Lab/lmms-eval` repository — a widely used evaluation harness for large multimodal models. He opened a new pull request (#2045) and left review comments across at least six other open PRs. This is not casual open-source participation; the volume and simultaneity suggest he is a maintainer or close contributor processing a backlog of community contributions before the year closes.\n\nThe implication for AMI is structural rather than just technical. Sustained investment in a multimodal evaluation framework means the team is building or maintaining the infrastructure to benchmark vision-language models at scale. That aligns with AMI's known interest in perception and world modelling but adds a benchmarking dimension — the ability to evaluate multimodal behaviour rigorously is a prerequisite for the kind of iterative improvement cycle that JEPA-style learning demands. It is worth watching whether this external repo activity is preparatory to a model release that would need exactly this kind of evaluation scaffold.",
       "evidence": [
         {
-          "label": "tinytrack repo",
-          "url": "https://github.com/lucas-maes/tinytrack"
+          "label": "Brian Li PR #2045 in lmms-eval",
+          "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval"
+        },
+        {
+          "label": "Brian Li issue comment, Dec 27",
+          "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval/pull/2022#issuecomment-8119319797"
         }
       ]
     },
     {
-      "title": "A Group Financial Controller hire signals growing organisational complexity",
-      "category": "hiring",
-      "narrative": "The sole new job posting this week is a Group Financial Controller, listed under General and Administration in Paris. The title is specific: 'Group' implies multi-entity or multi-jurisdiction financial oversight, not just month-end bookkeeping for a single French SAS. At AMI's current disclosed capital of €12,449, this is not a headline financial figure — but the need for group-level financial control suggests the corporate structure is becoming more complex, possibly through subsidiaries, international entities, or funding arrangements that require consolidated reporting.\n\nAMI already has three open G&A roles out of ten total, a proportion (30 %) that is high for a lab at this stage and suggests the administrative backbone is being built out deliberately. This hire does not point to an imminent funding announcement on its own, but it is consistent with the kind of financial infrastructure a company puts in place ahead of, or immediately after, a significant capital event. It is worth watching alongside any future corporate filing changes.",
+      "title": "Formal verification for LLM code generation hints at a reliability agenda beyond core world-model work",
+      "category": "research",
+      "narrative": "Xinyi Wan's SREORG paper, posted December 22nd, sits at some remove from AMI's headline JEPA agenda but is not noise. The work addresses a concrete failure mode in LLM-assisted code generation: when language models produce formal specifications at scale, those specifications tend to be redundant, inconsistent, and structurally disordered, undermining the correctness guarantees that formal verification is supposed to provide. SREORG applies lattice theory to reorganise Hoare-style specifications — ordering them by logical refinement, pruning redundancy, and identifying proof reuse opportunities.\n\nThe connection to AMI's broader direction is inferential but plausible. If the lab is building AI systems that generate and verify code as part of an agentic pipeline, the reliability of the specification layer matters enormously. SREORG tackles precisely the step where LLM-generated specs fail before they even reach a verifier. Whether this represents a planned capability AMI intends to integrate or an independent research thread is unclear from the available evidence, but it signals that at least one researcher is investing in the formal correctness infrastructure that trustworthy agentic AI will eventually require.",
       "evidence": [
         {
-          "label": "Group Financial Controller posting",
-          "url": "https://jobs.ashbyhq.com/ami/f303d825-d788-450a-9d08-5026a2c9f9bb"
+          "label": "SREORG preprint (Wan, arXiv)",
+          "url": "https://doi.org/10.48550/arxiv.2612.36505"
         }
       ]
     }
   ],
   "signals": [
     {
-      "text": "Tengyu Ma's RSI-Exam 1.0 benchmark (8 citations already) evaluates whether LLM agents can recursively self-improve on research tasks — a methodologically distinct thread from AMI's world-model agenda, suggesting the team's research portfolio is broader than the JEPA narrative alone.",
+      "text": "Bowen Shi's TFM-as-Policy paper proposes using frozen tabular foundation models as fast System 1 actors via in-context learning — a lightweight alternative to LLM-as-policy approaches. The framing explicitly references the System 1/System 2 architecture that Yann LeCun has long advocated, suggesting the idea is not incidental to AMI's research culture.",
       "category": "research",
-      "url": "https://www.semanticscholar.org/paper/e950c9b9bcc4b4c03893f5b24cb7fcc42f2ecd5e",
-      "linkLabel": "RSI-Exam 1.0 paper"
+      "url": "https://doi.org/10.48550/arxiv.2612.21758",
+      "linkLabel": "TFM-as-Policy preprint"
     },
     {
-      "text": "Xinyi Wan's merge into `mlsys-io/hello-mlsys-agent` hints at continued engagement with ML-systems agent infrastructure — consistent with the systems verification work (RCU in Asterinas) also attributed to Wan this week.",
-      "category": "research",
-      "url": "https://github.com/mlsys-io/hello-mlsys-agent",
-      "linkLabel": "hello-mlsys-agent repo"
+      "text": "Rohit Girdhar was the second most active GitHub contributor this week with 15 events, though the specific repositories involved are not identified in the available data. His sustained activity during the holiday period points to ongoing project work, likely in video or embodied perception given his research background.",
+      "category": "research"
     }
   ],
-  "whatToWatch": "The PALM paper is the most concrete theoretical contribution AMI has surfaced in recent weeks, and its reception — citations, follow-on discussion, any accompanying code release — will indicate how seriously the broader planning and robotics community takes AMI's inference-time angle on world models. The Group Financial Controller hire, meanwhile, is a leading indicator: if a funding round or structural change is approaching, the corporate filings and capital figure are the places to watch first.",
+  "whatToWatch": "The convergence of Maes's post-training recipe and Terver's H-JEPA commits around the planning gap suggests a concrete system is being assembled — watch for a more complete H-JEPA release or an extended paper with experimental results in January. Brian Li's intensive work on lmms-eval could be preparatory to a multimodal model evaluation or release, so any new AMI model announcement would likely arrive with this benchmarking infrastructure already in place.",
   "whatToWatchLinks": [
     {
-      "url": "https://www.semanticscholar.org/paper/460521ea943c2b06df093334b68421b84147f6cc",
-      "linkLabel": "PALM paper"
+      "url": "https://github.com/7Romain7/H-JEPA",
+      "linkLabel": "H-JEPA repository"
     },
     {
-      "url": "https://jobs.ashbyhq.com/ami/f303d825-d788-450a-9d08-5026a2c9f9bb",
-      "linkLabel": "Financial Controller role"
+      "url": "https://doi.org/10.48550/arxiv.2612.29520",
+      "linkLabel": "Post-training World Models paper"
     }
   ]
 }
