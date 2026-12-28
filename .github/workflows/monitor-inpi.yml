@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "0 10 * * 6"   # Every Saturday at 10:00 UTC (INPI updates Fridays)
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test only: search INPI and print results, without opening issues or saving"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -25,9 +30,11 @@ jobs:
           INPI_PASSWORD: ${{ secrets.INPI_PASSWORD }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}
+          INPI_DRY_RUN: ${{ inputs.dry_run }}
         run: node scripts/monitor-inpi.js
 
       - name: Commit updated INPI state
+        if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "ami-inpi-bot"
           git config user.email "bot@ami-labs.vercel.app"

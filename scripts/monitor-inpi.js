@@ -13,7 +13,10 @@
  * Auth flow (cookie-based XSRF):
  *   1. GET login page → extract XSRF-TOKEN cookie
  *   2. POST /auth/login with X-XSRF-TOKEN header + credentials
- *   3. Use returned cookies for subsequent search requests
+ *   3. Use returned cookies (and access token) for subsequent search requests
+ *
+ * Optional: INPI_DRY_RUN=1 searches and prints what it finds, without opening
+ * GitHub Issues or writing data/inpi.json.
  */
 
 const fs = require("fs");
@@ -110,19 +113,54 @@ async function authenticate(username, password) {
 
   // Merge any new cookies from the login response
   const loginCookies = { ...cookies, ...parseCookies(loginRes) };
+  let token = loginCookies.access_token ?? null;
+  try {
+    token = JSON.parse(loginRes.body).access_token ?? token;
+  } catch {
+    // The token may only be sent as a cookie.
+  }
   console.log("[inpi] Authenticated successfully.");
-  return loginCookies;
+  return { cookies: loginCookies, token };
 }
 
 // ── Search ────────────────────────────────────────────────────────────────────
 
-// DIFFUSION already ends in `/api`, so the domain hangs directly off it. Appending
-// another `/api` produced `/api/api/<domain>/search`, which the gateway 404s.
+// Each INPI database has its own name for the company-number (SIREN) field.
+// Queries are written [FIELD=value]; "OU" means OR.
+const DOMAINS = {
+  marques: {
+    collections: ["FR", "EU", "WO"],
+    query: `[ApplicantIdentifier=${SIREN}]`,
+    fields: ["ApplicationNumber", "Mark", "MarkCurrentStatusCode", "DEPOSANT", "ClassNumber", "ApplicationDate", "ukey"],
+  },
+  brevets: {
+    collections: ["FR", "EP"],
+    query: `[(DESI OU TISI)=${SIREN}]`, // applicant or current owner
+  },
+  modeles: {
+    collections: ["FR", "WO"],
+    query: `[ApplicantIdentifier=${SIREN}]`,
+  },
+};
+const PAGE_SIZE = 50;
+
+// DIFFUSION already ends in `/api`, so the domain hangs directly off it.
 const searchPath = (domain) => `${DIFFUSION}/${domain}/search`;
 
-async function search(domain, query, cookies) {
-  // domain: "marques" | "brevets" | "dm"
-  const payload = JSON.stringify({ query, rang: 1, nombre: 50 });
+/** INPI errors embed a long Java stack trace; keep only the readable part. */
+function errorMessage(body) {
+  try {
+    const e = JSON.parse(body);
+    return e.detail ?? e.message ?? e.title ?? body.slice(0, 200);
+  } catch {
+    return body.slice(0, 200);
+  }
+}
+
+/** Fetch one page: { count, results }. Throws on anything but a well-formed answer. */
+async function searchPage(domain, position, session) {
+  const { collections, query, fields } = DOMAINS[domain];
+  const payload = JSON.stringify({ collections, query, position, size: PAGE_SIZE, ...(fields && { fields }) });
   const res = await requestWithRetry({
     hostname: BASE,
     path: searchPath(domain),
@@ -130,68 +168,119 @@ async function search(domain, query, cookies) {
     headers: {
       "Content-Type": "application/json",
       "Accept": "application/json",
-      "X-XSRF-TOKEN": cookies["XSRF-TOKEN"] ?? "",
-      "Cookie": cookieHeader(cookies),
+      ...(session.token && { "Authorization": `Bearer ${session.token}` }),
+      "X-XSRF-TOKEN": session.cookies["XSRF-TOKEN"] ?? "",
+      "Cookie": cookieHeader(session.cookies),
       "User-Agent": "ami-inpi-monitor",
       "Content-Length": Buffer.byteLength(payload),
     },
   }, payload);
 
-  if (res.status === 204 || res.body.trim() === "") return [];
   // Throw rather than return []: an unreachable API is not the same as "no filings",
   // and silently conflating them is what let a 404 on every search sit unnoticed.
-  if (res.status >= 400) {
-    throw new Error(
-      `${domain} search failed (HTTP ${res.status}) at ${searchPath(domain)}: ${res.body.slice(0, 200)}`
-    );
+  if (res.status !== 200) {
+    throw new Error(`${domain} search failed (HTTP ${res.status}) at ${searchPath(domain)}: ${errorMessage(res.body)}`);
   }
+  return parsePage(domain, res.body);
+}
 
+function parsePage(domain, body) {
+  let data;
   try {
-    const data = JSON.parse(res.body);
-    // The API returns either { results: [...] } or a top-level array
-    return Array.isArray(data) ? data : (data.results ?? data.items ?? data[domain] ?? []);
+    data = JSON.parse(body);
   } catch {
-    throw new Error(`Could not parse ${domain} response: ${res.body.slice(0, 100)}`);
+    throw new Error(`Could not parse ${domain} response: ${body.slice(0, 100)}`);
+  }
+  const count = Number(data?.metadata?.count ?? NaN);
+  if (!Number.isFinite(count) || !Array.isArray(data.results)) {
+    throw new Error(`Unexpected ${domain} response format: ${body.slice(0, 200)}`);
+  }
+  return { count, results: data.results };
+}
+
+async function search(domain, session) {
+  const all = [];
+  for (;;) {
+    const { count, results } = await searchPage(domain, all.length, session);
+    all.push(...results);
+    if (all.length >= count) return all;
+    if (results.length === 0) throw new Error(`${domain} search returned ${all.length} of ${count} results`);
   }
 }
 
 // ── Field extractors ──────────────────────────────────────────────────────────
 
+/** Strip the XML fragments and entities INPI leaves inside some values. */
+function clean(value) {
+  return String(value)
+    .replace(/<\/country>\s*<doc-number>/g, "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/** Results carry [{ name, value } | { name, values }]; turn that into name → [strings]. */
+function readFields(item) {
+  const map = {};
+  for (const f of item.fields ?? []) {
+    if (f.name in map) continue;
+    const values = (f.values ?? [f.value]).filter((v) => v !== null && v !== undefined).map(clean).filter(Boolean);
+    if (values.length) map[f.name] = values;
+  }
+  return map;
+}
+
+/** YYYYMMDD → YYYY-MM-DD; anything else is left alone. */
+function isoDate(value) {
+  const m = /^(\d{4})(\d{2})(\d{2})$/.exec(value ?? "");
+  return m ? `${m[1]}-${m[2]}-${m[3]}` : value ?? null;
+}
+
+// An item we cannot identify can never be diffed, so it must not pass silently.
+function requireId(id, item) {
+  if (!id) throw new Error(`Result without an identifier: ${JSON.stringify(item).slice(0, 200)}`);
+  return id;
+}
+
 function extractMarque(item) {
+  const f = readFields(item);
+  const id = requireId(f.ApplicationNumber?.[0], item);
+  const office = { FMARK: "FR", CTMARK: "EU", TMINT: "WO" }[f.ukey?.[0]?.split("|")[0]];
   return {
-    id: item.numeroNational ?? item.id ?? null,
-    titre: item.denomination ?? item.libelle ?? item.titre ?? null,
-    dateDepot: item.dateDepot ?? null,
-    statut: item.etat ?? item.statut ?? null,
-    classes: (item.classes ?? []).map((c) => c.numero ?? c).filter(Boolean),
-    url: item.numeroNational
-      ? `https://data.inpi.fr/marques/${item.numeroNational}`
-      : null,
+    id,
+    titre: f.Mark?.[0] ?? null,
+    dateDepot: isoDate(f.ApplicationDate?.[0]),
+    statut: f.MarkCurrentStatusCode?.[0] ?? null,
+    classes: (f.ClassNumber ?? []).flatMap((c) => c.split(/[\s,;]+/)).filter(Boolean).map((c) => c.replace(/^0+(?=\d)/, "")),
+    url: office ? `https://data.inpi.fr/marques/${office}${id}` : null,
   };
 }
 
 function extractBrevet(item) {
+  const f = readFields(item);
+  const id = requireId(f.PUBN?.[0] ?? f.DEPN?.[0] ?? item.documentId, item);
   return {
-    id: item.numeroPublication ?? item.numeroDepot ?? item.id ?? null,
-    titre: item.titreInvention ?? item.titre ?? null,
-    dateDepot: item.dateDepot ?? null,
-    datePublication: item.datePublication ?? null,
-    statut: item.etat ?? item.statut ?? null,
-    url: item.numeroPublication
-      ? `https://data.inpi.fr/brevets/${item.numeroPublication}`
-      : null,
+    id,
+    titre: f.TIT?.[0] ?? null,
+    dateDepot: isoDate(f.DEPD?.[0]),
+    datePublication: isoDate(f.PUBD?.[0]),
+    statut: f.NAT?.[0] ?? null,
+    url: f.PUBN ? `https://data.inpi.fr/brevets/${encodeURIComponent(id.replace(/\s/g, ""))}` : null,
   };
 }
 
 function extractDessin(item) {
+  const f = readFields(item);
+  // One filing can hold several designs, so prefer the per-design identifier.
+  const id = requireId(item.documentId ?? f.DesignReference?.[0] ?? f.DesignApplicationNumber?.[0], item);
   return {
-    id: item.numeroDossier ?? item.id ?? null,
-    titre: item.designation ?? item.titre ?? null,
-    dateDepot: item.dateDepot ?? null,
-    statut: item.etat ?? item.statut ?? null,
-    url: item.numeroDossier
-      ? `https://data.inpi.fr/dessins_modeles/${item.numeroDossier}`
-      : null,
+    id,
+    titre: f.DesignTitle?.[0] ?? null,
+    dateDepot: isoDate(f.DesignApplicationDate?.[0]),
+    statut: null,
+    url: /^[A-Z]{2}.*-\d{3}$/.test(id) ? `https://data.inpi.fr/dessins_modeles/${encodeURIComponent(id.replace(/\//g, ""))}` : null,
   };
 }
 
@@ -240,6 +329,7 @@ function formatItems(items, labelFn) {
 async function main() {
   const username = process.env.INPI_USERNAME;
   const password = process.env.INPI_PASSWORD;
+  const dryRun = ["1", "true"].includes(process.env.INPI_DRY_RUN);
   if (!username || !password) {
     console.error("[inpi] INPI_USERNAME and INPI_PASSWORD must be set. Exiting.");
     process.exit(1);
@@ -254,17 +344,13 @@ async function main() {
   }
 
   // Authenticate
-  let cookies;
+  let session;
   try {
-    cookies = await authenticate(username, password);
+    session = await authenticate(username, password);
   } catch (err) {
     console.error("[inpi] Authentication failed:", err.message);
     process.exit(1);
   }
-
-  // Search by SIREN for all three domains
-  // The INPI query DSL: [SIREN=994675254] searches the deposant SIREN field
-  const sirenQuery = `[SIREN=${SIREN}]`;
 
   // A failed domain keeps its previous entries rather than collapsing to []. Writing
   // [] would erase known filings, and every one of them would then resurface as "new"
@@ -273,7 +359,13 @@ async function main() {
   async function searchDomain(domain, label, extract, previous) {
     console.log(`[inpi] Searching ${label}...`);
     try {
-      return (await search(domain, sirenQuery, cookies)).map(extract);
+      const found = (await search(domain, session)).map(extract);
+      // Filings do not vanish from the register: going from some to none means the
+      // query stopped matching, not that everything was withdrawn.
+      if (found.length === 0 && previous.length > 0) {
+        throw new Error(`${domain} search returned nothing, but ${previous.length} filing(s) were already known`);
+      }
+      return found;
     } catch (err) {
       console.error(`[inpi] ${err.message}`);
       failures.push(`${label}: ${err.message}`);
@@ -284,7 +376,7 @@ async function main() {
 
   const marques = await searchDomain("marques", "marques", extractMarque, prev.marques ?? []);
   const brevets = await searchDomain("brevets", "brevets", extractBrevet, prev.brevets ?? []);
-  const dessinsModeles = await searchDomain("dm", "dessins & modèles", extractDessin, prev.dessinsModeles ?? []);
+  const dessinsModeles = await searchDomain("modeles", "dessins & modèles", extractDessin, prev.dessinsModeles ?? []);
 
   const tally = `${marques.length} marques, ${brevets.length} brevets, ${dessinsModeles.length} dessins & modèles`;
   console.log(failures.length > 0
@@ -339,6 +431,13 @@ async function main() {
     });
   }
 
+  if (dryRun) {
+    console.log("[inpi] DRY RUN — no GitHub Issues opened, no state saved.");
+    console.log(JSON.stringify({ marques, brevets, dessinsModeles }, null, 2));
+    console.log(`[inpi] Would report as new: ${[...newMarques, ...newBrevets, ...newDM].map((i) => `${i.titre} (${i.id})`).join("; ") || "nothing"}`);
+    process.exit(failures.length > 0 ? 1 : 0);
+  }
+
   for (const issue of issues) {
     await postGitHubIssue(issue.title, issue.body);
   }
@@ -370,7 +469,11 @@ async function main() {
   }
 }
 
-main().catch((err) => {
-  console.error("[inpi] Unexpected error:", err);
-  process.exit(1);
-});
+if (require.main === module) {
+  main().catch((err) => {
+    console.error("[inpi] Unexpected error:", err);
+    process.exit(1);
+  });
+}
+
+module.exports = { parsePage, extractMarque, extractBrevet, extractDessin };
