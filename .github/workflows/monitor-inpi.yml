@@ -1,47 +1,18 @@
 name: Monitor INPI (AMI / PengyouCo)
-
 on:
-  schedule:
-    - cron: "0 10 * * 6"   # Every Saturday at 10:00 UTC (INPI updates Fridays)
   workflow_dispatch:
-    inputs:
-      dry_run:
-        description: "Test only: search INPI and print results, without opening issues or saving"
-        type: boolean
-        default: false
-
-permissions:
-  contents: write
-  issues: write
-
+permissions: {}
 jobs:
-  monitor:
+  check:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "20"
-
-      - name: Fetch and diff INPI filings
+      - name: Check secret formatting only (no login, no values printed)
         env:
-          INPI_USERNAME: ${{ secrets.INPI_USERNAME }}
-          INPI_PASSWORD: ${{ secrets.INPI_PASSWORD }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
-          INPI_DRY_RUN: ${{ inputs.dry_run }}
-        run: node scripts/monitor-inpi.js
-
-      - name: Commit updated INPI state
-        if: ${{ !inputs.dry_run }}
+          U: ${{ secrets.INPI_USERNAME }}
+          P: ${{ secrets.INPI_PASSWORD }}
         run: |
-          git config user.name "ami-inpi-bot"
-          git config user.email "bot@ami-labs.vercel.app"
-          git add data/inpi.json
-          if git diff --staged --quiet; then
-            echo "No changes to commit."
-          else
-            git commit -m "chore: update INPI state [$(date -u +%Y-%m-%d\ %H:%M)]"
-            git push
-          fi
+          node -e '
+          const {U="",P=""}=process.env;
+          console.log("CHECK username set:",!!U,"| looks like an email:",/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(U.trim()),"| stray whitespace:",U!==U.trim());
+          console.log("CHECK password set:",!!P,"| stray whitespace:",P!==P.trim(),"| same as username:",P===U);
+          '
