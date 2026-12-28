@@ -291,6 +291,23 @@ function newItems(prev, next, keyFn) {
   return next.filter((item) => !prevIds.has(keyFn(item)));
 }
 
+/**
+ * Known items whose status differs from last time, as { item, from, to }.
+ * An item that comes back without a status keeps its last known one, so a gap in
+ * INPI's answer neither raises an alert nor hides a later change.
+ */
+function statusChanges(prev, next) {
+  const before = new Map(prev.map((i) => [i.id, i.statut]));
+  const changes = [];
+  for (const item of next) {
+    const from = before.get(item.id);
+    if (!from) continue;
+    if (!item.statut) item.statut = from;
+    else if (item.statut !== from) changes.push({ item, from, to: item.statut });
+  }
+  return changes;
+}
+
 async function postGitHubIssue(title, body) {
   const token = process.env.GITHUB_TOKEN;
   const repo = process.env.GITHUB_REPOSITORY;
@@ -404,6 +421,19 @@ async function main() {
     });
   }
 
+  // Trademarks only: for patents INPI's search returns the document type, not a status.
+  const changedMarques = statusChanges(prev.marques ?? [], marques);
+  if (changedMarques.length > 0) {
+    const lines = formatItems(changedMarques, ({ item, from, to }) =>
+      `- **${item.titre ?? item.id}** (n° ${item.id}) : ${from} → **${to}**` +
+      (item.url ? `\n  [Voir sur Data INPI](${item.url})` : "")
+    );
+    issues.push({
+      title: `[AMI/PengyouCo] Changement de statut de marque${changedMarques.length > 1 ? "s" : ""} INPI`,
+      body: `### Changement${changedMarques.length > 1 ? "s" : ""} de statut\n\n${lines}`,
+    });
+  }
+
   if (newBrevets.length > 0) {
     const lines = formatItems(newBrevets, (b) =>
       `- **${b.titre ?? b.id}** (n° ${b.id ?? "?"})` +
@@ -435,6 +465,7 @@ async function main() {
     console.log("[inpi] DRY RUN — no GitHub Issues opened, no state saved.");
     console.log(JSON.stringify({ marques, brevets, dessinsModeles }, null, 2));
     console.log(`[inpi] Would report as new: ${[...newMarques, ...newBrevets, ...newDM].map((i) => `${i.titre} (${i.id})`).join("; ") || "nothing"}`);
+    console.log(`[inpi] Would report as status changes: ${changedMarques.map((c) => `${c.item.titre} (${c.item.id}): ${c.from} → ${c.to}`).join("; ") || "none"}`);
     process.exit(failures.length > 0 ? 1 : 0);
   }
 
@@ -443,9 +474,9 @@ async function main() {
   }
 
   if (issues.length === 0) {
-    console.log("[inpi] No new filings detected.");
+    console.log("[inpi] No new filings or status changes detected.");
   } else {
-    console.log(`[inpi] ${issues.length} new filing type(s) detected and reported.`);
+    console.log(`[inpi] ${issues.length} alert(s) detected and reported.`);
   }
 
   // Save updated state. `lastSuccessfulCheck` only advances when every domain
@@ -476,4 +507,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { parsePage, extractMarque, extractBrevet, extractDessin };
+module.exports = { parsePage, extractMarque, extractBrevet, extractDessin, statusChanges };

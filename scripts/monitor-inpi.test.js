@@ -1,6 +1,6 @@
 // Tests for the INPI monitor's response parsing. Run: node scripts/monitor-inpi.test.js
 const assert = require("assert");
-const { parsePage, extractMarque, extractBrevet, extractDessin } = require("./monitor-inpi");
+const { parsePage, extractMarque, extractBrevet, extractDessin, statusChanges } = require("./monitor-inpi");
 
 let passed = 0;
 const test = (name, fn) => { fn(); passed++; console.log(`  ✓ ${name}`); };
@@ -38,6 +38,18 @@ test("extractDessin keeps designs from one filing distinct", () => {
 
 test("items without an identifier are an error", () => {
   assert.throws(() => extractMarque(item({ Mark: "AMI" })), /identifier/);
+});
+
+test("statusChanges reports only real changes on known items", () => {
+  const prev = [{ id: "1", statut: "Demande publiée" }, { id: "2", statut: "Marque enregistrée" }, { id: "3", statut: "Demande publiée" }];
+  const next = [
+    { id: "1", statut: "Marque enregistrée" }, // changed
+    { id: "2", statut: "Marque enregistrée" }, // same
+    { id: "3", statut: null }, // missing: keep the last known status
+    { id: "4", statut: "Demande publiée" }, // new filing, reported separately
+  ];
+  assert.deepStrictEqual(statusChanges(prev, next).map((c) => [c.item.id, c.from, c.to]), [["1", "Demande publiée", "Marque enregistrée"]]);
+  assert.strictEqual(next[2].statut, "Demande publiée");
 });
 
 console.log(`${passed} passed`);
