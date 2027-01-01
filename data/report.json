@@ -1,178 +1,250 @@
 {
-  "generatedAt": "2026-10-01T14:56:27.766Z",
+  "generatedAt": "2027-01-01T16:15:15.858Z",
   "period": {
     "windowDays": 90,
-    "since": "2026-07-03",
-    "until": "2026-10-01"
+    "since": "2026-10-03",
+    "until": "2027-01-01"
   },
   "facts": {
     "period": {
       "windowDays": 90,
-      "since": "2026-07-03",
-      "until": "2026-10-01"
+      "since": "2026-10-03",
+      "until": "2027-01-01"
     },
     "roster": {
-      "total": 54,
+      "total": 58,
       "byDepartment": [
         {
           "key": "Science & Research Leadership",
-          "count": 18
+          "count": 20
         },
         {
           "key": "Unassigned",
-          "count": 13
+          "count": 14
         },
         {
           "key": "Research & Engineering",
           "count": 11
         },
         {
-          "key": "Leadership",
-          "count": 6
+          "key": "Operations",
+          "count": 7
         },
         {
-          "key": "Operations",
+          "key": "Leadership",
           "count": 6
         }
       ]
     },
     "research": {
-      "totalTracked": 746,
-      "newInWindow": 13,
+      "totalTracked": 853,
+      "newInWindow": 42,
       "newPapers": [
         {
-          "title": "DyAb: sequence-based antibody design and property prediction in a low-data regime",
-          "date": "2026-08-28",
-          "venue": "mAbs",
-          "url": "https://doi.org/10.1080/19420862.2026.2717460",
-          "citationCount": 0,
-          "teamAuthors": [
-            "Pedro O. Pinheiro"
-          ]
-        },
-        {
-          "title": "LeVJEPA: Efficient&Scalable Video Pretraining without the Heuristics",
-          "date": "2026-08-27",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/437cb869d42d536ad1b2f35399c99ab79ec65d5a",
-          "citationCount": 0,
-          "teamAuthors": [
-            "Lucas Maes",
-            "Quentin Le Lidec",
-            "Yann LeCun"
-          ]
-        },
-        {
-          "title": "LpWM: A Case for Sparse Representations in World Models",
-          "date": "2026-08-24",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/302343f7676e209391f3d5e3409a1b157c9df45a",
-          "citationCount": 2,
-          "teamAuthors": [
-            "Quentin Le Lidec",
-            "Lucas Maes",
-            "Yann LeCun"
-          ]
-        },
-        {
-          "title": "Advancing Open and Reproducible Relational Learning: RelArena-$\\alpha$, TabPFN-Rel and RPI",
-          "date": "2026-08-17",
-          "venue": null,
-          "url": "https://www.semanticscholar.org/paper/f587565885eaa432dda4a0bfd55fa20019b56dee",
-          "citationCount": 1,
-          "teamAuthors": [
-            "Yann LeCun"
-          ]
-        },
-        {
-          "title": "StarVerus: LLM-Powered Multi-Agent Collaboration for Industrial Rust Code Verification Automation",
-          "date": "2026-08-08",
-          "venue": "Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2",
-          "url": "https://doi.org/10.1145/3770855.3818485",
+          "title": "SREORG: Refinement-Aware Program Specification Reorganization",
+          "date": "2026-12-22",
+          "venue": "arXiv.org",
+          "url": "https://doi.org/10.48550/arxiv.2612.36505",
           "citationCount": 0,
           "teamAuthors": [
             "Xinyi Wan"
           ]
         },
         {
-          "title": "Towards Physics of Multimodal Pretraining: Knowledge Flow, Modality Synergy, Early Unification, and Recipes",
-          "date": "2026-08-05",
+          "title": "Post-training World Models for Control",
+          "date": "2026-12-17",
+          "venue": "arXiv.org",
+          "url": "https://doi.org/10.48550/arxiv.2612.29520",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Lucas Maes"
+          ]
+        },
+        {
+          "title": "Multiple Shooting for Gradient-Based Planning with World Models",
+          "date": "2026-12-17",
           "venue": null,
-          "url": "https://www.semanticscholar.org/paper/211a73f11a8722d61f7cea91b2c52fd4f9aa2ff6",
-          "citationCount": 2,
+          "url": "https://www.semanticscholar.org/paper/460521ea943c2b06df093334b68421b84147f6cc",
+          "citationCount": 0,
           "teamAuthors": [
-            "David Fan"
+            "Yann LeCun"
           ]
         },
         {
-          "title": "Self-supervised DXA representations encode multi-system disease risk, biological aging and heritability",
-          "date": "2026-08-03",
+          "title": "TFM as Policy: Learning to Act in Context with Tabular Foundation Models",
+          "date": "2026-12-14",
+          "venue": "arXiv.org",
+          "url": "https://doi.org/10.48550/arxiv.2612.21758",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Bowen Shi"
+          ]
+        },
+        {
+          "title": "Code as Pixels: Language Model Programs for Better Image Diffusion",
+          "date": "2026-12-10",
           "venue": null,
-          "url": "https://www.semanticscholar.org/paper/1006651b762e229b32cc001bb287c3f607749447",
-          "citationCount": 0,
+          "url": "https://www.semanticscholar.org/paper/2e6692a17a86901bee48a7f05f2d8130425fdda9",
+          "citationCount": 1,
           "teamAuthors": [
-            "Yann LeCun"
+            "Chen Wei"
           ]
         },
         {
-          "title": "HP-JEPA: Hierarchical Partitioning for Multi-Resolution Graph Joint-Embedding Predictive Learning",
-          "date": "2026-08-01",
+          "title": "EgoExoWM: Agent-Environment Factorization for World Models",
+          "date": "2026-12-08",
           "venue": null,
-          "url": "https://www.semanticscholar.org/paper/f4578e2fa551e6b991125e5f8770212337476fee",
+          "url": "https://www.semanticscholar.org/paper/829a0e7881d70fe7937956e162bad4e9363e4bca",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Michael Rabbat",
+            "Yann LeCun"
+          ]
+        },
+        {
+          "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+          "date": "2026-12-08",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/e950c9b9bcc4b4c03893f5b24cb7fcc42f2ecd5e",
+          "citationCount": 8,
+          "teamAuthors": [
+            "Tengyu Ma"
+          ]
+        },
+        {
+          "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+          "date": "2026-12-03",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/d2138863ed0e8597a5d8a5a909928aa54afc77ef",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Lucas Maes",
+            "Randall Balestriero"
+          ]
+        },
+        {
+          "title": "DOLA: Latent Action Representation Learning from Delta Observations",
+          "date": "2026-12-03",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/8b8d8bf351d76d177ebc999cb7c134fa89c2d3fc",
           "citationCount": 0,
           "teamAuthors": [
             "Yann LeCun"
           ]
         },
         {
-          "title": "Unpacking Open Source Artificial Intelligence: Toward a Framework for Openness in Foundation Models",
-          "date": "2026-07-29",
-          "venue": "Communications of the ACM",
-          "url": "https://doi.org/10.1145/3778264",
+          "title": "Thoughtful Prediction for Data-Efficient Pretraining",
+          "date": "2026-12-03",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/2e98d389ed10dbc0f2de9fce99869482d916c275",
           "citationCount": 0,
           "teamAuthors": [
-            "Yann LeCun"
+            "Tengyu Ma"
           ]
         },
         {
-          "title": "Music-JEPA: Learning a World Model of Sound from Action",
-          "date": "2026-07-24",
-          "venue": "arXiv.org",
-          "url": "https://doi.org/10.48550/arXiv.2607.22000",
-          "citationCount": 0,
-          "teamAuthors": [
-            "Yann LeCun"
-          ]
-        },
-        {
-          "title": "Patch Policy: Efficient Embodied Control via Dense Visual Representations",
-          "date": "2026-07-20",
-          "venue": "arXiv.org",
-          "url": "https://doi.org/10.48550/arXiv.2607.18236",
-          "citationCount": 0,
-          "teamAuthors": [
-            "Yann LeCun"
-          ]
-        },
-        {
-          "title": "Separating Representation from Reconstruction Enables Scalable Text Encoders",
-          "date": "2026-07-04",
-          "venue": "arXiv.org",
-          "url": "https://doi.org/10.48550/arXiv.2607.04011",
-          "citationCount": 0,
-          "teamAuthors": [
-            "Megi Dervishi",
-            "Yann LeCun"
-          ]
-        },
-        {
-          "title": "Anchored Self-Play for Code Repair",
-          "date": "2026-07-03",
-          "venue": "arXiv.org",
-          "url": "https://doi.org/10.48550/arXiv.2607.03523",
+          "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+          "date": "2026-12-01",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/9286f57710abc6ee0187251e8be5fb96c3db614d",
           "citationCount": 1,
           "teamAuthors": [
             "Tengyu Ma"
+          ]
+        },
+        {
+          "title": "Platonic Reasoning: Open-World Multimodal Reasoning Without Training on Paired Data",
+          "date": "2026-11-30",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/9e696b9dc332a5b894cfffe5e13a821e9f555903",
+          "citationCount": 2,
+          "teamAuthors": [
+            "Randall Balestriero",
+            "Yann LeCun"
+          ]
+        },
+        {
+          "title": "Noise-Level Adjacency in Diffusion Training",
+          "date": "2026-11-23",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/e7646524df3e7e81af684c20035901daf1e99ecf",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Jiatao Gu"
+          ]
+        },
+        {
+          "title": "The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps",
+          "date": "2026-11-19",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/216507a1e3e4033a0f621ddfda950069b96f4c66",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Yann LeCun"
+          ]
+        },
+        {
+          "title": "Counterfactual World Models: JEPAs That Reason About\"What If\"",
+          "date": "2026-11-18",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/5d61c45c14456aeb9689ec80aeae5152931387b1",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Randall Balestriero",
+            "Yann LeCun"
+          ]
+        },
+        {
+          "title": "Hierarchical Diffusion Transformer for End-to-End Image Generation",
+          "date": "2026-11-17",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/645d22afb9f0c3e63e9730da708d37412e97a5da",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Chen Wei"
+          ]
+        },
+        {
+          "title": "Making Preemption Productive in Long-Output LLM Serving",
+          "date": "2026-11-15",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/121839d39c89cf6d864b9140b990f73c604d55ee",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Xinyi Wan",
+            "Min Lin"
+          ]
+        },
+        {
+          "title": "World models: Enabling the next AI revolution",
+          "date": "2026-11-13",
+          "venue": "The AI Magazine",
+          "url": "https://doi.org/10.1002/aaai.70110",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Yann LeCun",
+            "Pascale Fung"
+          ]
+        },
+        {
+          "title": "CupOFMoCA: Coupled Objective-Guided Discrete Flows for Molecular Conjugate Assembly",
+          "date": "2026-11-11",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/1adfc6502b2a97b6254108e44dfa9526d51d5ceb",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Jiatao Gu"
+          ]
+        },
+        {
+          "title": "Self-Supervised Collapse Prevention with Score-Based Entropy Maximization",
+          "date": "2026-11-08",
+          "venue": null,
+          "url": "https://www.semanticscholar.org/paper/89a327a62002e4e410778d46ad5a1222cee6238d",
+          "citationCount": 0,
+          "teamAuthors": [
+            "Yann LeCun",
+            "Amir Bar"
           ]
         }
       ],
@@ -199,18 +271,18 @@
           "citationCount": 12742
         },
         {
+          "title": "DINOv2: Learning Robust Visual Features without Supervision",
+          "year": 2023,
+          "venue": "Trans. Mach. Learn. Res.",
+          "url": "https://doi.org/10.48550/arXiv.2304.07193",
+          "citationCount": 12025
+        },
+        {
           "title": "Aggregated Residual Transformations for Deep Neural Networks",
           "year": 2016,
           "venue": "Computer Vision and Pattern Recognition",
           "url": "https://doi.org/10.1109/CVPR.2017.634",
           "citationCount": 11893
-        },
-        {
-          "title": "DINOv2: Learning Robust Visual Features without Supervision",
-          "year": 2023,
-          "venue": "Trans. Mach. Learn. Res.",
-          "url": "https://doi.org/10.48550/arXiv.2304.07193",
-          "citationCount": 10335
         },
         {
           "title": "A ConvNet for the 2020s",
@@ -286,100 +358,102 @@
       "overview": "Over the past 90 days, current AMI Labs members have concentrated their public activity on two intersecting research frontiers: world-model and joint-embedding predictive architectures (JEPA) for representation learning and planning, and the evaluation and training infrastructure for large multimodal models. The most heavily worked project is an external reproducibility platform for world-model research, where one member has been a dominant contributor, while a second member is actively involved in two external projects centered on multimodal model evaluation and training. A third member is contributing to an energy-based JEPA fork with ties to Meta AI Research. The through-line across all five projects is a shared investment in the machinery needed to build, train, and rigorously benchmark the next generation of learned world models and multimodal systems."
     },
     "news": {
-      "inWindow": 663,
+      "inWindow": 756,
       "notable": [
         {
-          "title": "Why AMI Labs’ Alexandre LeBrun won't call his AI 'AGI' or 'superintelligence' | TechCrunch",
-          "date": "2026-07-16",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/07/16/why-ami-labs-alexandre-lebrun-wont-call-his-ai-agi-or-superintelligence/",
-          "people": [
-            "Alexandre LeBrun"
-          ]
-        },
-        {
-          "title": "Joining Advanced Machine Intelligence to work on world models",
-          "date": "2026-09-07",
-          "source": "Hacker News",
-          "url": "https://www.lihaoyi.com/post/JoiningAMItoworkonWorldModels.html",
-          "people": [
-            "Li Haoyi"
-          ]
-        },
-        {
-          "title": "Ami Labs, Mistral, Gobano Robotics... Avec l’IA, les pépites françaises veulent créer les robots de demain",
-          "date": "2026-09-17",
-          "source": "L'Usine Nouvelle [FR]",
-          "url": "https://www.usinenouvelle.com/technos-et-innovations/robotique/ami-labs-mistral-gobano-robotics-avec-lia-les-pepites-francaises-veulent-creer-les-robots-de-demain.RYKM65UVRBKLBPHOPD6KUS5U5Y.html",
-          "people": []
-        },
-        {
-          "title": "World Labs and AMI Labs Have $2.3 Billion to Rethink AI: Neither Will Say How It Makes Money - The Eastern Herald",
-          "date": "2026-09-21",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTllROEE5T0cwREhWd3p1d2xIOFZGVXQ4M2dYZGg4aVVfT1F5MTluTzFJQjhOazZVLXNlZUFCaE9jc3ZadmFlbTg5ak5QVUxtaEtoaHhUV2lYZ1pEcUNTbTRCRTBobWp0dWRTemtabERPTElfTm5hdV9xOXJ1eDNjcnFXSGx5Q1U?oc=5",
-          "people": []
-        },
-        {
-          "title": "Yann Le Cun, fondateur d’AMI Labs, ex-directeur scientifique de l’IA de Meta : « Il faut construire des modèles qui comprennent vraiment le monde physique et réel » - La Tribune",
-          "date": "2026-09-20",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPaVpSVnB1ZHc1NXJDSWVvcGMweTFaZUgxcEJUdzFMM0pieEI2Rm9yQmE4ZlEta21xaGpjbm4wQ0JQSE1UeGt2ZzNjOXRxeDVvZUtqLWdqVlg0QXhZTHVIMFZ6LTktRGRjeEpBWG1CMXJHVlBpdWtPY2lhcTUtZG4zSUQ1bGwwdWFsdWFGUEUydzRWZVFxYWw0N1d0QWhYeG5sZ0Y0NTB0QVJQcmpHREJCcHRVRVNCNWE0RnZ5QUhHdVRDRUJqYUNPcF96cUFjZXI1cExrWURxSjFMemJWaWtjUjlEMWRnUDJTSHpReHJfdU9qY19VcTRvUmhiVnNaem5oRlVDRWZCTFozbUViWU9GNjRVN2M0RFQtaXUtVTM4Sm5GUV9oemlQMXg3UE50ODZITU00SGRTSXFyQzBmNGotaFBwYXloTzNITEphZXNtSURmNXh1d3k3OA?oc=5",
+          "title": "G42 and Yann LeCun’s AMI Labs Partner to Explore Physical and Industrial AI Applications",
+          "date": "2026-10-20",
+          "source": "ITP.net",
+          "url": "https://www.itp.net/ai-automation/g42-and-yann-lecuns-ami-labs-partner-to-explore-physical-and-industrial-ai-applications",
           "people": [
             "Yann LeCun"
           ]
         },
         {
-          "title": "Ami Labs, Mistral, Gobano Robotics... Avec l’IA, les pépites françaises veulent créer les robots de demain - L'Usine Nouvelle",
-          "date": "2026-09-17",
+          "title": "G42 and Yann LeCun’s AMI Labs Partner to Explore Physical and Industrial AI Applications - ITP.net",
+          "date": "2026-10-20",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOTTlfbGM4SHl5c19fWThrTjJrbVpyOF94aXUwM0xkbDRTRUh2S3Vjd2g2YkNDQ2c0QzR0OW5GTHRBV3lOYXZtckZCX0RSaFhKR0RCV0RpN1F4NFdwOUQ2THlSOTR5T2x0OThVTTZGVWZuWTlZTE05TzVIY3hybUwwRTBJdnhfMTQtSXRMSTh4dzdoSVJ0d0w3Y3RXNFNtZkY4TjJlZzAzb3Q1UGxwUkNLRlpLcTJmTS1pTkt6LXlxYTFIQ3JoUmx2a2tnSGJOU2twRW5xYmdjUmRpYXZCT0NmWm84d2xXX3JCVGg4elBTdWMxcktPSkRmTmZ4Z1VtbmJEc0tvUWZsZTV6NDQxVzRnWEhYR2VHR1FVUU1FN2R3cw?oc=5",
-          "people": []
-        },
-        {
-          "title": "Mistral AI, AMI Labs… L'appétit grandissant de Samsung pour la French Tech",
-          "date": "2026-09-08",
-          "source": "Les Echos",
-          "url": "https://www.lesechos.fr/start-up/ecosysteme/mistral-ai-ami-labs-lappetit-grandissant-de-samsung-pour-la-french-tech-2250326",
-          "people": []
-        },
-        {
-          "title": "Mistral AI, AMI Labs… L'appétit grandissant de Samsung pour la French Tech - Les Echos",
-          "date": "2026-09-08",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc2NzcVZ1ZGphZzl6bWNHRW1taHFYNGF4SEd0UUppRGhPNlBYMzJOaG9Xd0dDMzJ6Tk1fM1pJb2h3SktQa1lvZW5UVG4yUXJSanE0Qno5SFUwSVhoYm51VGo3TDctV3QyX3VjcjQzaUtxaVpfanZpMU1KSUstM3FhbEdGQUZ3azVQQUtoSlN6YW9PNmhrTGt5TnUwWkJYTTEyZXNEcnV5ajNBYnBYVzB6MkhibUhpeFF5V1N2ZGJMY0s?oc=5",
-          "people": []
-        },
-        {
-          "title": "IA : Mistral AI, AMI Labs et Snowflake propulsent 10 nouveaux milliardaires français au classement 2026 - lavoixdefrance.fr",
-          "date": "2026-08-08",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVHZfQjVKMzdZMkt0LXljMmxLS2pxYWNaMEVJVzVRemxNQUxpTm9hMDQxZlJjX21OX2l2aldvRmxLc2VZaGFwQjR6TXRTREVLOGlnNUtFT1dEWElkVzdLZF9JUmNhWEl1X2ZQT1I3VUluSThVRkh4NDY2RjVQbG5iUnhZS05CS2QxZUtTMF9qVDAyXzVlcmk1TVlVV1BTNFpuLUQ4VXpNNVQtQ3E5ZWUtclVEZ2VlcWFBWXlhczlYSXFrT0pucUV4a1QxaTNCV1hHOUlWX2prNmJtcmt0ek9DMGtB?oc=5",
-          "people": []
-        },
-        {
-          "title": "AMI Labs de Yann LeCun entre au Next40 trois mois après 890 millions levés, Bercy serre les critères - lavoixdefrance.fr",
-          "date": "2026-08-07",
-          "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUDV2aVh2WFBBQ1dDMVlISmdFd2VrbGw4ZVBnVHJSZ1FKQ0hKRUR2OGZpQVYyc0pJeXBWUzNHbV9WeUFKYzNZWGRxcnRPNUNQMExIM1QzZ0QxeUVldUNNNVRLbTR1WDUtNXRhcU1LbnZnNkp2WnVsZHRsM2FyRWhaOEdEZEtoQ0lLclhvaWZZOXc0bVhpbktlSkIzWENDMFBlMjgtSHhwbWltRU9JanVOX0JSaS1ua1FRUDZFeV9obTVidFJEQVUxeS1tR0FaanJlV2JRYk9hMHZPUGE4MVJ0Mg?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxORTdZSU5QRy1FZFFGMVRIXzdxTWpMYUI2aWM2VUtqSE9OYVNCcWtkV2VpWGUwWjFMeW0wQ3lDcWNWM1pvSXF3c1A4N3lKWkVyNVFveEhrczdSMEhleElMVmJldWdKVzJOYUFNdGp0T0FmSlhNQkhRY19tYTBnczdjRll4UFNGUmJuM0JWSm1scjJkUkhJcVJsZ25jZ2RYZEdLOHpxTVpkMHJfckZmYXRpR1UyTjE4ZGJja19VY0h3?oc=5",
           "people": [
             "Yann LeCun"
           ]
         },
         {
-          "title": "Yann LeCun lance AMI Labs avec une levée record de 1 milliard - Le Revenu",
-          "date": "2026-08-07",
+          "title": "Levée d'AMI Labs, acquisitions de Mistral, licorne robotique… La folle année de l'IA dans la French Tech - Les Echos",
+          "date": "2026-12-21",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSVJDeEw1UHF2MDFiZEwzWGJtYTBta0I3SDVWekEwWDk3WTY5bXhhNVNJa1EtWWtPZlFuSFN2ejJwdjVoRFZhQzlqTjZLclFEcjlTV0s5Mmx5dDQ2OTZUVnc2UHpIdjB4TkRPem5fRGtVNEpUb1FGU19FdjBibzZTbVVOYTlyNm1aeXFFMFViVDlNOG5y?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcktwa3pFbWhMY0V3czdLbW9pLU5XaDVlODRhUXJPb0VKbTZGZnJfT1JJYk1ueUhXTHVSRFBfdnRTc0x4TkVjSHdoSlNiNTBGTm9JOWtFLS10V2RZcWl1UWlfTHUzcU1TVjVLVk5UWmtYTVQxTjBEUElYeFlGMWd0ZEdySWctU250amFESlhUVnVHS3FhX2ZkUGJkZDlWemRvUFM2VHJvMktrX1EzR0N5SUFPTVR5Skg1U3h5VWJKZjBDRDNzTDJULXA4VG1EZjJkMUU1Y29SR3VkWk83Sy14U2hQVlpqUQ?oc=5",
+          "people": []
+        },
+        {
+          "title": "32,5 % des fonds levés par la French Tech en 2026 vont à MISTRAL AI et AMI LABS - FrenchWeb.fr",
+          "date": "2026-12-21",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNV1U3WlpVZkl5eGJyeU5uTEtZZ3V2bVZ2aFBacE1vcFUwSDA1ejVHQ2hnSTFxbWxVM1RGU3pvY1lJMkN2THc3d09XbGxxc0NBVzdpZ0sxblEzZEdTamdDY1U5aVBqb0MyaEc3a3otYzdrSnlRaTZBU2FwX1N6bWxpNnhEQzhZNUpUWDJtaUtPLW95VGpPWGduekZlSUloSW9ZOWlGdzEzMDN4UlVjVy1UYklNbWpMa1pzWHRvUjRvb2NVY2VXWmc2czNRbnVFLXhqLU03d1h0YXJqMy0yTTdKOQ?oc=5",
+          "people": []
+        },
+        {
+          "title": "Yann LeCun, Co-Founder of AMI Labs [AI Founders Masterclass 2026 Session 5]｜Radical Talks - finance.biggo.com",
+          "date": "2026-12-05",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lTXpDVUxjSkthZEkwaHZHZElzWEgyNmFBSVZka2FQOEJSaDlpV0xYRVU0VkQ3TVZVZnp5MVNJMHp0YjBNV1R0a1FyRDJvUUs0R3paaG12S2J6YU5YZS00?oc=5",
           "people": [
             "Yann LeCun"
           ]
         },
         {
-          "title": "AMI Labs, startup IA de Yann LeCun, entre au Next40 après une levée de 890 millions en mars - lavoixdefrance.fr",
-          "date": "2026-08-05",
+          "title": "Three studies from Meta and AMI Labs back Yann LeCun's bet on JEPA world models over large language models - The Decoder",
+          "date": "2026-11-27",
           "source": "Google News",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdENYemp6eW5TYzJmWXh0VWMtWE9GcUJBekdHQWlDeFAtVHltT0l1Uzl3MEFBalZlOTNZNE1qV25CeEUya3JpYUJ4UE1BMEhhbGRVN1pzRVJMTG92bG1uaWdPdUJmNXBJMDlxRnpjdlgtb3RyOGRDWkZ4QS13U2luYWxieWRGSzVkMFdZSWNmdlJiQXJCaGdJckVmejJvSWc2bTJBb2tUTlJoUm1LWG1ac0VTNW0zbkgyY005Q2pIVno4dFRLQTRTQnpuOTExZ09aaUdF?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNU0ZyUDJPWlRRV0tLQ3p2ME9GN0VDYmpxaE0zR1RxbmxOWmRDaWpybnpzMnRzX2pRX25jZFY0UFYyNVJiMER3UGdxYm5ISGV4UlRLS244RDltV0xvRUlQX0JDWWNpVTJWWmNmWFFCb2FJVnFxdUFBN3NITjZQMVZWUnRXUHhEN2dWWUI0VXpUcWxqakYteV9xdXdFMjdUNThXVWxIWVg0OVd3d3M3cEZHNmY4SUEzRGVKVFA0blVaNU1xVUo0ak9VRU5R?oc=5",
+          "people": [
+            "Yann LeCun"
+          ]
+        },
+        {
+          "title": "Three studies from Meta and AMI Labs back Yann LeCun&#039;s bet on JEPA world models over large language models",
+          "date": "2026-11-27",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
+          "people": [
+            "Yann LeCun"
+          ]
+        },
+        {
+          "title": "Ethereum stewards equip with advanced machine intelligence, Joseph Lubin notes - Traders Union",
+          "date": "2026-11-24",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYzZQdE9GNmtkWEo1UHdmS3FESDM5Zk1LUktHYzBTRzV6OEJyeXFYX3YtbFEtUlF5VmhFb1dqcXR6WXZ6VGlxanBNYVN2UFpGejFXRkVRZlZqNjFGM1FlVVhBNUFsbU5qUjhSUVU5LTl3ckF4dzMtTm85Wkd1bGlqdTFQekdzTHpGTTVUd1ZzcTh6bXBEVm1EYkZ5QTQ?oc=5",
+          "people": []
+        },
+        {
+          "title": "Yann LeCun lance AMI Labs et défend les world models - Brief IA",
+          "date": "2026-11-14",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaGJWNHVnbGlMTmljeEdhd2JQU0x3SzRjb0ZaYXJPYjlncFh5dzFjZVBZN3F1RldaMWtRWmxibDRob1J1ZEREejduYVNTNFE5TDhEWjFFLXZPSEJvTUVhYm1pVWJiTk1LenU1VFFkcWJzSmVRWDhEeVJYQmJTb05BdGVEMzVjSGpxemxv?oc=5",
+          "people": [
+            "Yann LeCun"
+          ]
+        },
+        {
+          "title": "AMI Labs’ Robot Planner Hit Seventy Percent Pick-and-Place With No Extra Training Data",
+          "date": "2026-10-15",
+          "source": "Tech Times",
+          "url": "https://www.techtimes.com/articles/329054/20261015/ami-labs-robot-planner-hit-seventy-percent-pick-place-no-extra-training-data.htm",
+          "people": []
+        },
+        {
+          "title": "G42 and Analog Sign Nonbinding AI Agreements With AMI Labs - www.tokenpost.com",
+          "date": "2026-10-20",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uRWYxSVN0Ni1EWmVxQ0JlRWFEbWx1d3RZbTM1OU1UM1Y3LVhxQUpBd2p5N29RMHBrMDhQdUQwNzkwVDljMENORy1EVi1FdEJCel91TDFkTlU?oc=5",
+          "people": []
+        },
+        {
+          "title": "Invent a Better Everyday | Abu Dhabi, UAE | G42 | G42 and Yann LeCun’s AMI Labs Explore AI for the Physical World - G42",
+          "date": "2026-10-20",
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHdiWm10Nlc0SUJ2cEpRcE11UFVYSThRZlFqRWF1OGdocWtHZDhVVHpLaGNDMTdPVHN0VFNwYWppSWV1THJIbU90UkRMejVKajZza1ZhSDREQjhGT2MwSUJzS2Z3RnUtVl9JQ3ZuMllNV1pJNHQ0bWhrVGZxYkZ0dzVvdWM4ZW8?oc=5",
           "people": [
             "Yann LeCun"
           ]
@@ -388,68 +462,53 @@
       "aboutPeople": [
         {
           "key": "Yann LeCun",
-          "count": 45
+          "count": 74
         },
         {
-          "key": "Quentin Le Lidec",
-          "count": 4
-        },
-        {
-          "key": "Li Haoyi",
-          "count": 2
-        },
-        {
-          "key": "Lucas Maes",
-          "count": 2
-        },
-        {
-          "key": "Alexandre LeBrun",
-          "count": 2
-        },
-        {
-          "key": "Peter Tong",
-          "count": 1
-        },
-        {
-          "key": "Tommie Kerssies",
-          "count": 1
-        },
-        {
-          "key": "Yannick Loriot",
-          "count": 1
-        },
-        {
-          "key": "Pedro O. Pinheiro",
+          "key": "Mahmoud Assran",
           "count": 1
         },
         {
           "key": "Pascale Fung",
           "count": 1
+        },
+        {
+          "key": "Chloe Giraut-Pierron",
+          "count": 1
+        },
+        {
+          "key": "Jiatao Gu",
+          "count": 1
         }
       ]
     },
     "network": {
-      "coAuthorshipEdges": 100,
+      "coAuthorshipEdges": 125,
       "topCoAuthorPairs": [
         {
           "a": "Chao Du",
           "b": "Min Lin",
-          "paperCount": 36
-        },
-        {
-          "a": "Pascale Fung",
-          "b": "Willy Chung",
-          "paperCount": 16
-        },
-        {
-          "a": "Adrien Bardes",
-          "b": "Yann LeCun",
-          "paperCount": 15
+          "paperCount": 37
         },
         {
           "a": "Michael Rabbat",
           "b": "Yann LeCun",
-          "paperCount": 13
+          "paperCount": 17
+        },
+        {
+          "a": "Pascale Fung",
+          "b": "Willy Chung",
+          "paperCount": 17
+        },
+        {
+          "a": "Adrien Bardes",
+          "b": "Yann LeCun",
+          "paperCount": 16
+        },
+        {
+          "a": "Mahmoud Assran",
+          "b": "Michael Rabbat",
+          "paperCount": 16
         },
         {
           "a": "Mikael Henaff",
@@ -457,26 +516,21 @@
           "paperCount": 13
         },
         {
-          "a": "Delong Chen",
-          "b": "Pascale Fung",
-          "paperCount": 11
-        },
-        {
-          "a": "Quentin Garrido",
-          "b": "Yann LeCun",
-          "paperCount": 11
-        },
-        {
           "a": "Amir Bar",
           "b": "Yann LeCun",
-          "paperCount": 9
+          "paperCount": 12
+        },
+        {
+          "a": "Peter Tong",
+          "b": "Yuexiang Zhai",
+          "paperCount": 12
         }
       ],
-      "sharedHistoryEdges": 415,
+      "sharedHistoryEdges": 470,
       "sharedHistoryByOrg": [
         {
           "key": "Meta (FAIR)",
-          "count": 386
+          "count": 440
         },
         {
           "key": "NYU",
@@ -503,43 +557,43 @@
           "count": 1
         },
         {
-          "key": "hkust",
+          "key": "pigment",
           "count": 1
         }
       ],
-      "reportingEdges": 53
+      "reportingEdges": 56
     },
     "people": {
       "mostPublished": [
         {
           "name": "Yann LeCun",
           "role": "Executive Chairman & Co-Founder",
-          "papers": 83
+          "papers": 107
         },
         {
           "name": "Michael Rabbat",
           "role": "VP of World Models & Co-Founder",
-          "papers": 52
+          "papers": 58
         },
         {
           "name": "Saining Xie",
           "role": "Chief Science Officer & Co-Founder",
-          "papers": 52
+          "papers": 57
         },
         {
           "name": "Chao Du",
           "role": "Member of the Technical Staff",
-          "papers": 50
+          "papers": 52
         },
         {
           "name": "Pascale Fung",
           "role": "Chief Research & Innovation Officer & Co-Founder",
-          "papers": 50
+          "papers": 52
         },
         {
           "name": "Min Lin",
           "role": "Head of AMI Singapore",
-          "papers": 44
+          "papers": 46
         },
         {
           "name": "Sanghyun Woo",
@@ -556,56 +610,56 @@
         {
           "name": "Yann LeCun",
           "role": "Executive Chairman & Co-Founder",
-          "coAuthors": 22,
-          "formerColleagues": 34
+          "coAuthors": 25,
+          "formerColleagues": 36
         },
         {
           "name": "Michael Rabbat",
           "role": "VP of World Models & Co-Founder",
-          "coAuthors": 13,
-          "formerColleagues": 28
+          "coAuthors": 17,
+          "formerColleagues": 30
         },
         {
-          "name": "David Fan",
-          "role": "Member of Technical Staff",
-          "coAuthors": 12,
-          "formerColleagues": 26
+          "name": "Mahmoud Assran",
+          "role": "Member of Technical Staff, Scientist (Founding Team)",
+          "coAuthors": 11,
+          "formerColleagues": 32
         },
         {
           "name": "Saining Xie",
           "role": "Chief Science Officer & Co-Founder",
-          "coAuthors": 11,
+          "coAuthors": 13,
+          "formerColleagues": 29
+        },
+        {
+          "name": "David Fan",
+          "role": "Member of Technical Staff",
+          "coAuthors": 14,
           "formerColleagues": 27
         },
         {
           "name": "Adrien Bardes",
           "role": "Member of Technical Staff",
-          "coAuthors": 9,
-          "formerColleagues": 28
+          "coAuthors": 10,
+          "formerColleagues": 30
         },
         {
           "name": "Artem Zholus",
           "role": "Member of Technical Staff ",
-          "coAuthors": 8,
-          "formerColleagues": 29
+          "coAuthors": 9,
+          "formerColleagues": 30
         },
         {
           "name": "Matthew Muckley",
           "role": "Member of the Technical Staff",
-          "coAuthors": 7,
-          "formerColleagues": 29
-        },
-        {
-          "name": "Rohit Girdhar",
-          "role": "Research Scientist",
-          "coAuthors": 5,
+          "coAuthors": 8,
           "formerColleagues": 31
         }
       ],
       "mostInNews": [
         {
           "name": "Yann LeCun",
-          "mentions": 95
+          "mentions": 174
         },
         {
           "name": "Alexandre LeBrun",
@@ -624,40 +678,40 @@
           "mentions": 2
         },
         {
+          "name": "Pascale Fung",
+          "mentions": 2
+        },
+        {
           "name": "Adithya Iyer",
           "mentions": 1
         },
         {
           "name": "Adrien Bardes",
           "mentions": 1
-        },
-        {
-          "name": "Amir Bar",
-          "mentions": 1
         }
       ]
     }
   },
   "narration": {
-    "title": "AMI Labs Observatory: Q3 2026",
-    "subtitle": "July–October 2026: A lab of 54 consolidates around world models, JEPA architectures, and growing public scrutiny of its funding and roadmap.",
-    "overview": "In the 90-day window ending 1 October 2026, AMI Labs produced 13 new tracked papers against a cumulative catalogue of 746, with JEPA-family architectures — spanning video, graph, music, and embodied control — forming the clearest thematic thread. The period was defined less by research volume than by institutional visibility: AMI entered France's Next40 index, attracted reported Samsung interest, and drew sustained press attention tied to a fundraise reported variously as €890 million and €1 billion. Yann LeCun accounted for 45 of the roughly 663 news items tracked and appeared as a named author or co-author on seven of the thirteen new papers, underscoring how heavily the lab's external profile remains anchored to a single figure. A notable secondary signal is the arrival of Li Haoyi, whose September Hacker News post announcing he was joining AMI to work on world models generated modest but distinct coverage, suggesting the lab is beginning to recruit from software-engineering audiences beyond the traditional ML research pipeline.",
+    "title": "AMI Labs Observatory — Q4 2026 Report",
+    "subtitle": "October – December 2026: world-model research consolidates as partnerships and funding draw French Tech attention",
+    "overview": "In the 90-day window ending 1 January 2027, AMI Labs produced 42 tracked papers against a total catalogue of 853, with world-model architectures — particularly JEPA variants — forming the clearest editorial thread across new outputs. The period's most significant institutional news was a partnership with Abu Dhabi-based G42, announced on 20 October 2026, to explore physical and industrial AI applications; a concurrent non-binding agreement with Analog was also reported. By late December, French financial press noted that AMI Labs and Mistral AI together accounted for 32.5% of all French Tech funding raised in 2026, signalling AMI's rapid rise to balance-sheet prominence in the ecosystem. Media attention remained heavily concentrated on co-founder Yann LeCun, who accumulated 174 news mentions over the period — far ahead of any other roster member. Engineering activity visible on GitHub was modest in volume but directionally consistent with the research agenda, centred on world-model reproducibility and multimodal evaluation infrastructure.",
     "sections": [
       {
         "heading": "Research",
-        "body": "The quarter's output clusters visibly around joint-embedding predictive architectures: LeVJEPA (efficient video pretraining, co-authored by Lucas Maes, Quentin Le Lidec, and Yann LeCun), LpWM (sparse representations in world models, same trio, 2 citations already), HP-JEPA (hierarchical graph learning), Music-JEPA (sound world models), and Patch Policy (embodied control via dense visual representations) all appeared between late July and late August. Two papers sit outside this core: Pedro O. Pinheiro's DyAb, published in mAbs on 28 August, addresses antibody design in a low-data regime — an outlier domain relative to the lab's dominant focus — and Xinyi Wan's StarVerus, presented at ACM SIGKDD, targets LLM-powered Rust code verification. A Communications of the ACM piece co-authored by LeCun on openness frameworks for foundation models is the quarter's only policy-adjacent publication. The lab's most-cited historical work remains anchored in computer vision fundamentals — CBAM (25,647 citations), MoCo (15,695), and MAE (12,742) — reflecting the FAIR-era lineage of much of the senior roster rather than AMI's current research bets."
+        "body": "Of the 20 new papers with identified team authors, Yann LeCun appears on six, including 'Multiple Shooting for Gradient-Based Planning with World Models,' 'EgoExoLePA: Agent-Environment Factorization for World Models' (with Michael Rabbat), 'Platonic Reasoning' and 'Counterfactual World Models' (both with Randall Balestriero), and a position piece titled 'World models: Enabling the next AI revolution,' co-authored with Pascale Fung and published in The AI Magazine on 13 November 2026. Lucas Maes contributed two papers on the same date — 'Post-training World Models for Control' and 'Scaling Laws for End-to-End LeVJEPA Pretraining' (the latter also with Randall Balestriero) — reinforcing JEPA-family representation learning as a lab-wide priority. The highest citation count among new window papers belongs to 'RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research' (Tengyu Ma, 8 citations), while the lab's long-term citation standing is anchored by older work: 'CBAM: Convolutional Block Attention Module' (2018, 25,647 citations) and 'Momentum Contrast for Unsupervised Visual Representation Learning' (2019, 15,695 citations) remain the most-cited tracked papers by a wide margin."
       },
       {
-        "heading": "Engineering & Open Source",
-        "body": "Public GitHub activity across AMI members was modest in volume but directionally consistent with the research agenda. Quentin Le Lidec was the dominant contributor to galilai-group/stable-worldmodel (activity score 269), an external reproducibility platform for world-model research; Brian Li contributed to two external EvolvingLMMs-Lab repositories — lmms-eval (score 132) and lmms-engine (score 4) — focused on multimodal model evaluation and training infrastructure. Basile Terver contributed to Trick5t3r/eb_jepa, an energy-based JEPA fork with ties to Meta AI Research, and Min Lin maintained activity on his personal torch2jax repository. All five projects are external or personal-account repositories; none is an AMI-owned asset, and the overall public engineering footprint remains limited for a lab of 54."
+        "heading": "Engineering & open source",
+        "body": "Public GitHub activity across the quarter was concentrated on five repositories, none of which are AMI-owned properties. The highest-activity project is the external 'galilai-group/stable-worldmodel' (activity score 269), where Quentin Le Lidec is listed as a contributor. Brian Li contributed to two repositories under the external EvolvingLMMs-Lab organisation — 'lmms-eval' (score 132) and 'lmms-engine' (score 4) — focused on multimodal model evaluation and training. Basile Terver contributed to an external energy-based JEPA fork ('Trick5t3r/eb_jepa', score 10), and Min Lin maintained activity on a personal-account project, 'mavenlin/torch2jax' (score 8). The overall footprint is limited in breadth; the facts do not support claims of significant open-source releases originating from AMI itself during this window."
       },
       {
-        "heading": "People & Network",
-        "body": "The roster stands at 54, distributed across Science & Research Leadership (18), an unassigned cohort (13), Research & Engineering (11), Leadership (6), and Operations (6); the 13-person unassigned group is worth monitoring as a signal of ongoing onboarding or role fluidity. The co-authorship graph records 100 edges, with the densest historical pairs being Chao Du / Min Lin (36 shared papers) and Pascale Fung / Willy Chung (16); among LeCun-anchored pairs, Adrien Bardes leads at 15 joint papers. Shared institutional history is heavily concentrated at Meta FAIR (386 of 415 shared-history edges), with NYU and Google/DeepMind each contributing 11 — a profile that is coherent but leaves the network's diversity of intellectual lineage thin. Li Haoyi's public announcement of joining to work on world models is the quarter's most visible recruitment signal."
+        "heading": "People & network",
+        "body": "The roster stands at 58 people across five departments, with Science & Research Leadership (20) and a still-sizeable Unassigned cohort (14) as the two largest groupings. Co-authorship analysis yields 125 edges; the densest pair by paper count is Chao Du and Min Lin (37 shared papers), followed by Michael Rabbat and Yann LeCun (17) and Pascale Fung and Willy Chung (17). Shared-history ties number 470, with 440 of those traced to Meta (FAIR) — reflecting the founding team's common institutional origin and explaining much of the lab's internal cohesion. Yann LeCun is the most published (107 tracked papers total), most co-author-connected (25 co-authors, 36 former colleagues), and most news-mentioned (174 mentions) member on the roster, a concentration of visibility that leaves the broader team largely out of public view."
       },
       {
-        "heading": "In the Press",
-        "body": "AMI Labs generated 663 tracked news items in the window, a high count driven largely by fundraising and index-entry coverage rather than research breakthroughs. French-language outlets — L'Usine Nouvelle, Les Echos, La Tribune, La Voix de France — dominated the corpus, covering AMI's entry into the Next40, reported Samsung investment interest, and LeCun's public framing that he will not describe the lab's AI as AGI or superintelligence (TechCrunch, 16 July). A September piece in The Eastern Herald noted that AMI Labs and World Labs together hold $2.3 billion without either having disclosed a revenue model — a line of scrutiny likely to recur. CEO Alexandre LeBrun registered six mentions, making him the second most-cited individual by a wide margin, though still at a fraction of LeCun's 95-mention tally."
+        "heading": "In the press",
+        "body": "756 news items were tracked in the window, with notable coverage clustering around two moments: the G42 partnership announcement on 20 October 2026, carried by ITP.net, Google News, and G42's own channels, and a late-December wave of French-language retrospectives on the year in French Tech, in which Les Echos and FrenchWeb.fr both highlighted AMI Labs' fundraising weight. The Decoder reported on 27 November 2026 that three studies from Meta and AMI Labs were being read as support for LeCun's JEPA-over-LLM thesis, generating meaningful anglophone tech-press attention. An earlier Tech Times piece (15 October 2026) described an AMI Labs robot planner reaching 70% pick-and-place accuracy without additional training data, though no specific paper or team member was named in the facts provided. Beyond LeCun, only Alexandre LeBrun (6 mentions), Quentin Le Lidec (4), and a handful of others registered more than one mention, confirming that external communications remain founder-led."
       }
     ]
   }
