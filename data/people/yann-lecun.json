@@ -1620,6 +1620,20 @@
       ]
     },
     {
+      "paperId": "1fd17e33165f4509a6e0b890ecb6483b9b7d844a",
+      "title": "Learning Abstractions: A Conversation with Yann LeCun",
+      "year": 2026,
+      "venue": "Daedalus",
+      "url": "https://doi.org/10.1162/daed.a.972",
+      "citationCount": 0,
+      "coAuthors": [
+        {
+          "slug": null,
+          "name": "J. Manyika"
+        }
+      ]
+    },
+    {
       "paperId": "7d909170d91e1b35b4b9a8ac01731d7aed2cd53e",
       "title": "Causal-JEPA: Learning World Models through Object-Level Latent Interventions",
       "year": 2026,
@@ -1642,20 +1656,6 @@
         {
           "slug": null,
           "name": "Randall Balestriero"
-        }
-      ]
-    },
-    {
-      "paperId": "1fd17e33165f4509a6e0b890ecb6483b9b7d844a",
-      "title": "Learning Abstractions: A Conversation with Yann LeCun",
-      "year": 2026,
-      "venue": "Daedalus",
-      "url": "https://doi.org/10.1162/daed.a.972",
-      "citationCount": 0,
-      "coAuthors": [
-        {
-          "slug": null,
-          "name": "J. Manyika"
         }
       ]
     },
@@ -4862,42 +4862,66 @@
     {
       "title": "Scaling Text-to-Image Diffusion Transformers with Representation Autoencoders",
       "year": 2026,
-      "citationCount": 80,
+      "citationCount": 83,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2601.16208"
     },
     {
       "title": "H-JEPA: End-to-End Learning of Hierarchical World Models for Visual Planning",
       "year": 2026,
-      "citationCount": 47,
+      "citationCount": 52,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2610.06805"
     },
     {
       "title": "Representation Learning for Spatiotemporal Physical Systems",
       "year": 2026,
-      "citationCount": 12,
+      "citationCount": 13,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2603.13227"
     },
     {
       "title": "Crys-JEPA: Accelerating Crystal Discovery via Embedding Screening and Generative Refinement",
       "year": 2026,
-      "citationCount": 4,
+      "citationCount": 5,
       "venue": "arXiv.org",
       "url": "https://doi.org/10.48550/arXiv.2605.14759"
     },
     {
-      "title": "AD-E2E-JEPA: A Joint-Embedding Predictive Architecture For End-to-End Autonomous Driving",
+      "title": "The Content-Geometry Tradeoff in World Models: When JEPA Learns Latent Maps",
       "year": 2026,
-      "citationCount": 4,
-      "venue": "arXiv.org",
-      "url": "https://doi.org/10.48550/arXiv.2609.34085"
+      "citationCount": 5,
+      "venue": null,
+      "url": "https://www.semanticscholar.org/paper/216507a1e3e4033a0f621ddfda950069b96f4c66"
     }
   ],
   "githubProjects": [],
   "githubActivity": null,
   "news": [
+    {
+      "title": "Elon Musk And Yann LeCun Find Rare Agreement On What Powers Tesla's Optimus Robot: Convolutions, Small Transformers, And No Big LLM - OfficeChai",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT3NFd2hWTnQ0cUFHeVZCb2ZzNUNBMDU5Sy0xeXcxWXh4S3lBcGxiQ2FkdTF0c0RBa2Q0NTA5S0haRENhalo5di01MGg4SGN4d2c4TjBKelA2VXExMklqOVdXaEptcW42RkRqWFRCWjBIVlJhSjdtUkxVYVctcU1SLVZDekp2T080VGFESzRjaTIwY056T05YZk1fbkZ3bXk5QXd2MXNjZDUtNmVCZndraGsyZEFqU21zN3FpWkxUTk9tOG1uMEV2LVJ3dGpUdTA1NlhWVmhrdVk5NTZtc3FPNUY2Slg2SUIwRGc?oc=5",
+      "source": "Google News",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "title": "Musk and LeCun Find Common Ground: Embodied AI Can’t Be Forced Into Large Models - WEEX",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc1JPSUpKazBIXzBPWi00TXFJeGI2RUVVa3lGejF5TVZKQURfUGlfTjAtMnN3YWxjd3BFaDBDOEk5RWFYNUs5bkJ4THRNVzdNZEViR3ExTzQzSVVmLUxGd3RjVFlScW9Va3BDVThnZkVXNHhMd29aZnZVZklWU3JMY3hLeFAzVmFPcG5IcFJ6a01HNGdRaDhFb2NjZEcxN2F0dUpsRTJjbHJuZE1aQmtDMWdXaTlCMFpGamhjZHZOTk5BSW9XanNzVFJ6V2RYV1laN3c?oc=5",
+      "source": "Google News",
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "title": "Meta's former chief scientist Yann Lecun makes it clear that he did not leave Meta because a 29 year-old - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPVFhpTjVmYzRvdml3bmZQTHpKemduaG9qcWFYX2pBcmFhQU4tSHJDRzlGbWRHcFZVN1RYV2VUemVOVmZ5QzQ4MExacEhSSXVWc2prQ3NhX0RpWWVKM0VYSWVadWtWUHZTcWVkS1lhNjhfcE5PX2lJZHJKQUZGNlllandGa29ESFl5WE50RG96YXpBY0t2bkhyWjlJVUJydFg2NlI4RExsSGRTNE9aMTVSbVQ3UmUwUDBTb0RralN1M3A3NFhmZDF3NW1sM3d1MFJaam93RGJoVmtxd1dzcGJtUjB2NE5UbWh2enQzVTk2WlZCakxnMWwxLXU5S1ZKMkQ0ZVN6WFotYzFTdXJoalZJbEdoSkRSWjJkUXY1SDZGUmtmOEdmQkRHRk9pb05HUTNrVnQ0b25oall1TjYwMDhaZnhNNEJWd25KaHAyU25hUmhVa0ZyS190Zzg1d2Vka3plRUoyZ3EwONIB7AJBVV95cUxOWkIyd0hRV01sNkFhOGMzUEdVQ2RuRTIwZTVjeTNPckNTVEU5MGozZkpraXQwelN5dnhuYTJxbEZ3R0JCcGtJVGZSbnJDRmoxT3dGemhYanJWdU1YQVJQSm8tWE9heF9yRURoZUlvWXZob1MtaWFZNzFvaFlJUHFIYnZjaW5xZjNMQUVxZ2szaTZMaTh2c1lPVFhOcmU1czBCUGhTZ2JJcld0aTFxUjVvMWNMMXNEaTJkX193WDFJR2R3NVQxSG4zUVNRQ2w4TDd2Z2FzSDlHZHZOTUJYVElvS3h4eEdUeXVZUTNIMHI1NDQ5aXVmb2pJYkhTOGdBUUp5WjU2bllfRnNuYUNreXpEUXpnTU00SmpYR0pQMjRidzhvVUsyYlRLRTNiaWhFZVZod1hvellMVW5FRGUtaW9aQzB6a1pEcDgxSmhlWmltNVJNV1NsSndGaEdRQWx0eERHVzhlamNCN2pOVVZM?oc=5",
+      "source": "Google News",
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "title": "Musk and LeCun Reach Consensus: Large Models Cannot Simply Be Forced into Embodied AI - ChainCatcher",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA0R2RGVjRUZWpZbmRvQWMxOFN3MEZVZGJpODJTUmlqLTZlZVBtOXRIVF9vSHpST2pKaXFFQXFiSERUTnh1bmpZV3RrVFlKOW1YMl9LdGlvQUFwZ3c?oc=5",
+      "source": "Google News",
+      "publishedAt": "2027-01-02"
+    },
     {
       "title": "Yann LeCun Cites Research Constraints in Meta Exit - The Defiant",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSmo1X2tDd0lHR21fcFBiWWJIUVBxdDh0Vjg1TmNjT2ZCNzdnay1mUEhiQmFNbDZIeTA1ZTRnRzJMc2xPNGpWSkZCa0NsOWh0U0QwdTNnOU05cnZ2MHZiVG4tNW54U1pPV2VzczVFVVg3VDlrWUhsMlE1Rm9DQThJa3dzYWtheGJydXE0UA?oc=5",
